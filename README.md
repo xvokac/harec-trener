@@ -2,6 +2,8 @@
 
 Otevřený trenažér pro přípravu na radioamatérské zkoušky ČTÚ (HAREC – třída A, NOVICE – třída N).
 
+**▶ Spustit: https://xvokac.github.io/harec-trener/**  ·  [Nahlásit chybu](https://github.com/xvokac/harec-trener/issues/new)
+
 - Otázky podle **oficiální sady ČTÚ** (aktuálně 05/2026).
 - U technických otázek **výklad a zdůvodnění** – proč je odpověď správná a proč ostatní ne.
 - Výuka, procvičování, zkouška nanečisto, opakování chyb. Mobil, tmavý režim, bez registrace.
@@ -44,6 +46,17 @@ Kde co upravovat:
 
 Na GitHubu se při každé změně automaticky ověří, že byl build spuštěn a data jsou v pořádku.
 
+### Nahrání změn na GitHub
+
+Dvojklik na **`publish.cmd`**: spustí build, zeptá se na popis změny, změny uloží (commit) a nahraje (push). Web se aktualizuje za 1–2 minuty. Totéž ručně:
+
+```bash
+node scripts/build.mjs
+git add -A
+git commit -m "Popis změny"
+git push
+```
+
 ## Struktura
 
 ```
@@ -74,7 +87,7 @@ Import je nedestruktivní – dopsané chybné odpovědi a výklady zůstanou. O
 
 ## Zveřejnění na GitHub Pages
 
-Ve fork/repozitáři: *Settings → Pages → Source: GitHub Actions*. Workflow `.github/workflows/pages.yml` stránku nasadí po každém pushi do `main`.
+Web běží na **https://xvokac.github.io/harec-trener/**. Ve forku: *Settings → Pages → Source: GitHub Actions*. Workflow `.github/workflows/pages.yml` stránku nasadí po každém pushi do `main`.
 
 ## Licence
 

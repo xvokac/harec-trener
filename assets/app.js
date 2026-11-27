@@ -1,5 +1,7 @@
 import { md, esc } from './md.js';
 
+const REPO = 'https://github.com/xvokac/harec-trener';
+
 // ---------- data ----------
 const cache = new Map();
 let meta, examCfg;
@@ -80,9 +82,11 @@ function explanationHTML(q) {
   if (q.explanation) parts.push(`<div class="expl">${md(q.explanation)}</div>`);
   if (q.hint) parts.push(`<div class="hint">💡 ${md(q.hint).replace(/^<p>|<\/p>$/g, "")}</div>`);
   if (!parts.length && topicById(q.topic)?.explain !== 'none') {
-    parts.push('<div class="expl missing">Výklad zatím chybí – <a href="CONTRIBUTING.md">pomozte ho doplnit</a>.</div>');
+    parts.push(`<div class="expl missing">Výklad zatím chybí – <a href="${REPO}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">pomozte ho doplnit</a>.</div>`);
   }
-  if (q.status !== 'reviewed' && topicById(q.topic)?.explain !== 'none') parts.push(`<div class="status">stav: ${esc(q.status)}</div>`);
+  const issue = `${REPO}/issues/new?title=${encodeURIComponent(`Otázka ${q.id}: `)}&body=${encodeURIComponent(`Otázka: ${q.question}\nSprávná odpověď: ${q.correct}\n\nCo je špatně:\n`)}`;
+  const st = q.status !== 'reviewed' && topicById(q.topic)?.explain !== 'none' ? `stav: ${esc(q.status)} · ` : '';
+  parts.push(`<div class="status">${st}<a href="${issue}" target="_blank" rel="noopener">nahlásit chybu v otázce</a></div>`);
   return parts.join('');
 }
 
