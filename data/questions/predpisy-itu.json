@@ -1,0 +1,674 @@
+[
+  {
+    "id": "A-predpisy-itu-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Amatérskou radiokomunikační službou se rozumí:",
+    "correct": "radiokomunikační služba pro sebevzdělávání a technická studia",
+    "distractors": [
+      "radiokomunikační služba pro předávání zpráv za úplatu",
+      "radiokomunikační služba pro potřeby státní správy"
+    ],
+    "explanation": "Radiokomunikační řád ITU (čl. 1, č. 1.56) definuje amatérskou službu jako radiokomunikační službu pro **sebevzdělávání, vzájemná spojení a technická studia** prováděnou amatéry – osobami, které se zajímají o radiotechniku **výhradně z osobní záliby a bez finančního zájmu**.\n\nOdtud plynou základní pravidla: žádné obchodní vysílání, žádné zprávy za úplatu, žádné vysílání pro veřejnost (rozhlas).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Stanicí amatérské radiokomunikační služby se rozumí:",
+    "correct": "jedno nebo více vysílacích a přijímacích zařízení včetně příslušenství, umožňující komunikaci v amatérských pásmech",
+    "distractors": [
+      "pouze přijímač naladěný na amatérská pásma",
+      "pouze vysílač bez přijímací části"
+    ],
+    "explanation": "**Stanice** je soubor zařízení potřebných k provozu – jeden nebo více **vysílačů a přijímačů včetně příslušenství** (anténa, napájení, zesilovač…), který umožňuje komunikaci v amatérských pásmech. Obdobně ji definuje i vyhláška č. 156/2005 Sb. (§ 1 písm. b).\n\nSamotný přijímač stanicí ve smyslu předpisů není – k poslechu není potřeba oprávnění.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Obecná ustanovení Radiokomunikačního řádu Mezinárodní telekomunikační unie (ITU) se týkají:",
+    "correct": "i amatérské služby",
+    "distractors": [
+      "pouze profesionálních služeb",
+      "pouze rozhlasové služby"
+    ],
+    "explanation": "Radiokomunikační řád ITU obsahuje **obecná ustanovení**, která platí pro **všechny radiokomunikační služby** – tedy **i pro amatérskou**: zákaz škodlivého rušení, identifikace stanic volacími značkami, tísňový provoz, tabulka přidělení kmitočtů atd. Navíc má amatérská služba vlastní **článek 25** se zvláštními ustanoveními.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Maximální výstupní výkon amatérských stanic stanovuje:",
+    "correct": "národní povolovací orgán",
+    "distractors": [
+      "Mezinárodní telekomunikační unie (ITU) jednotně pro celý svět",
+      "Mezinárodní radioamatérská unie (IARU)"
+    ],
+    "explanation": "Radiokomunikační řád ITU (čl. 25) ponechává stanovení **maximálního výkonu** amatérských stanic na **národních správách** (povolovacích orgánech). V ČR je to vyhláška č. 156/2005 Sb. a oprávnění vydávané ČTÚ (třída A 750 W, třída N 10 W).\n\nProto se povolené výkony v jednotlivých zemích liší – v zahraničí je třeba dodržovat místní limity.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Krátkodobé vysílání držitele oprávnění amatérské služby z území jiného státu závisí na:",
+    "correct": "povolovacím orgánu navštíveného státu",
+    "distractors": [
+      "povolovacím orgánu domovského státu",
+      "Mezinárodní telekomunikační unii (ITU)"
+    ],
+    "explanation": "O vysílání na území státu rozhoduje vždy **správa (povolovací orgán) toho státu**. Domovské oprávnění samo o sobě v cizině neplatí.\n\nUsnadňují to dohody: v zemích, které přistoupily k doporučení **CEPT T/R 61-01**, lze krátkodobě vysílat s licencí CEPT bez další žádosti. Jinde je nutné požádat místní úřad o povolení.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Česká republika se nachází v regionu podle Mezinárodní telekomunikační unie (ITU):",
+    "correct": "1",
+    "distractors": [
+      "2",
+      "3"
+    ],
+    "explanation": "ITU dělí svět pro účely přidělování kmitočtů na **tři regiony**:\n\n- **Region 1:** Evropa, Afrika, Blízký východ, státy bývalého SSSR včetně Sibiře, Mongolsko → **Česká republika**,\n- Region 2: Severní a Jižní Amerika,\n- Region 3: zbytek Asie a Oceánie (Austrálie).\n\nRozdělení pásem se mezi regiony liší (např. 40 m v Regionu 1 končí na 7 200 kHz, v Regionu 2 na 7 300 kHz). Podle regionů se organizuje i IARU.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Status amatérské radiokomunikační služby v jednotlivých radioamatérských pásmech je:",
+    "correct": "různý",
+    "distractors": [
+      "ve všech pásmech přednostní",
+      "ve všech pásmech podružný"
+    ],
+    "explanation": "Radiokomunikační řád ITU (tabulka přidělení kmitočtů, čl. 5) určuje pro každé pásmo, zda je amatérská služba **přednostní (primární)** nebo **podružná (sekundární)**. Status se tedy **pásmo od pásma liší** – např. 14 MHz a 144 MHz přednostní, 10 MHz nebo 1 240 MHz podružný. Vyhláška k tomu v ČR přidává i status NIB.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Radioamatérská stanice může být použita v zájmu třetí osoby:",
+    "correct": "pro zajištění komunikace v případě přírodních katastrof",
+    "distractors": [
+      "k přenosu obchodních zpráv za úplatu",
+      "kdykoli, pokud o to třetí osoba požádá"
+    ],
+    "explanation": "Radiokomunikační řád ITU (čl. 25) zakazuje předávání zpráv **pro třetí osoby** (s výjimkou zemí, které to výslovně dovolí). Výjimku tvoří **mimořádné situace a pomoc při katastrofách** – amatérské stanice mohou zajišťovat komunikaci, když ostatní sítě selžou (zemětřesení, povodně). Česká vyhláška to obdobně umožňuje při ohrožení života, zdraví, majetku nebo životního prostředí (§ 8 odst. 2).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Požadavky na zkoušky amatérských stanic určuje:",
+    "correct": "národní povolovací orgán",
+    "distractors": [
+      "Mezinárodní telekomunikační unie (ITU)",
+      "Mezinárodní radioamatérská unie (IARU)"
+    ],
+    "explanation": "Radiokomunikační řád ITU (čl. 25) stanoví, že **správy (národní povolovací orgány)** určují, jaké **znalosti a dovednosti** musí mít osoba, která chce obsluhovat amatérskou stanici – a ověřují je zkouškou. V ČR zkoušky provádí **ČTÚ** podle vyhlášky č. 157/2005 Sb.\n\nMezinárodní srovnatelnost zajišťuje doporučení **CEPT T/R 61-02** (HAREC), které stanoví jednotný rozsah zkoušky.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Tvar volací značky radioamatérské stanice je určen:",
+    "correct": "Radiokomunikačním řádem Mezinárodní telekomunikační unie (ITU)",
+    "distractors": [
+      "Doporučením CEPT T/R 61-01",
+      "Mezinárodní radioamatérskou unií (IARU)"
+    ],
+    "explanation": "Tvar volacích značek amatérských stanic stanoví Radiokomunikační řád ITU (čl. 19, č. 19.68–19.69): **prefix** z mezinárodní série státu, **číslice** a **sufix** z nejvýše čtyř znaků, z nichž poslední je písmeno (např. OK1ABC = prefix OK, číslice 1, sufix ABC).\n\nKonkrétní pravidla v ČR pak stanoví vyhláška č. 155/2005 Sb.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Radiokomunikační řád Mezinárodní telekomunikační unie (ITU) nepovoluje:",
+    "correct": "třípísmenný sufix amatérské stanice, který začíná písmenem Q",
+    "distractors": [
+      "sufix složený ze tří písmen",
+      "číslici v prefixu volací značky"
+    ],
+    "explanation": "Třípísmenné skupiny začínající písmenem **Q** jsou vyhrazeny pro **Q kódy** (QTH, QRZ, QSL…). Kdyby amatérská značka měla sufix např. QRZ, nebylo by jasné, zda jde o značku, nebo o Q kód – proto Radiokomunikační řád ITU takový sufix nepovoluje. Ze stejného důvodu se nepřidělují prefixy začínající písmenem Q.\n\nTřípísmenné sufixy jako takové jsou běžné (OK1ABC) a číslice v prefixu také (např. 9A, 4X).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Série mezinárodních volacích znaků pro jednotlivé státy přiděluje:",
+    "correct": "Mezinárodní telekomunikační unie (ITU)",
+    "distractors": [
+      "Mezinárodní radioamatérská unie (IARU)",
+      "Evropská konference poštovních a telekomunikačních správ (CEPT)"
+    ],
+    "explanation": "**Série mezinárodních volacích znaků** (prefixy) přiděluje státům **ITU** (dodatek 42 Radiokomunikačního řádu). Česká republika má série **OKA–OKZ a OLA–OLZ**.\n\nV rámci své série pak přiděluje konkrétní značky národní správa – v ČR ČTÚ.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Status pásem přidělených amatérské radiokomunikační službě je určen:",
+    "correct": "Radiokomunikačním řádem Mezinárodní telekomunikační unie (ITU)",
+    "distractors": [
+      "Doporučením IARU Region 1",
+      "vyhláškou o technických a provozních podmínkách bez ohledu na ITU"
+    ],
+    "explanation": "Status pásem (přednostní / podružný) určuje **tabulka přidělení kmitočtových pásem** v článku 5 Radiokomunikační řád ITU. Národní předpisy (v ČR Národní kmitočtová tabulka a vyhláška č. 156/2005 Sb.) z ní vycházejí a mohou podmínky jen zpřísnit (např. status NIB).\n\nIARU určuje rozvrh **uvnitř** pásem (CW, fonie…), ne jejich status.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Česká republika má přiděleny série volacích značek:",
+    "correct": "OKA až OKZ a OLA až OLZ",
+    "distractors": [
+      "OKA až OKZ",
+      "OKA až OLZ a OMA až OMZ"
+    ],
+    "explanation": "ITU přidělila České republice série **OKA–OKZ a OLA–OLZ** – všechny české značky tedy začínají OK nebo OL (OK1…, OK2…, OL5…).\n\nSérie **OM** patří **Slovensku** (po rozdělení Československa v roce 1993 zůstaly OK a OL Česku).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Na stanice amatérské družicové radiokomunikační služby:",
+    "correct": "se vztahují všechna ustanovení amatérské radiokomunikační služby",
+    "distractors": [
+      "se nevztahují žádná ustanovení amatérské služby",
+      "se vztahují pouze ustanovení o kmitočtech"
+    ],
+    "explanation": "**Amatérská družicová služba** používá družice ke stejným účelům jako amatérská služba. Radiokomunikační řád ITU (čl. 25) stanoví, že se na ni **vztahují všechna ustanovení amatérské služby** (zákaz obchodního vysílání, identifikace, kvalifikace operátorů…), a k tomu některá další – např. správa státu, který družici povolil, musí zajistit, aby šlo případné rušení okamžitě ukončit povely ze Země.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-itu-016",
+    "classes": [
+      "A"
+    ],
+    "question": "Má-li služba pásmo přiděleno na podružné bázi, pak:",
+    "correct": "vysílání nesmí způsobit škodlivé rušení stanicím přednostních služeb",
+    "distractors": [
+      "vysílání má přednost před přednostními službami",
+      "může požadovat ochranu před rušením od přednostních služeb"
+    ],
+    "explanation": "**Podružná (sekundární) služba** podle Radiokomunikační řád ITU (čl. 5):\n\n- **nesmí** způsobovat škodlivé rušení stanicím **přednostních** služeb,\n- **nemůže požadovat ochranu** před rušením od stanic přednostních služeb,\n- může požadovat ochranu před rušením od jiných podružných služeb.\n\nPrakticky: když na podružném pásmu (např. 10 MHz, 1 240 MHz) rušíme přednostní službu, musíme vysílání ukončit nebo změnit.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-itu",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-predpisy-itu-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Amatérskou radiokomunikační službou se rozumí:",
+    "correct": "radiokomunikační služba pro sebevzdělávání a technická studia",
+    "distractors": [
+      "radiokomunikační služba pro předávání zpráv za úplatu",
+      "radiokomunikační služba pro potřeby státní správy"
+    ],
+    "explanation": "Radiokomunikační řád ITU (čl. 1, č. 1.56) definuje amatérskou službu jako radiokomunikační službu pro **sebevzdělávání, vzájemná spojení a technická studia** prováděnou amatéry – osobami, které se zajímají o radiotechniku **výhradně z osobní záliby a bez finančního zájmu**.\n\nOdtud plynou základní pravidla: žádné obchodní vysílání, žádné zprávy za úplatu, žádné vysílání pro veřejnost (rozhlas).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-001",
+    "syncHash": "0373061416ae"
+  },
+  {
+    "id": "N-predpisy-itu-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Stanicí amatérské radiokomunikační služby se rozumí:",
+    "correct": "jedno nebo více vysílacích a přijímacích zařízení včetně příslušenství, umožňující komunikaci v radioamatérských pásmech",
+    "distractors": [
+      "pouze přijímač naladěný na amatérská pásma",
+      "pouze vysílač bez přijímací části"
+    ],
+    "explanation": "**Stanice** je soubor zařízení potřebných k provozu – jeden nebo více **vysílačů a přijímačů včetně příslušenství** (anténa, napájení, zesilovač…), který umožňuje komunikaci v amatérských pásmech. Obdobně ji definuje i vyhláška č. 156/2005 Sb. (§ 1 písm. b).\n\nSamotný přijímač stanicí ve smyslu předpisů není – k poslechu není potřeba oprávnění.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-002",
+    "syncHash": "468c8491bbbb"
+  },
+  {
+    "id": "N-predpisy-itu-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Obecná ustanovení Radiokomunikačního řádu Mezinárodní telekomunikační unie (ITU) se týkají:",
+    "correct": "i amatérské služby",
+    "distractors": [
+      "pouze profesionálních služeb",
+      "pouze rozhlasové služby"
+    ],
+    "explanation": "Radiokomunikační řád ITU obsahuje **obecná ustanovení**, která platí pro **všechny radiokomunikační služby** – tedy **i pro amatérskou**: zákaz škodlivého rušení, identifikace stanic volacími značkami, tísňový provoz, tabulka přidělení kmitočtů atd. Navíc má amatérská služba vlastní **článek 25** se zvláštními ustanoveními.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-003",
+    "syncHash": "e844a53eb0a1"
+  },
+  {
+    "id": "N-predpisy-itu-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Maximální výkon amatérských stanic stanovuje:",
+    "correct": "národní povolovací orgán",
+    "distractors": [
+      "Mezinárodní telekomunikační unie (ITU) jednotně pro celý svět",
+      "Mezinárodní radioamatérská unie (IARU)"
+    ],
+    "explanation": "Radiokomunikační řád ITU (čl. 25) ponechává stanovení **maximálního výkonu** amatérských stanic na **národních správách** (povolovacích orgánech). V ČR je to vyhláška č. 156/2005 Sb. a oprávnění vydávané ČTÚ (třída A 750 W, třída N 10 W).\n\nProto se povolené výkony v jednotlivých zemích liší – v zahraničí je třeba dodržovat místní limity.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-004",
+    "syncHash": "3797a9c3360f"
+  },
+  {
+    "id": "N-predpisy-itu-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Krátkodobé vysílání držitele povolení amatérské služby z území jiného státu závisí na:",
+    "correct": "povolovacím orgánu navštíveného státu",
+    "distractors": [
+      "povolovacím orgánu domovského státu",
+      "Mezinárodní telekomunikační unii (ITU)"
+    ],
+    "explanation": "O vysílání na území státu rozhoduje vždy **správa (povolovací orgán) toho státu**. Domovské oprávnění samo o sobě v cizině neplatí.\n\nUsnadňují to dohody: v zemích, které přistoupily k doporučení **CEPT T/R 61-01**, lze krátkodobě vysílat s licencí CEPT bez další žádosti. Jinde je nutné požádat místní úřad o povolení.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-005",
+    "syncHash": "d50dbae81978"
+  },
+  {
+    "id": "N-predpisy-itu-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Česká republika se nachází v regionu podle Mezinárodní telekomunikační unie (ITU):",
+    "correct": "1",
+    "distractors": [
+      "2",
+      "3"
+    ],
+    "explanation": "ITU dělí svět pro účely přidělování kmitočtů na **tři regiony**:\n\n- **Region 1:** Evropa, Afrika, Blízký východ, státy bývalého SSSR včetně Sibiře, Mongolsko → **Česká republika**,\n- Region 2: Severní a Jižní Amerika,\n- Region 3: zbytek Asie a Oceánie (Austrálie).\n\nRozdělení pásem se mezi regiony liší (např. 40 m v Regionu 1 končí na 7 200 kHz, v Regionu 2 na 7 300 kHz). Podle regionů se organizuje i IARU.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 6
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-006",
+    "syncHash": "a48f07dfecc4"
+  },
+  {
+    "id": "N-predpisy-itu-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Status amatérské radiokomunikační služby v jednotlivých radioamatérských pásmech je:",
+    "correct": "různý",
+    "distractors": [
+      "ve všech pásmech přednostní",
+      "ve všech pásmech podružný"
+    ],
+    "explanation": "Radiokomunikační řád ITU (tabulka přidělení kmitočtů, čl. 5) určuje pro každé pásmo, zda je amatérská služba **přednostní (primární)** nebo **podružná (sekundární)**. Status se tedy **pásmo od pásma liší** – např. 14 MHz a 144 MHz přednostní, 10 MHz nebo 1 240 MHz podružný. Vyhláška k tomu v ČR přidává i status NIB.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-007",
+    "syncHash": "338f64e79c66"
+  },
+  {
+    "id": "N-predpisy-itu-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Radioamatérská stanice může být použita v zájmu třetí osoby:",
+    "correct": "pro zajištění komunikace v případě přírodních katastrof",
+    "distractors": [
+      "k přenosu obchodních zpráv za úplatu",
+      "kdykoli, pokud o to třetí osoba požádá"
+    ],
+    "explanation": "Radiokomunikační řád ITU (čl. 25) zakazuje předávání zpráv **pro třetí osoby** (s výjimkou zemí, které to výslovně dovolí). Výjimku tvoří **mimořádné situace a pomoc při katastrofách** – amatérské stanice mohou zajišťovat komunikaci, když ostatní sítě selžou (zemětřesení, povodně). Česká vyhláška to obdobně umožňuje při ohrožení života, zdraví, majetku nebo životního prostředí (§ 8 odst. 2).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 8
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-008",
+    "syncHash": "a1a90e172e6f"
+  },
+  {
+    "id": "N-predpisy-itu-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Požadavky na zkoušky amatérských stanic určuje:",
+    "correct": "národní povolovací orgán",
+    "distractors": [
+      "Mezinárodní telekomunikační unie (ITU)",
+      "Mezinárodní radioamatérská unie (IARU)"
+    ],
+    "explanation": "Radiokomunikační řád ITU (čl. 25) stanoví, že **správy (národní povolovací orgány)** určují, jaké **znalosti a dovednosti** musí mít osoba, která chce obsluhovat amatérskou stanici – a ověřují je zkouškou. V ČR zkoušky provádí **ČTÚ** podle vyhlášky č. 157/2005 Sb.\n\nMezinárodní srovnatelnost zajišťuje doporučení **CEPT T/R 61-02** (HAREC), které stanoví jednotný rozsah zkoušky.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 9
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-009",
+    "syncHash": "c5cc93350ac2"
+  },
+  {
+    "id": "N-predpisy-itu-010",
+    "classes": [
+      "N"
+    ],
+    "question": "Tvar volací značky radioamatérské stanice je určen:",
+    "correct": "Radiokomunikačním řádem Mezinárodní telekomunikační unie (ITU)",
+    "distractors": [
+      "Doporučením CEPT T/R 61-01",
+      "Mezinárodní radioamatérskou unií (IARU)"
+    ],
+    "explanation": "Tvar volacích značek amatérských stanic stanoví Radiokomunikační řád ITU (čl. 19, č. 19.68–19.69): **prefix** z mezinárodní série státu, **číslice** a **sufix** z nejvýše čtyř znaků, z nichž poslední je písmeno (např. OK1ABC = prefix OK, číslice 1, sufix ABC).\n\nKonkrétní pravidla v ČR pak stanoví vyhláška č. 155/2005 Sb.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 10
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-010",
+    "syncHash": "f6f09eace8d1"
+  },
+  {
+    "id": "N-predpisy-itu-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Radiokomunikační řád Mezinárodní telekomunikační unie (ITU) nepovoluje:",
+    "correct": "třípísmenný sufix amatérské stanice, který začíná písmenem Q",
+    "distractors": [
+      "sufix složený ze tří písmen",
+      "číslici v prefixu volací značky"
+    ],
+    "explanation": "Třípísmenné skupiny začínající písmenem **Q** jsou vyhrazeny pro **Q kódy** (QTH, QRZ, QSL…). Kdyby amatérská značka měla sufix např. QRZ, nebylo by jasné, zda jde o značku, nebo o Q kód – proto Radiokomunikační řád ITU takový sufix nepovoluje. Ze stejného důvodu se nepřidělují prefixy začínající písmenem Q.\n\nTřípísmenné sufixy jako takové jsou běžné (OK1ABC) a číslice v prefixu také (např. 9A, 4X).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 11
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-011",
+    "syncHash": "75ae494fee15"
+  },
+  {
+    "id": "N-predpisy-itu-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Série mezinárodních volacích znaků pro jednotlivé státy přiděluje:",
+    "correct": "Mezinárodní telekomunikační unie (ITU)",
+    "distractors": [
+      "Mezinárodní radioamatérská unie (IARU)",
+      "Evropská konference poštovních a telekomunikačních správ (CEPT)"
+    ],
+    "explanation": "**Série mezinárodních volacích znaků** (prefixy) přiděluje státům **ITU** (dodatek 42 Radiokomunikačního řádu). Česká republika má série **OKA–OKZ a OLA–OLZ**.\n\nV rámci své série pak přiděluje konkrétní značky národní správa – v ČR ČTÚ.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 12
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-012",
+    "syncHash": "6b74f8bcbc17"
+  },
+  {
+    "id": "N-predpisy-itu-013",
+    "classes": [
+      "N"
+    ],
+    "question": "Status pásem přidělených amatérské radiokomunikační službě je určen:",
+    "correct": "Radiokomunikačním řádem Mezinárodní telekomunikační unie (ITU)",
+    "distractors": [
+      "Doporučením IARU Region 1",
+      "vyhláškou o technických a provozních podmínkách bez ohledu na ITU"
+    ],
+    "explanation": "Status pásem (přednostní / podružný) určuje **tabulka přidělení kmitočtových pásem** v článku 5 Radiokomunikační řád ITU. Národní předpisy (v ČR Národní kmitočtová tabulka a vyhláška č. 156/2005 Sb.) z ní vycházejí a mohou podmínky jen zpřísnit (např. status NIB).\n\nIARU určuje rozvrh **uvnitř** pásem (CW, fonie…), ne jejich status.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 13
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-013",
+    "syncHash": "8af38a1abfc2"
+  },
+  {
+    "id": "N-predpisy-itu-014",
+    "classes": [
+      "N"
+    ],
+    "question": "Česká republika má přiděleny série volacích značek:",
+    "correct": "OKA až OKZ a OLA až OLZ",
+    "distractors": [
+      "OKA až OKZ",
+      "OKA až OLZ a OMA až OMZ"
+    ],
+    "explanation": "ITU přidělila České republice série **OKA–OKZ a OLA–OLZ** – všechny české značky tedy začínají OK nebo OL (OK1…, OK2…, OL5…).\n\nSérie **OM** patří **Slovensku** (po rozdělení Československa v roce 1993 zůstaly OK a OL Česku).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 14
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-014",
+    "syncHash": "3785ce069f07"
+  },
+  {
+    "id": "N-predpisy-itu-015",
+    "classes": [
+      "N"
+    ],
+    "question": "Na stanice amatérské družicové radiokomunikační služby:",
+    "correct": "se vztahují všechna ustanovení amatérské radiokomunikační služby",
+    "distractors": [
+      "se nevztahují žádná ustanovení amatérské služby",
+      "se vztahují pouze ustanovení o kmitočtech"
+    ],
+    "explanation": "**Amatérská družicová služba** používá družice ke stejným účelům jako amatérská služba. Radiokomunikační řád ITU (čl. 25) stanoví, že se na ni **vztahují všechna ustanovení amatérské služby** (zákaz obchodního vysílání, identifikace, kvalifikace operátorů…), a k tomu některá další – např. správa státu, který družici povolil, musí zajistit, aby šlo případné rušení okamžitě ukončit povely ze Země.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 15
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-015",
+    "syncHash": "eb7543f09ef7"
+  },
+  {
+    "id": "N-predpisy-itu-016",
+    "classes": [
+      "N"
+    ],
+    "question": "Má-li služba pásmo přiděleno na podružné bázi, pak:",
+    "correct": "vysílání nesmí způsobit škodlivé rušení stanicím přednostních služeb",
+    "distractors": [
+      "vysílání má přednost před přednostními službami",
+      "může požadovat ochranu před rušením od přednostních služeb"
+    ],
+    "explanation": "**Podružná (sekundární) služba** podle Radiokomunikační řád ITU (čl. 5):\n\n- **nesmí** způsobovat škodlivé rušení stanicím **přednostních** služeb,\n- **nemůže požadovat ochranu** před rušením od stanic přednostních služeb,\n- může požadovat ochranu před rušením od jiných podružných služeb.\n\nPrakticky: když na podružném pásmu (např. 10 MHz, 1 240 MHz) rušíme přednostní službu, musíme vysílání ukončit nebo změnit.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-itu",
+      "number": 16
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-itu-016",
+    "syncHash": "1a0e33cbcb18"
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "A-ruseni-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Produkty nežádoucího vyzařování KV vysílače zpravidla potlačíme:",
+    "correct": "zařazením hornofrekvenční zádrže mezi vysílač a anténu",
+    "distractors": [
+      "zařazením dolnofrekvenční zádrže mezi vysílač a anténu",
+      "zvýšením výkonu vysílače"
+    ],
+    "explanation": "Nežádoucí vyzařování KV vysílače jsou hlavně **harmonické** – násobky pracovního kmitočtu (např. 14 MHz → 28, 42, 56 MHz…). Leží **nad** pracovním kmitočtem, takže je potlačíme filtrem, který propustí nízké kmitočty a zadrží vysoké.\n\nČTÚ ho nazývá **hornofrekvenční zádrž** (= zádrž vysokých kmitočtů), běžně se říká **dolní propust** (low-pass filter). Zapojuje se na výstup vysílače před napáječ.\n\n„Dolnofrekvenční zádrž“ je opak (horní propust) – ta se dává na vstup televizoru. Zvýšení výkonu by harmonické naopak zesílilo.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-ruseni-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaké součástky je vhodné použít pro potlačení detekce vf signálů na vstupu zesilovačů zvuku?",
+    "correct": "blokovací kondenzátory",
+    "distractors": [
+      "tlumivky zapojené paralelně ke vstupu",
+      "zvětšení hlasitosti zesilovače"
+    ],
+    "explanation": "Silné vf pole z vysílače se indukuje do kabelů (reproduktorových, propojovacích) a dostane se na vstup nf zesilovače. Tam ho **usměrní** (detekuje) polovodičový přechod tranzistoru a ve výstupu je slyšet modulace vysílače (u SSB „mumlání“, u CW klapání).\n\nObrana: **blokovací kondenzátory** (řádově 1–10 nF) ze vstupu na zem – pro vf mají malou reaktanci a svedou ho na zem, nf signál téměř neovlivní. Doplňují se feritové kroužky (tlumivky) **v sérii** s přívody.\n\nTlumivka paralelně ke vstupu by naopak zkratovala nízké kmitočty – tedy užitečný signál.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-ruseni-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Dojde-li k rušení televizního příjmu vlivem silného KV signálu na vstupu televizního přijímače, zařadíme mezi televizor a anténu:",
+    "correct": "dolnofrekvenční zádrž",
+    "distractors": [
+      "hornofrekvenční zádrž",
+      "zesilovač"
+    ],
+    "explanation": "Televizor přijímá na **VKV/UKV** (stovky MHz), KV signál radioamatéra má jen **3–30 MHz**. Silný KV signál pronikne na vstup TV přijímače, přetíží ho a vznikne rušení. Pomůže filtr, který **zadrží nízké kmitočty** (KV) a propustí vysoké (TV) – **dolnofrekvenční zádrž**, tedy **horní propust** (high-pass).\n\nPozor na záměnu s ruseni-001: na **výstup vysílače** patří zádrž vysokých kmitočtů (dolní propust), na **vstup televizoru** zádrž nízkých (horní propust).\n\nAnténní zesilovač by rušivý signál ještě zesílil.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-ruseni-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Jakým způsobem může být minimalizována možnost rušení audiovizuálních přístrojů?",
+    "correct": "zajištěním správného uzemnění všech částí zařízení",
+    "distractors": [
+      "zvýšením výkonu vysílače",
+      "použitím co nejdelších neuzemněných propojovacích kabelů"
+    ],
+    "explanation": "Dobré **uzemnění** svede vf proudy, které by jinak tekly po stíněních kabelů, krytech přístrojů a síťových šňůrách do okolní elektroniky. Snižuje také vf napětí na kostře zařízení („horký mikrofon“).\n\nDalší opatření: dobře přizpůsobená anténa umístěná daleko od domácích rozvodů, feritové tlumivky na kabelech, filtry v síťových přívodech, co nejkratší propojovací kabely.\n\nVyšší výkon rušení zhorší a dlouhé neuzemněné kabely působí jako antény.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-ruseni-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký je jeden z hlavních způsobů potlačení bludné vf energie na stanici?",
+    "correct": "dodržet délku uzemňovacího vodiče co nejkratší",
+    "distractors": [
+      "použít co nejdelší uzemňovací vodič, aby se snížil jeho odpor",
+      "neuzemňovat žádnou část stanice"
+    ],
+    "explanation": "**Bludná vf energie** = vf proudy, které tečou tam, kde nemají – po kostře zařízení, stínění kabelů, mikrofonu. Uzemnění ji svede pryč, ale jen pokud má **malou impedanci pro vf**.\n\nUzemňovací vodič má indukčnost, a ta s kmitočtem roste. Na vyšších kmitočtech už vodič o délce kolem λ/4 působí jako **čtvrtvlnné vedení** – na konci u zařízení se pak uzemnění chová jako izolant (vysoká impedance) a nefunguje. Proto: **co nejkratší, široký vodič** (pásek, opletení).\n\nDelší vodič nemá menší odpor – naopak větší, a hlavně větší indukčnost.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-ruseni-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Nežádoucí vyzařování z vysílače může být způsobeno:",
+    "correct": "špatným stíněním vysílacího zařízení",
+    "distractors": [
+      "příliš nízkým výkonem vysílače",
+      "použitím umělé zátěže místo antény"
+    ],
+    "explanation": "Pokud kryt vysílače dobře **nestíní**, vf energie z vnitřních obvodů (oscilátory, směšovače, koncový stupeň) uniká přímo do okolí, mimo anténu – vyzařují se tak i signály, které výstupní filtr zachytit nemůže. Typicky jde o chybějící nebo uvolněné kryty, nekvalitní konektory, neblokované přívody.\n\nDalší příčiny nežádoucího vyzařování: chybějící dolní propust, přebuzení (přemodulování), parazitní oscilace.\n\nUmělá zátěž vyzařování naopak **omezuje** (výkon se mění v teplo).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-ruseni-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Z hlediska možného rušení silným signálem je vhodné umístit vysílací anténu:",
+    "correct": "co nejdále od antén televizních a rozhlasových přijímačů",
+    "distractors": [
+      "co nejblíže k televizním a rozhlasovým anténám, aby byly ve stejném poli",
+      "na stejný stožár jako televizní anténu"
+    ],
+    "explanation": "Síla pole klesá se vzdáleností. Čím **dál** je vysílací anténa od přijímacích antén sousedů (TV, rozhlas, DVB-T, satelit) a od domovních rozvodů, tím menší vf napětí se na nich indukuje a tím menší je riziko rušení.\n\nProto: vysílací anténu umístit co nejvýše a nejdál, mimo zástavbu, **nikdy ne na společný stožár s TV anténou** a neprovádět napáječ podél rozvodů ani přes obytné místnosti.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-ruseni-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Špatné přizpůsobení antény má vliv na:",
+    "correct": "nežádoucí vyzařování z napáječe (souosého kabelu)",
+    "distractors": [
+      "zesílení přijímaného signálu",
+      "kmitočet vysílače"
+    ],
+    "explanation": "Při špatném přizpůsobení antény (nebo chybějícím balunu u symetrické antény) neteče veškerý proud tam, kam má. Část teče po **vnějším povrchu stínění koaxiálního kabelu** – kabel se stane součástí antény a **vyzařuje** přímo v domě, u rozvodů a přístrojů. To je častá příčina rušení elektroniky a „horkého mikrofonu“.\n\nNavíc odražený výkon zvyšuje ztráty v kabelu a zatěžuje vysílač.\n\nKmitočet vysílače přizpůsobení neovlivní, a přijímaný signál se zhoršeným přizpůsobením spíš zeslabí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-ruseni-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Rušení příjmu zejména na krátkovlnných pásmech může být způsobeno:",
+    "correct": "pulzním (spínaným) zdrojem v blízkosti přijímače, antény nebo vedení – např. nabíječka mobilního telefonu, či LED svítidlo",
+    "distractors": [
+      "dlouhým koaxiálním kabelem k anténě",
+      "použitím úzkého filtru v přijímači"
+    ],
+    "explanation": "**Spínané zdroje** (nabíječky, adaptéry, LED svítidla, měniče fotovoltaiky, napájení počítačů) pracují se strmými proudovými impulzy o kmitočtu desítek až stovek kHz. Jejich harmonické vytvářejí **širokopásmový šum a „pískání“** na celém KV. Rušení se šíří po síťových kabelech, které fungují jako antény.\n\nDnes je to nejčastější příčina vysokého šumu na KV v obytných oblastech.\n\nŘešení: najít zdroj (vypínáním jističů, přenosným přijímačem), feritové tlumivky na kabely, kvalitní odrušené zdroje, anténu dál od domu.\n\nÚzký filtr v přijímači šum naopak omezí; dlouhý koax sám o sobě rušení nezpůsobuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/ruseni",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-ruseni-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Produkty nežádoucího vyzařování KV vysílače zpravidla potlačíme:",
+    "correct": "zařazením hornofrekvenční zádrže mezi vysílač a anténu",
+    "distractors": [
+      "zařazením dolnofrekvenční zádrže mezi vysílač a anténu",
+      "zvýšením výkonu vysílače"
+    ],
+    "explanation": "Nežádoucí vyzařování KV vysílače jsou hlavně **harmonické** – násobky pracovního kmitočtu (např. 14 MHz → 28, 42, 56 MHz…). Leží **nad** pracovním kmitočtem, takže je potlačíme filtrem, který propustí nízké kmitočty a zadrží vysoké.\n\nČTÚ ho nazývá **hornofrekvenční zádrž** (= zádrž vysokých kmitočtů), běžně se říká **dolní propust** (low-pass filter). Zapojuje se na výstup vysílače před napáječ.\n\n„Dolnofrekvenční zádrž“ je opak (horní propust) – ta se dává na vstup televizoru. Zvýšení výkonu by harmonické naopak zesílilo.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-001",
+    "syncHash": "d6ea9818516d"
+  },
+  {
+    "id": "N-ruseni-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaké součástky je vhodné použít pro potlačení detekce vf signálů na vstupu zesilovačů zvuku?",
+    "correct": "blokovací kondenzátory",
+    "distractors": [
+      "tlumivky zapojené paralelně ke vstupu",
+      "zvětšení hlasitosti zesilovače"
+    ],
+    "explanation": "Silné vf pole z vysílače se indukuje do kabelů (reproduktorových, propojovacích) a dostane se na vstup nf zesilovače. Tam ho **usměrní** (detekuje) polovodičový přechod tranzistoru a ve výstupu je slyšet modulace vysílače (u SSB „mumlání“, u CW klapání).\n\nObrana: **blokovací kondenzátory** (řádově 1–10 nF) ze vstupu na zem – pro vf mají malou reaktanci a svedou ho na zem, nf signál téměř neovlivní. Doplňují se feritové kroužky (tlumivky) **v sérii** s přívody.\n\nTlumivka paralelně ke vstupu by naopak zkratovala nízké kmitočty – tedy užitečný signál.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-002",
+    "syncHash": "d58c5b96f8b7"
+  },
+  {
+    "id": "N-ruseni-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Dojde-li k rušení televize vlivem nežádoucího KV signálu na jeho vstupu zařadíme mezi televizor a anténu:",
+    "correct": "dolnofrekvenční zádrž",
+    "distractors": [
+      "hornofrekvenční zádrž",
+      "zesilovač"
+    ],
+    "explanation": "Televizor přijímá na **VKV/UKV** (stovky MHz), KV signál radioamatéra má jen **3–30 MHz**. Silný KV signál pronikne na vstup TV přijímače, přetíží ho a vznikne rušení. Pomůže filtr, který **zadrží nízké kmitočty** (KV) a propustí vysoké (TV) – **dolnofrekvenční zádrž**, tedy **horní propust** (high-pass).\n\nPozor na záměnu s ruseni-001: na **výstup vysílače** patří zádrž vysokých kmitočtů (dolní propust), na **vstup televizoru** zádrž nízkých (horní propust).\n\nAnténní zesilovač by rušivý signál ještě zesílil.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-003",
+    "syncHash": "b783e3cb1031"
+  },
+  {
+    "id": "N-ruseni-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Jakým způsobem může být minimalizována možnost rušení audiovizuálních přístrojů?",
+    "correct": "zajištěním správného uzemnění všech částí zařízení",
+    "distractors": [
+      "zvýšením výkonu vysílače",
+      "použitím co nejdelších neuzemněných propojovacích kabelů"
+    ],
+    "explanation": "Dobré **uzemnění** svede vf proudy, které by jinak tekly po stíněních kabelů, krytech přístrojů a síťových šňůrách do okolní elektroniky. Snižuje také vf napětí na kostře zařízení („horký mikrofon“).\n\nDalší opatření: dobře přizpůsobená anténa umístěná daleko od domácích rozvodů, feritové tlumivky na kabelech, filtry v síťových přívodech, co nejkratší propojovací kabely.\n\nVyšší výkon rušení zhorší a dlouhé neuzemněné kabely působí jako antény.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-004",
+    "syncHash": "b53cfa2e2c39"
+  },
+  {
+    "id": "N-ruseni-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaký je jeden z hlavních způsobu potlačení bludné vf energie na stanici?",
+    "correct": "dodržet délku uzemňovacího vodiče co nejkratší",
+    "distractors": [
+      "použít co nejdelší uzemňovací vodič, aby se snížil jeho odpor",
+      "neuzemňovat žádnou část stanice"
+    ],
+    "explanation": "**Bludná vf energie** = vf proudy, které tečou tam, kde nemají – po kostře zařízení, stínění kabelů, mikrofonu. Uzemnění ji svede pryč, ale jen pokud má **malou impedanci pro vf**.\n\nUzemňovací vodič má indukčnost, a ta s kmitočtem roste. Na vyšších kmitočtech už vodič o délce kolem λ/4 působí jako **čtvrtvlnné vedení** – na konci u zařízení se pak uzemnění chová jako izolant (vysoká impedance) a nefunguje. Proto: **co nejkratší, široký vodič** (pásek, opletení).\n\nDelší vodič nemá menší odpor – naopak větší, a hlavně větší indukčnost.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-005",
+    "syncHash": "658ba1bdb39a"
+  },
+  {
+    "id": "N-ruseni-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Nežádoucí vyzařování z vysílače může být způsobeno:",
+    "correct": "špatným stíněním vysílacího zařízení",
+    "distractors": [
+      "příliš nízkým výkonem vysílače",
+      "použitím umělé zátěže místo antény"
+    ],
+    "explanation": "Pokud kryt vysílače dobře **nestíní**, vf energie z vnitřních obvodů (oscilátory, směšovače, koncový stupeň) uniká přímo do okolí, mimo anténu – vyzařují se tak i signály, které výstupní filtr zachytit nemůže. Typicky jde o chybějící nebo uvolněné kryty, nekvalitní konektory, neblokované přívody.\n\nDalší příčiny nežádoucího vyzařování: chybějící dolní propust, přebuzení (přemodulování), parazitní oscilace.\n\nUmělá zátěž vyzařování naopak **omezuje** (výkon se mění v teplo).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 6
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-006",
+    "syncHash": "2d29e0a99d62"
+  },
+  {
+    "id": "N-ruseni-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Z hlediska možného rušení silným signálem je vhodné umístit anténu:",
+    "correct": "co nejdále od antén televizních a rozhlasových přijímačů",
+    "distractors": [
+      "co nejblíže k televizním a rozhlasovým anténám, aby byly ve stejném poli",
+      "na stejný stožár jako televizní anténu"
+    ],
+    "explanation": "Síla pole klesá se vzdáleností. Čím **dál** je vysílací anténa od přijímacích antén sousedů (TV, rozhlas, DVB-T, satelit) a od domovních rozvodů, tím menší vf napětí se na nich indukuje a tím menší je riziko rušení.\n\nProto: vysílací anténu umístit co nejvýše a nejdál, mimo zástavbu, **nikdy ne na společný stožár s TV anténou** a neprovádět napáječ podél rozvodů ani přes obytné místnosti.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-007",
+    "syncHash": "de2d2ff25ae8"
+  },
+  {
+    "id": "N-ruseni-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Špatné přizpůsobení antény má vliv na:",
+    "correct": "nežádoucí vyzařování z napáječe (souosého kabelu)",
+    "distractors": [
+      "zesílení přijímaného signálu",
+      "kmitočet vysílače"
+    ],
+    "explanation": "Při špatném přizpůsobení antény (nebo chybějícím balunu u symetrické antény) neteče veškerý proud tam, kam má. Část teče po **vnějším povrchu stínění koaxiálního kabelu** – kabel se stane součástí antény a **vyzařuje** přímo v domě, u rozvodů a přístrojů. To je častá příčina rušení elektroniky a „horkého mikrofonu“.\n\nNavíc odražený výkon zvyšuje ztráty v kabelu a zatěžuje vysílač.\n\nKmitočet vysílače přizpůsobení neovlivní, a přijímaný signál se zhoršeným přizpůsobením spíš zeslabí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 8
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-008",
+    "syncHash": "12f307ae0893"
+  },
+  {
+    "id": "N-ruseni-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Rušení příjmu zejména na krátkovlnných pásmech může být způsobeno jiné:",
+    "correct": "pulzním (spínaným) zdrojem v blízkosti přijímače, antény nebo vedení - např. nabíječka mobilního telefonu, či LED svítidlo",
+    "distractors": [
+      "dlouhým koaxiálním kabelem k anténě",
+      "použitím úzkého filtru v přijímači"
+    ],
+    "explanation": "**Spínané zdroje** (nabíječky, adaptéry, LED svítidla, měniče fotovoltaiky, napájení počítačů) pracují se strmými proudovými impulzy o kmitočtu desítek až stovek kHz. Jejich harmonické vytvářejí **širokopásmový šum a „pískání“** na celém KV. Rušení se šíří po síťových kabelech, které fungují jako antény.\n\nDnes je to nejčastější příčina vysokého šumu na KV v obytných oblastech.\n\nŘešení: najít zdroj (vypínáním jističů, přenosným přijímačem), feritové tlumivky na kabely, kvalitní odrušené zdroje, anténu dál od domu.\n\nÚzký filtr v přijímači šum naopak omezí; dlouhý koax sám o sobě rušení nezpůsobuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/ruseni",
+      "number": 9
+    },
+    "status": "draft",
+    "sameAs": "A-ruseni-009",
+    "syncHash": "235362e24db6"
+  }
+]

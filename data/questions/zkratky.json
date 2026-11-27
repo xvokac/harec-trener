@@ -1,0 +1,4322 @@
+[
+  {
+    "id": "A-zkratky-001",
+    "classes": [
+      "A"
+    ],
+    "question": "střídavý proud:",
+    "correct": "AC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Alternating Current* = střídavý proud.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 1
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-002",
+    "classes": [
+      "A"
+    ],
+    "question": "slyšen, slyšeno:",
+    "correct": "HRD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *heard* = slyšen, slyšeno.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 2
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-003",
+    "classes": [
+      "A"
+    ],
+    "question": "radioamatér:",
+    "correct": "HAM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Anglický slangový výraz pro radioamatéra; původ nejistý.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 3
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-004",
+    "classes": [
+      "A"
+    ],
+    "question": "opakovat:",
+    "correct": "RPT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *repeat* = opakovat.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 4
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-005",
+    "classes": [
+      "A"
+    ],
+    "question": "rádiový kmitočet:",
+    "correct": "RF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Radio Frequency* = rádiový (vysoký) kmitočet.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 5
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-006",
+    "classes": [
+      "A"
+    ],
+    "question": "automatické řízení úrovně",
+    "correct": "ALC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Automatic Level Control* = automatické řízení úrovně (budění) vysílače.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 6
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-007",
+    "classes": [
+      "A"
+    ],
+    "question": "přijímač:",
+    "correct": "RX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Receiver* = přijímač (X = zkratková koncovka).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 7
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-008",
+    "classes": [
+      "A"
+    ],
+    "question": "zařízení:",
+    "correct": "RIG",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *rig* = výstroj, souprava → radioamatérské zařízení.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 8
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-009",
+    "classes": [
+      "A"
+    ],
+    "question": "vše:",
+    "correct": "ALL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *all* = vše, všichni.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 9
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-010",
+    "classes": [
+      "A"
+    ],
+    "question": "automatické řízení zisku:",
+    "correct": "AGC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Automatic Gain Control* = automatické řízení zisku přijímače.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 10
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-011",
+    "classes": [
+      "A"
+    ],
+    "question": "jak?",
+    "correct": "HW?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *how?* = jak? Často „HW CPY?“ – jak mě přijímáte?",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 11
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-012",
+    "classes": [
+      "A"
+    ],
+    "question": "smích:",
+    "correct": "HI",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Smích – v Morseově abecedě (···· ··) zní jako „hihi“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 12
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-013",
+    "classes": [
+      "A"
+    ],
+    "question": "report:",
+    "correct": "RPRT, RST",
+    "distractors": [],
+    "explanation": null,
+    "hint": "RPRT z angl. *report*; RST = *Readability, Strength, Tone* (čitelnost, síla, tón).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 13
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-014",
+    "classes": [
+      "A"
+    ],
+    "question": "super vysoký kmitočet:",
+    "correct": "SHF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Super High Frequency* = super vysoký kmitočet 3–30 GHz.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 14
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-015",
+    "classes": [
+      "A"
+    ],
+    "question": "amplitudová modulace:",
+    "correct": "AM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Amplitude Modulation* = amplitudová modulace.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 15
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-016",
+    "classes": [
+      "A"
+    ],
+    "question": "opět, zase:",
+    "correct": "AGN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *again* = znovu, opět.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 16
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-017",
+    "classes": [
+      "A"
+    ],
+    "question": "já:",
+    "correct": "I",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *I* = já.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 17
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-018",
+    "classes": [
+      "A"
+    ],
+    "question": "signály:",
+    "correct": "SIGS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *signals* = signály.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 18
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-019",
+    "classes": [
+      "A"
+    ],
+    "question": "anténa:",
+    "correct": "AER, ANT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "AER z britského *aerial*, ANT z *antenna* = anténa.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 19
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-020",
+    "classes": [
+      "A"
+    ],
+    "question": "konec vysílání:",
+    "correct": "SK",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Konec spojení (···−·−), vysílá se jako jeden znak. Pomůcka: *Stop Keying*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 20
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-021",
+    "classes": [
+      "A"
+    ],
+    "question": "informace:",
+    "correct": "INFO",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *information* = informace.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 21
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-022",
+    "classes": [
+      "A"
+    ],
+    "question": "čekejte:",
+    "correct": "AS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Čekejte (·−···), vysílá se jako jeden znak. Pomůcka: *A Second*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 22
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-023",
+    "classes": [
+      "A"
+    ],
+    "question": "mezifrekvence/ kdyby:",
+    "correct": "IF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dva významy: angl. *if* = kdyby, a *intermediate frequency* = mezifrekvence.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 23
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-024",
+    "classes": [
+      "A"
+    ],
+    "question": "domluvené spojení:",
+    "correct": "SKED",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *schedule* = rozvrh, předem domluvené spojení.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 24
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-025",
+    "classes": [
+      "A"
+    ],
+    "question": "rušení rozhlasu:",
+    "correct": "BCI",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Broadcast Interference* = rušení rozhlasu.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 25
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-026",
+    "classes": [
+      "A"
+    ],
+    "question": "stanice:",
+    "correct": "STN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *station* = stanice.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 26
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-027",
+    "classes": [
+      "A"
+    ],
+    "question": "jedno postranní pásmo:",
+    "correct": "SSB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Single Side Band* = jedno postranní pásmo.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 27
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-028",
+    "classes": [
+      "A"
+    ],
+    "question": "slunečno:",
+    "correct": "SUNNY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *sunny* = slunečno.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 28
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-029",
+    "classes": [
+      "A"
+    ],
+    "question": "zavolání, značka:",
+    "correct": "CALL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *call* = volání, volací značka.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 29
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-030",
+    "classes": [
+      "A"
+    ],
+    "question": "vysílejte:",
+    "correct": "K",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Výzva k vysílání protistanice – „teď ty“. Pomůcka: **K** = klíčuj (teď je klíč tvůj).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 30
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-031",
+    "classes": [
+      "A"
+    ],
+    "question": "uzavírám stanici:",
+    "correct": "CL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *closing* = uzavírám (stanici), končím provoz.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 31
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-032",
+    "classes": [
+      "A"
+    ],
+    "question": "nízký kmitočet:",
+    "correct": "LF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Low Frequency* = nízký kmitočet (pásmo 30–300 kHz).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 32
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-033",
+    "classes": [
+      "A"
+    ],
+    "question": "krátké vlny:",
+    "correct": "SW",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Short Wave* = krátké vlny.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 33
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-034",
+    "classes": [
+      "A"
+    ],
+    "question": "špatný operátor:",
+    "correct": "LID",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Slangové označení špatného operátora (porušuje provozní zvyklosti).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 34
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-035",
+    "classes": [
+      "A"
+    ],
+    "question": "činitel stojatých vln:",
+    "correct": "PSV, SWR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "PSV česky *poměr stojatých vln*; SWR angl. *Standing Wave Ratio*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 35
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-036",
+    "classes": [
+      "A"
+    ],
+    "question": "zataženo:",
+    "correct": "OVERCAST",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *overcast* = zataženo.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 36
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-037",
+    "classes": [
+      "A"
+    ],
+    "question": "podmínky pro spojení:",
+    "correct": "CONDS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *conditions* = podmínky (šíření).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 37
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-038",
+    "classes": [
+      "A"
+    ],
+    "question": "teplota:",
+    "correct": "TEMP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *temperature* = teplota.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 38
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-039",
+    "classes": [
+      "A"
+    ],
+    "question": "staniční deník:",
+    "correct": "LOG",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *log* = lodní deník → staniční deník.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 39
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-040",
+    "classes": [
+      "A"
+    ],
+    "question": "všeobecná výzva:",
+    "correct": "CQ",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Všeobecná výzva „volám kohokoli“. Lidová pomůcka: anglicky vysloveno „seek you“ = hledám tě. Historicky z telegrafní praxe.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 40
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-041",
+    "classes": [
+      "A"
+    ],
+    "question": "pokus:",
+    "correct": "TEST",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *test* = zkouška; v praxi hlavně „CQ TEST“ = výzva v závodě (*contest*).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 41
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-042",
+    "classes": [
+      "A"
+    ],
+    "question": "děkuji:",
+    "correct": "TNX, TKS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *thanks* = děkuji.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 42
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-043",
+    "classes": [
+      "A"
+    ],
+    "question": "rušení televize:",
+    "correct": "TVI",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Television Interference* = rušení televize.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 43
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-044",
+    "classes": [
+      "A"
+    ],
+    "question": "dlouhý drát, dlouhé vlny:",
+    "correct": "LW",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dva významy: *Long Wave* = dlouhé vlny, a *Long Wire* = anténa „dlouhý drát“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 44
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-045",
+    "classes": [
+      "A"
+    ],
+    "question": "decibel:",
+    "correct": "dB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Decibel – desetina jednotky bel (podle A. G. Bella).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 45
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-046",
+    "classes": [
+      "A"
+    ],
+    "question": "vysílač:",
+    "correct": "TX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Transmitter* = vysílač.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 46
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-047",
+    "classes": [
+      "A"
+    ],
+    "question": "stejnosměrný proud:",
+    "correct": "DC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Direct Current* = stejnosměrný proud.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 47
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-048",
+    "classes": [
+      "A"
+    ],
+    "question": "k:",
+    "correct": "TO",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *to* = k, ke.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 48
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-049",
+    "classes": [
+      "A"
+    ],
+    "question": "spodní postranní pásmo:",
+    "correct": "LSB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Lower Side Band* = spodní postranní pásmo (KV pod 10 MHz).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 49
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-050",
+    "classes": [
+      "A"
+    ],
+    "question": "Mezinárodní telekomunikační unie:",
+    "correct": "ITU, UIT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "ITU angl. *International Telecommunication Union*, UIT franc. *Union internationale des télécommunications*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 50
+    },
+    "status": "imported",
+    "group": "organizace"
+  },
+  {
+    "id": "A-zkratky-051",
+    "classes": [
+      "A"
+    ],
+    "question": "Mezinárodní radioamatérská unie:",
+    "correct": "IARU",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*International Amateur Radio Union* = Mezinárodní radioamatérská unie.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 51
+    },
+    "status": "imported",
+    "group": "organizace"
+  },
+  {
+    "id": "A-zkratky-052",
+    "classes": [
+      "A"
+    ],
+    "question": "přímo:",
+    "correct": "DIRECT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *direct* = přímo; u QSL lístků poštou přímo, ne přes QSL službu (byro).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 52
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-053",
+    "classes": [
+      "A"
+    ],
+    "question": "milý, drahý:",
+    "correct": "DR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *dear* = milý, drahý („DR OM“).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 53
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-054",
+    "classes": [
+      "A"
+    ],
+    "question": "diplom:",
+    "correct": "AWARD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *award* = ocenění, diplom (za spojení se zeměmi, okresy…).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 54
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-055",
+    "classes": [
+      "A"
+    ],
+    "question": "dálkové spojení:",
+    "correct": "DX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dálkové spojení; D = *distance* (vzdálenost), X = neznámá – „velká vzdálenost“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 55
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-056",
+    "classes": [
+      "A"
+    ],
+    "question": "váš, tvůj:",
+    "correct": "UR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *your* zvukově „jůr“ = UR (váš, tvůj).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 56
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-057",
+    "classes": [
+      "A"
+    ],
+    "question": "elektronický klíč:",
+    "correct": "ELBUG",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Electronic bug* = elektronický klíč.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 57
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-058",
+    "classes": [
+      "A"
+    ],
+    "question": "z, ze:",
+    "correct": "DE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z francouzštiny/latiny *de* = od, z. „OK1ABC DE OK2XYZ“ = OK1ABC, zde OK2XYZ.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 58
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-059",
+    "classes": [
+      "A"
+    ],
+    "question": "za:",
+    "correct": "FER",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *for* (hovorově „fer“) = za, pro.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 59
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-060",
+    "classes": [
+      "A"
+    ],
+    "question": "pěkný, výborný:",
+    "correct": "FB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Fine business* = pěkné, výborné (původně obchodní telegrafní žargon).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 60
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-061",
+    "classes": [
+      "A"
+    ],
+    "question": "elektronky:",
+    "correct": "TBS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *tubes* = elektronky.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 61
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-062",
+    "classes": [
+      "A"
+    ],
+    "question": "velmi pěkný:",
+    "correct": "UFB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Ultra fine business* = velmi pěkné.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 62
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-063",
+    "classes": [
+      "A"
+    ],
+    "question": "kmitočtová modulace:",
+    "correct": "FM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Frequency Modulation* = kmitočtová modulace.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 63
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-064",
+    "classes": [
+      "A"
+    ],
+    "question": "jen:",
+    "correct": "ONLY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *only* = jen, pouze.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 64
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-065",
+    "classes": [
+      "A"
+    ],
+    "question": "přítel:",
+    "correct": "OM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Old man* = „starý brachu“, přítel – oslovení radioamatéra bez ohledu na věk.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 65
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-066",
+    "classes": [
+      "A"
+    ],
+    "question": "dobré odpoledne:",
+    "correct": "GA",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dva významy: *go ahead* = pokračujte (ve spojení) a *good afternoon* = dobré odpoledne (pozdrav).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 66
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-067",
+    "classes": [
+      "A"
+    ],
+    "question": "dobré ráno:",
+    "correct": "GM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good morning* = dobré ráno.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 67
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-068",
+    "classes": [
+      "A"
+    ],
+    "question": "dobrý večer:",
+    "correct": "GE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good evening* = dobrý večer.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 68
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-069",
+    "classes": [
+      "A"
+    ],
+    "question": "sbohem:",
+    "correct": "GB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good bye* = sbohem, na shledanou.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 69
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-070",
+    "classes": [
+      "A"
+    ],
+    "question": "znovu:",
+    "correct": "CUAGN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*See you again*: C = see, U = you, AGN = again – znovu na shledanou.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 70
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-071",
+    "classes": [
+      "A"
+    ],
+    "question": "koncesovaný:",
+    "correct": "LIS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *licensed* = koncesovaný (s oprávněním).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 71
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-072",
+    "classes": [
+      "A"
+    ],
+    "question": "nekoncesovaný:",
+    "correct": "UNLIS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *unlicensed* = nekoncesovaný (bez oprávnění).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 72
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-073",
+    "classes": [
+      "A"
+    ],
+    "question": "transceiver:",
+    "correct": "TRX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Transceiver* = vysílač + přijímač v jednom.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 73
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-074",
+    "classes": [
+      "A"
+    ],
+    "question": "prvek, element:",
+    "correct": "EL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *element* = prvek (antény), např. „5 EL YAGI“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 74
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-075",
+    "classes": [
+      "A"
+    ],
+    "question": "ultravysoký kmitočet:",
+    "correct": "UHF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Ultra High Frequency* = ultravysoký kmitočet 300 MHz – 3 GHz (např. 70 cm).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 75
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-076",
+    "classes": [
+      "A"
+    ],
+    "question": "můj:",
+    "correct": "my",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *my* = můj.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 76
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-077",
+    "classes": [
+      "A"
+    ],
+    "question": "proměnný oscilátor:",
+    "correct": "VFO",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Variable Frequency Oscillator* = proměnný (laditelný) oscilátor.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 77
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-078",
+    "classes": [
+      "A"
+    ],
+    "question": "ne:",
+    "correct": "NO",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *no* = ne.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 78
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-079",
+    "classes": [
+      "A"
+    ],
+    "question": "obálka s adresou a známkou:",
+    "correct": "SASE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *self-addressed stamped envelope* = obálka se zpáteční adresou a známkou (pro QSL).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 79
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-080",
+    "classes": [
+      "A"
+    ],
+    "question": "telegrafie, netlumená vlna:",
+    "correct": "CW",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Continuous Wave* = netlumená (nepřerušovaná) vlna → telegrafie.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 80
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-081",
+    "classes": [
+      "A"
+    ],
+    "question": "světový čas koordinovaný:",
+    "correct": "UTC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Coordinated Universal Time* – koordinovaný světový čas (zkratka je kompromis angl. CUT a franc. TUC). ČR: SEČ = UTC + 1 h.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 81
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-082",
+    "classes": [
+      "A"
+    ],
+    "question": "velmi vysoký kmitočet:",
+    "correct": "VHF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Very High Frequency* = velmi vysoký kmitočet 30–300 MHz (např. 2 m).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 82
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-083",
+    "classes": [
+      "A"
+    ],
+    "question": "v pořádku:",
+    "correct": "OK",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Mezinárodní *OK* = v pořádku. (OK je zároveň prefix ČR.)",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 83
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-084",
+    "classes": [
+      "A"
+    ],
+    "question": "fonie:",
+    "correct": "FONE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *phone* (telephony) = fonie, hlasový provoz.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 84
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-085",
+    "classes": [
+      "A"
+    ],
+    "question": "přes, prostřednictvím:",
+    "correct": "VIA",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z latiny *via* = cestou, přes. „QSL VIA OK1XYZ“ = lístek přes manažera.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 85
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-086",
+    "classes": [
+      "A"
+    ],
+    "question": "operátor:",
+    "correct": "OP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *operator* = operátor.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 86
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-087",
+    "classes": [
+      "A"
+    ],
+    "question": "velmi:",
+    "correct": "VY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *very* = velmi.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 87
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-088",
+    "classes": [
+      "A"
+    ],
+    "question": "pracoval, pracující:",
+    "correct": "WKD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *worked* = pracoval (navázal spojení).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 88
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-089",
+    "classes": [
+      "A"
+    ],
+    "question": "radioamatérská družice:",
+    "correct": "OSCAR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Orbiting Satellite Carrying Amateur Radio* – označení radioamatérských družic.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 89
+    },
+    "status": "imported",
+    "group": "organizace"
+  },
+  {
+    "id": "A-zkratky-090",
+    "classes": [
+      "A"
+    ],
+    "question": "dobrý den:",
+    "correct": "GD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good day* = dobrý den.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 90
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-091",
+    "classes": [
+      "A"
+    ],
+    "question": "watty:",
+    "correct": "WTTS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *watts* = watty.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 91
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-092",
+    "classes": [
+      "A"
+    ],
+    "question": "počasí:",
+    "correct": "WX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *weather* = počasí.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 92
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-093",
+    "classes": [
+      "A"
+    ],
+    "question": "štěstí, hodně štěstí:",
+    "correct": "GL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good luck* = hodně štěstí.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 93
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-094",
+    "classes": [
+      "A"
+    ],
+    "question": "oblačno:",
+    "correct": "CLOUDY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *cloudy* = oblačno.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 94
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-095",
+    "classes": [
+      "A"
+    ],
+    "question": "rád, potěšen:",
+    "correct": "GLD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *glad* = rád, potěšen.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 95
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-096",
+    "classes": [
+      "A"
+    ],
+    "question": "koncový stupeň:",
+    "correct": "PA",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Power amplifier* = koncový (výkonový) zesilovač.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 96
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-097",
+    "classes": [
+      "A"
+    ],
+    "question": "manželka:",
+    "correct": "XYL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Ex-young lady* = manželka (bývalá slečna).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 97
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-098",
+    "classes": [
+      "A"
+    ],
+    "question": "špičkový výkon:",
+    "correct": "PEP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Peak Envelope Power* = špičkový výkon (ve špičce modulační obálky).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 98
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-099",
+    "classes": [
+      "A"
+    ],
+    "question": "slečna, přítelkyně:",
+    "correct": "YL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Young lady* = slečna, radioamatérka.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 99
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-100",
+    "classes": [
+      "A"
+    ],
+    "question": "prosím:",
+    "correct": "PSE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *please* = prosím.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 100
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-101",
+    "classes": [
+      "A"
+    ],
+    "question": "dobrou noc:",
+    "correct": "GN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good night* = dobrou noc.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 101
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-102",
+    "classes": [
+      "A"
+    ],
+    "question": "výkon:",
+    "correct": "PWR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *power* = výkon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 102
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-103",
+    "classes": [
+      "A"
+    ],
+    "question": "srdečný pozdrav:",
+    "correct": "73",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Srdečný pozdrav. Číselný kód z telegrafní praxe 19. století; píše se „73“, ne „73s“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 103
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-104",
+    "classes": [
+      "A"
+    ],
+    "question": "polibek:",
+    "correct": "88",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Polibek (*love and kisses*), číselný kód z telegrafní praxe – pro YL.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 104
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-105",
+    "classes": [
+      "A"
+    ],
+    "question": "země, uzemnění:",
+    "correct": "GND",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *ground* = země, uzemnění.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 105
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-106",
+    "classes": [
+      "A"
+    ],
+    "question": "správně přijato:",
+    "correct": "R",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *received* / *roger* = přijato, rozumím.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 106
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-107",
+    "classes": [
+      "A"
+    ],
+    "question": "zmiz!:",
+    "correct": "99",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Zmiz! Hrubý číselný kód z telegrafní praxe – znát, ale nepoužívat.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 107
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-108",
+    "classes": [
+      "A"
+    ],
+    "question": "staniční lístek nezašlu:",
+    "correct": "QSLN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "QSL + N (*no*) = staniční lístek nezašlu.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 108
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-109",
+    "classes": [
+      "A"
+    ],
+    "question": "konec relace:",
+    "correct": "AR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Konec relace (·−·−·), vysílá se jako jeden znak. Pomůcka: *All Right*, hotovo.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 109
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-110",
+    "classes": [
+      "A"
+    ],
+    "question": "přerušit:",
+    "correct": "BK",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *break* = přerušit; krátké předání slova bez opakování značek.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 110
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-111",
+    "classes": [
+      "A"
+    ],
+    "question": "doufat:",
+    "correct": "HPE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *hope* = doufat.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 111
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-112",
+    "classes": [
+      "A"
+    ],
+    "question": "automatické řízení hlasitosti:",
+    "correct": "AVC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Automatic Volume Control* = automatické řízení hlasitosti.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 112
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-113",
+    "classes": [
+      "A"
+    ],
+    "question": "podmínky pro dálkové spojení:",
+    "correct": "CONDX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Conditions* + DX = podmínky pro dálková spojení.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 113
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "A-zkratky-114",
+    "classes": [
+      "A"
+    ],
+    "question": "asi, přibližně:",
+    "correct": "ABT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *about* = asi, přibližně.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 114
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-115",
+    "classes": [
+      "A"
+    ],
+    "question": "poloautomatický klíč:",
+    "correct": "BUG",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *bug* = brouk – přezdívka mechanického poloautomatického klíče.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 115
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-116",
+    "classes": [
+      "A"
+    ],
+    "question": "zde, tady:",
+    "correct": "HR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *here* = zde, tady.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 116
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-117",
+    "classes": [
+      "A"
+    ],
+    "question": "pokračujte:",
+    "correct": "GA",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dva významy: *go ahead* = pokračujte (ve spojení) a *good afternoon* = dobré odpoledne (pozdrav).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 117
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-118",
+    "classes": [
+      "A"
+    ],
+    "question": "potvrdit:",
+    "correct": "CFM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *confirm* = potvrdit.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 118
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-119",
+    "classes": [
+      "A"
+    ],
+    "question": "a:",
+    "correct": "ES",
+    "distractors": [],
+    "explanation": null,
+    "hint": "= a (angl. *and*). V americké Morseově abecedě zněl znak „&“ podobně jako E S.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 119
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-120",
+    "classes": [
+      "A"
+    ],
+    "question": "dolů:",
+    "correct": "DWN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *down* = dolů (níž v kmitočtu).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 120
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-121",
+    "classes": [
+      "A"
+    ],
+    "question": "zapsat, porozumět:",
+    "correct": "CPI, CPY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *copy* = zapsat, přijmout, rozumět.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 121
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-122",
+    "classes": [
+      "A"
+    ],
+    "question": "šťastný:",
+    "correct": "HPY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *happy* = šťastný.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 122
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-123",
+    "classes": [
+      "A"
+    ],
+    "question": "klíč:",
+    "correct": "KY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *key* = (telegrafní) klíč.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 123
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-124",
+    "classes": [
+      "A"
+    ],
+    "question": "později na shledanou:",
+    "correct": "CUL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*See you later*: C = see, U = you, L = later – na shledanou později.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 124
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-125",
+    "classes": [
+      "A"
+    ],
+    "question": "začátek relace:",
+    "correct": "KA",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Začátek relace (−·−·−), vysílá se jako jeden znak.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 125
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-126",
+    "classes": [
+      "A"
+    ],
+    "question": "nic:",
+    "correct": "NIL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z latiny *nil* = nic (nic jsem nepřijal).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 126
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-127",
+    "classes": [
+      "A"
+    ],
+    "question": "brzy:",
+    "correct": "SN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *soon* = brzy.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 127
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-128",
+    "classes": [
+      "A"
+    ],
+    "question": "krátkovlnný posluchač:",
+    "correct": "SWL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Short wave listener* = krátkovlnný posluchač.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 128
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "A-zkratky-129",
+    "classes": [
+      "A"
+    ],
+    "question": "jistě, určitě:",
+    "correct": "SURE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *sure* = jistě.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 129
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-130",
+    "classes": [
+      "A"
+    ],
+    "question": "lituji, bohužel:",
+    "correct": "SRI, SRY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *sorry* = lituji, promiňte.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 130
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-131",
+    "classes": [
+      "A"
+    ],
+    "question": "metr:",
+    "correct": "MTR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *meter* = metr (i měřidlo).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 131
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "A-zkratky-132",
+    "classes": [
+      "A"
+    ],
+    "question": "blízko, u:",
+    "correct": "NR, NEAR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *near* = blízko, u.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 132
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-133",
+    "classes": [
+      "A"
+    ],
+    "question": "síť:",
+    "correct": "NET",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *net* = síť – pravidelné setkání stanic na kmitočtu v daný čas.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 133
+    },
+    "status": "imported",
+    "group": "organizace"
+  },
+  {
+    "id": "A-zkratky-134",
+    "classes": [
+      "A"
+    ],
+    "question": "přijal, přijato:",
+    "correct": "RCVD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *received* = přijato.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 134
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-135",
+    "classes": [
+      "A"
+    ],
+    "question": "poslat, zaslat:",
+    "correct": "SEND",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *send* = poslat, vyslat.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 135
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-136",
+    "classes": [
+      "A"
+    ],
+    "question": "nahoru:",
+    "correct": "UP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *up* = nahoru (výš v kmitočtu), např. „UP 5“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 136
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "A-zkratky-137",
+    "classes": [
+      "A"
+    ],
+    "question": "Vánoce:",
+    "correct": "XMAS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *Christmas* = Vánoce; X je řecké písmeno chí, první písmeno slova Kristus.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 137
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "A-zkratky-138",
+    "classes": [
+      "A"
+    ],
+    "question": "horní postranní pásmo:",
+    "correct": "USB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Upper Side Band* = horní postranní pásmo (KV nad 10 MHz, VKV).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 138
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-139",
+    "classes": [
+      "A"
+    ],
+    "question": "rušení rádiového kmitočtu:",
+    "correct": "RFI",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Radio Frequency Interference* = rušení rádiovým kmitočtem.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 139
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "A-zkratky-140",
+    "classes": [
+      "A"
+    ],
+    "question": "přecházím na poslech pro určitou stanici:",
+    "correct": "KN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "K + N: vysílej, ale **jen** volaná stanice, Nikdo jiný. Vysílá se jako jeden znak (−·−−·).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/zkratky",
+      "number": 140
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-001",
+    "classes": [
+      "N"
+    ],
+    "question": "střídavý proud:",
+    "correct": "AC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Alternating Current* = střídavý proud.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 1
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-002",
+    "classes": [
+      "N"
+    ],
+    "question": "klíč:",
+    "correct": "KY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *key* = (telegrafní) klíč.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 2
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-003",
+    "classes": [
+      "N"
+    ],
+    "question": "radioamatér:",
+    "correct": "HAM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Anglický slangový výraz pro radioamatéra; původ nejistý.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 3
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-004",
+    "classes": [
+      "N"
+    ],
+    "question": "opakovat:",
+    "correct": "RPT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *repeat* = opakovat.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 4
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-005",
+    "classes": [
+      "N"
+    ],
+    "question": "děkuji pěkně:",
+    "correct": "DP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Česká zkratka: **D**ěkuji **P**ěkně.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 5
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-006",
+    "classes": [
+      "N"
+    ],
+    "question": "vysoký kmitočet:",
+    "correct": "HF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*High Frequency* = vysoký kmitočet, krátké vlny 3–30 MHz.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 6
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-007",
+    "classes": [
+      "N"
+    ],
+    "question": "zvukový kmitočet:",
+    "correct": "AF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Audio Frequency* = zvukový (nízký) kmitočet.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 7
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-008",
+    "classes": [
+      "N"
+    ],
+    "question": "vysoké napětí:",
+    "correct": "HV, VN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "HV angl. *High Voltage*; VN česky *vysoké napětí*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 8
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-009",
+    "classes": [
+      "N"
+    ],
+    "question": "automatické řízení zisku:",
+    "correct": "AGC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Automatic Gain Control* = automatické řízení zisku přijímače.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 9
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-010",
+    "classes": [
+      "N"
+    ],
+    "question": "přijímač:",
+    "correct": "RX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Receiver* = přijímač (X = zkratková koncovka).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 10
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-011",
+    "classes": [
+      "N"
+    ],
+    "question": "zařízení:",
+    "correct": "RIG",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *rig* = výstroj, souprava → radioamatérské zařízení.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 11
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-012",
+    "classes": [
+      "N"
+    ],
+    "question": "jak?",
+    "correct": "HW?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *how?* = jak? Často „HW CPY?“ – jak mě přijímáte?",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 12
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-013",
+    "classes": [
+      "N"
+    ],
+    "question": "signály:",
+    "correct": "SIGS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *signals* = signály.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 13
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "N-zkratky-014",
+    "classes": [
+      "N"
+    ],
+    "question": "amplitudová modulace:",
+    "correct": "AM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Amplitude Modulation* = amplitudová modulace.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 14
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-015",
+    "classes": [
+      "N"
+    ],
+    "question": "opět, zase:",
+    "correct": "AGN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *again* = znovu, opět.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 15
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-016",
+    "classes": [
+      "N"
+    ],
+    "question": "anténa:",
+    "correct": "AER, ANT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "AER z britského *aerial*, ANT z *antenna* = anténa.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 16
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-017",
+    "classes": [
+      "N"
+    ],
+    "question": "konec vysílání:",
+    "correct": "SK",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Konec spojení (···−·−), vysílá se jako jeden znak. Pomůcka: *Stop Keying*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 17
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-018",
+    "classes": [
+      "N"
+    ],
+    "question": "čekejte:",
+    "correct": "AS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Čekejte (·−···), vysílá se jako jeden znak. Pomůcka: *A Second*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 18
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-019",
+    "classes": [
+      "N"
+    ],
+    "question": "domluvené spojení:",
+    "correct": "SKED",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *schedule* = rozvrh, předem domluvené spojení.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 19
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-020",
+    "classes": [
+      "N"
+    ],
+    "question": "blízko, u:",
+    "correct": "NR, NEAR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *near* = blízko, u.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 20
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-021",
+    "classes": [
+      "N"
+    ],
+    "question": "stanice:",
+    "correct": "STN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *station* = stanice.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 21
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-022",
+    "classes": [
+      "N"
+    ],
+    "question": "jedno postranní pásmo:",
+    "correct": "SSB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Single Side Band* = jedno postranní pásmo.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 22
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-023",
+    "classes": [
+      "N"
+    ],
+    "question": "příkon:",
+    "correct": "INPT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *input* = vstup, příkon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 23
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-024",
+    "classes": [
+      "N"
+    ],
+    "question": "záznějový oscilátor:",
+    "correct": "BFO",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Beat Frequency Oscillator* = záznějový oscilátor (pro CW a SSB).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 24
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-025",
+    "classes": [
+      "N"
+    ],
+    "question": "slunečno:",
+    "correct": "SUNNY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *sunny* = slunečno.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 25
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "N-zkratky-026",
+    "classes": [
+      "N"
+    ],
+    "question": "zavolání, značka:",
+    "correct": "CALL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *call* = volání, volací značka.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 26
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-027",
+    "classes": [
+      "N"
+    ],
+    "question": "vysílejte:",
+    "correct": "K",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Výzva k vysílání protistanice – „teď ty“. Pomůcka: **K** = klíčuj (teď je klíč tvůj).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 27
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-028",
+    "classes": [
+      "N"
+    ],
+    "question": "uzavírám stanici:",
+    "correct": "CL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *closing* = uzavírám (stanici), končím provoz.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 28
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-029",
+    "classes": [
+      "N"
+    ],
+    "question": "nízký kmitočet:",
+    "correct": "LF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Low Frequency* = nízký kmitočet (pásmo 30–300 kHz).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 29
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-030",
+    "classes": [
+      "N"
+    ],
+    "question": "lituji, bohužel:",
+    "correct": "SRI, SRY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *sorry* = lituji, promiňte.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 30
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-031",
+    "classes": [
+      "N"
+    ],
+    "question": "špatný operátor:",
+    "correct": "LID",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Slangové označení špatného operátora (porušuje provozní zvyklosti).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 31
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-032",
+    "classes": [
+      "N"
+    ],
+    "question": "děkuji:",
+    "correct": "TNX, TKS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *thanks* = děkuji.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 32
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-033",
+    "classes": [
+      "N"
+    ],
+    "question": "činitel stojatých vln:",
+    "correct": "PSV, SWR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "PSV česky *poměr stojatých vln*; SWR angl. *Standing Wave Ratio*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 33
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-034",
+    "classes": [
+      "N"
+    ],
+    "question": "staniční deník:",
+    "correct": "LOG",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *log* = lodní deník → staniční deník.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 34
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-035",
+    "classes": [
+      "N"
+    ],
+    "question": "všeobecná výzva:",
+    "correct": "CQ",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Všeobecná výzva „volám kohokoli“. Lidová pomůcka: anglicky vysloveno „seek you“ = hledám tě. Historicky z telegrafní praxe.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 35
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-036",
+    "classes": [
+      "N"
+    ],
+    "question": "vysílač:",
+    "correct": "TX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Transmitter* = vysílač.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 36
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-037",
+    "classes": [
+      "N"
+    ],
+    "question": "rušení televize:",
+    "correct": "TVI",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Television Interference* = rušení televize.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 37
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-038",
+    "classes": [
+      "N"
+    ],
+    "question": "dlouhý drát, dlouhé vlny:",
+    "correct": "LW",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dva významy: *Long Wave* = dlouhé vlny, a *Long Wire* = anténa „dlouhý drát“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 38
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-039",
+    "classes": [
+      "N"
+    ],
+    "question": "stejnosměrný proud:",
+    "correct": "DC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Direct Current* = stejnosměrný proud.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 39
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-040",
+    "classes": [
+      "N"
+    ],
+    "question": "mikrofon:",
+    "correct": "MIKE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. hovorově *mike* = mikrofon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 40
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-041",
+    "classes": [
+      "N"
+    ],
+    "question": "spodní postranní pásmo:",
+    "correct": "LSB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Lower Side Band* = spodní postranní pásmo (KV pod 10 MHz).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 41
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-042",
+    "classes": [
+      "N"
+    ],
+    "question": "Mezinárodní telekomunikační unie:",
+    "correct": "ITU, UIT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "ITU angl. *International Telecommunication Union*, UIT franc. *Union internationale des télécommunications*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 42
+    },
+    "status": "imported",
+    "group": "organizace"
+  },
+  {
+    "id": "N-zkratky-043",
+    "classes": [
+      "N"
+    ],
+    "question": "Mezinárodní radioamatérská unie:",
+    "correct": "IARU",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*International Amateur Radio Union* = Mezinárodní radioamatérská unie.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 43
+    },
+    "status": "imported",
+    "group": "organizace"
+  },
+  {
+    "id": "N-zkratky-044",
+    "classes": [
+      "N"
+    ],
+    "question": "milý, drahý:",
+    "correct": "DR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *dear* = milý, drahý („DR OM“).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 44
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-045",
+    "classes": [
+      "N"
+    ],
+    "question": "špatný, špatně:",
+    "correct": "BD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *bad* = špatný, špatně.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 45
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-046",
+    "classes": [
+      "N"
+    ],
+    "question": "jméno:",
+    "correct": "NAME",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *name* = jméno.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 46
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-047",
+    "classes": [
+      "N"
+    ],
+    "question": "dálkové spojení:",
+    "correct": "DX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dálkové spojení; D = *distance* (vzdálenost), X = neznámá – „velká vzdálenost“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 47
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "N-zkratky-048",
+    "classes": [
+      "N"
+    ],
+    "question": "vy, ty:",
+    "correct": "U",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *you* zvukově = U (vy, ty).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 48
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-049",
+    "classes": [
+      "N"
+    ],
+    "question": "váš, tvůj:",
+    "correct": "UR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *your* zvukově „jůr“ = UR (váš, tvůj).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 49
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-050",
+    "classes": [
+      "N"
+    ],
+    "question": "elektronický klíč:",
+    "correct": "ELBUG",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Electronic bug* = elektronický klíč.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 50
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-051",
+    "classes": [
+      "N"
+    ],
+    "question": "z, ze:",
+    "correct": "DE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z francouzštiny/latiny *de* = od, z. „OK1ABC DE OK2XYZ“ = OK1ABC, zde OK2XYZ.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 51
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-052",
+    "classes": [
+      "N"
+    ],
+    "question": "za:",
+    "correct": "FER",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *for* (hovorově „fer“) = za, pro.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 52
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-053",
+    "classes": [
+      "N"
+    ],
+    "question": "promiň, promiňte:",
+    "correct": "EXCUS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *excuse* = promiňte.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 53
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-054",
+    "classes": [
+      "N"
+    ],
+    "question": "nyní:",
+    "correct": "NW",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *now* = nyní.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 54
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-055",
+    "classes": [
+      "N"
+    ],
+    "question": "šťastný:",
+    "correct": "HPY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *happy* = šťastný.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 55
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-056",
+    "classes": [
+      "N"
+    ],
+    "question": "velmi pěkný:",
+    "correct": "UFB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Ultra fine business* = velmi pěkné.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 56
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-057",
+    "classes": [
+      "N"
+    ],
+    "question": "kmitočtová modulace:",
+    "correct": "FM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Frequency Modulation* = kmitočtová modulace.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 57
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-058",
+    "classes": [
+      "N"
+    ],
+    "question": "zapsat, porozumět:",
+    "correct": "CPI, CPY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *copy* = zapsat, přijmout, rozumět.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 58
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-059",
+    "classes": [
+      "N"
+    ],
+    "question": "znovu na shledanou:",
+    "correct": "CUAGN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*See you again*: C = see, U = you, AGN = again – znovu na shledanou.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 59
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-060",
+    "classes": [
+      "N"
+    ],
+    "question": "proměnný oscilátor:",
+    "correct": "VFO",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Variable Frequency Oscillator* = proměnný (laditelný) oscilátor.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 60
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-061",
+    "classes": [
+      "N"
+    ],
+    "question": "přítel:",
+    "correct": "OM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Old man* = „starý brachu“, přítel – oslovení radioamatéra bez ohledu na věk.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 61
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-062",
+    "classes": [
+      "N"
+    ],
+    "question": "dobré odpoledne:",
+    "correct": "GA",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dva významy: *go ahead* = pokračujte (ve spojení) a *good afternoon* = dobré odpoledne (pozdrav).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 62
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-063",
+    "classes": [
+      "N"
+    ],
+    "question": "dobré ráno:",
+    "correct": "GM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good morning* = dobré ráno.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 63
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-064",
+    "classes": [
+      "N"
+    ],
+    "question": "dobrý večer:",
+    "correct": "GE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good evening* = dobrý večer.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 64
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-065",
+    "classes": [
+      "N"
+    ],
+    "question": "horní postranní pásmo:",
+    "correct": "USB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Upper Side Band* = horní postranní pásmo (KV nad 10 MHz, VKV).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 65
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-066",
+    "classes": [
+      "N"
+    ],
+    "question": "automatické řízení hlasitosti:",
+    "correct": "AVC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Automatic Volume Control* = automatické řízení hlasitosti.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 66
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-067",
+    "classes": [
+      "N"
+    ],
+    "question": "telegrafie, netlumená vlna:",
+    "correct": "CW",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Continuous Wave* = netlumená (nepřerušovaná) vlna → telegrafie.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 67
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-068",
+    "classes": [
+      "N"
+    ],
+    "question": "ultravysoký kmitočet:",
+    "correct": "UHF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Ultra High Frequency* = ultravysoký kmitočet 300 MHz – 3 GHz (např. 70 cm).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 68
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-069",
+    "classes": [
+      "N"
+    ],
+    "question": "krátkovlnný posluchač:",
+    "correct": "SWL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Short wave listener* = krátkovlnný posluchač.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 69
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-070",
+    "classes": [
+      "N"
+    ],
+    "question": "pracoval, pracující:",
+    "correct": "WKD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *worked* = pracoval (navázal spojení).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 70
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-071",
+    "classes": [
+      "N"
+    ],
+    "question": "světový čas koordinovaný:",
+    "correct": "UTC",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Coordinated Universal Time* – koordinovaný světový čas (zkratka je kompromis angl. CUT a franc. TUC). ČR: SEČ = UTC + 1 h.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 71
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "N-zkratky-072",
+    "classes": [
+      "N"
+    ],
+    "question": "velmi vysoký kmitočet:",
+    "correct": "VHF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Very High Frequency* = velmi vysoký kmitočet 30–300 MHz (např. 2 m).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 72
+    },
+    "status": "imported",
+    "group": "kmitocty"
+  },
+  {
+    "id": "N-zkratky-073",
+    "classes": [
+      "N"
+    ],
+    "question": "velmi:",
+    "correct": "VY",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *very* = velmi.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 73
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-074",
+    "classes": [
+      "N"
+    ],
+    "question": "v pořádku:",
+    "correct": "OK",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Mezinárodní *OK* = v pořádku. (OK je zároveň prefix ČR.)",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 74
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-075",
+    "classes": [
+      "N"
+    ],
+    "question": "počasí:",
+    "correct": "WX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *weather* = počasí.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 75
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "N-zkratky-076",
+    "classes": [
+      "N"
+    ],
+    "question": "nahoru:",
+    "correct": "UP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *up* = nahoru (výš v kmitočtu), např. „UP 5“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 76
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-077",
+    "classes": [
+      "N"
+    ],
+    "question": "potvrdit:",
+    "correct": "CFM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *confirm* = potvrdit.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 77
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-078",
+    "classes": [
+      "N"
+    ],
+    "question": "výstupní výkon:",
+    "correct": "OUTPUT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *output* = výstup, výstupní výkon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 78
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-079",
+    "classes": [
+      "N"
+    ],
+    "question": "rád, potěšen:",
+    "correct": "GLD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *glad* = rád, potěšen.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 79
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-080",
+    "classes": [
+      "N"
+    ],
+    "question": "štěstí, hodně štěstí:",
+    "correct": "GL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Good luck* = hodně štěstí.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 80
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-081",
+    "classes": [
+      "N"
+    ],
+    "question": "koncový stupeň:",
+    "correct": "PA",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Power amplifier* = koncový (výkonový) zesilovač.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 81
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-082",
+    "classes": [
+      "N"
+    ],
+    "question": "země, uzemnění:",
+    "correct": "GND",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *ground* = země, uzemnění.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 82
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-083",
+    "classes": [
+      "N"
+    ],
+    "question": "špičkový výkon:",
+    "correct": "PEP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Peak Envelope Power* = špičkový výkon (ve špičce modulační obálky).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 83
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-084",
+    "classes": [
+      "N"
+    ],
+    "question": "greenwichský čas:",
+    "correct": "GMT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Greenwich Mean Time* – greenwichský čas; v praxi totožný s UTC.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 84
+    },
+    "status": "imported",
+    "group": "podminky"
+  },
+  {
+    "id": "N-zkratky-085",
+    "classes": [
+      "N"
+    ],
+    "question": "slečna, přítelkyně:",
+    "correct": "YL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Young lady* = slečna, radioamatérka.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 85
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-086",
+    "classes": [
+      "N"
+    ],
+    "question": "prosím:",
+    "correct": "PSE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *please* = prosím.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 86
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-087",
+    "classes": [
+      "N"
+    ],
+    "question": "pokračujte:",
+    "correct": "GA",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Dva významy: *go ahead* = pokračujte (ve spojení) a *good afternoon* = dobré odpoledne (pozdrav).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 87
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-088",
+    "classes": [
+      "N"
+    ],
+    "question": "výkon:",
+    "correct": "PWR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *power* = výkon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 88
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-089",
+    "classes": [
+      "N"
+    ],
+    "question": "srdečný pozdrav:",
+    "correct": "73",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Srdečný pozdrav. Číselný kód z telegrafní praxe 19. století; píše se „73“, ne „73s“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 89
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-090",
+    "classes": [
+      "N"
+    ],
+    "question": "polibek:",
+    "correct": "88",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Polibek (*love and kisses*), číselný kód z telegrafní praxe – pro YL.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 90
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-091",
+    "classes": [
+      "N"
+    ],
+    "question": "správně přijato:",
+    "correct": "R",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *received* / *roger* = přijato, rozumím.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 91
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-092",
+    "classes": [
+      "N"
+    ],
+    "question": "zmiz!:",
+    "correct": "99",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Zmiz! Hrubý číselný kód z telegrafní praxe – znát, ale nepoužívat.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 92
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-093",
+    "classes": [
+      "N"
+    ],
+    "question": "přerušit:",
+    "correct": "BK",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *break* = přerušit; krátké předání slova bez opakování značek.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 93
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-094",
+    "classes": [
+      "N"
+    ],
+    "question": "nekoncesovaný:",
+    "correct": "UNLIS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *unlicensed* = nekoncesovaný (bez oprávnění).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 94
+    },
+    "status": "imported",
+    "group": "pozdravy"
+  },
+  {
+    "id": "N-zkratky-095",
+    "classes": [
+      "N"
+    ],
+    "question": "transceiver:",
+    "correct": "TRX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "*Transceiver* = vysílač + přijímač v jednom.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 95
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-096",
+    "classes": [
+      "N"
+    ],
+    "question": "přijal, přijato:",
+    "correct": "RCVD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *received* = přijato.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 96
+    },
+    "status": "imported",
+    "group": "spojeni"
+  },
+  {
+    "id": "N-zkratky-097",
+    "classes": [
+      "N"
+    ],
+    "question": "zde, tady:",
+    "correct": "HR",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *here* = zde, tady.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 97
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-098",
+    "classes": [
+      "N"
+    ],
+    "question": "doufat:",
+    "correct": "HPE",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z angl. *hope* = doufat.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 98
+    },
+    "status": "imported",
+    "group": "slova"
+  },
+  {
+    "id": "N-zkratky-099",
+    "classes": [
+      "N"
+    ],
+    "question": "poloautomatický klíč:",
+    "correct": "BUG",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Angl. *bug* = brouk – přezdívka mechanického poloautomatického klíče.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 99
+    },
+    "status": "imported",
+    "group": "technika"
+  },
+  {
+    "id": "N-zkratky-100",
+    "classes": [
+      "N"
+    ],
+    "question": "nic:",
+    "correct": "NIL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Z latiny *nil* = nic (nic jsem nepřijal).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/zkratky",
+      "number": 100
+    },
+    "status": "imported",
+    "group": "spojeni"
+  }
+]

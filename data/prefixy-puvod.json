@@ -1,0 +1,396 @@
+{
+  "_info": "Pomůcky k prefixům. Klíč = země přesně podle znění otázky ČTÚ (bez dvojtečky). Zdroj pro scripts/apply-hints.mjs a přehled PREFIXY.md.",
+  "title": "Prefixy volacích značek – přehled podle oblastí",
+  "intro": "Série volacích značek přiděluje státům **ITU** – většinou bez vztahu k názvu země, takže skutečný „původ“ prefixy obvykle nemají. Pomůcky proto stavějí hlavně na **systému**, který v prefixech je:\n\n- **Zvláštní území a ostrovy** mají často prefix mateřské země **+ číslici**: EA6 Baleáry, EA8 Kanárské ostrovy, EA9 Ceuta a Melilla, SV5 Dodekanés, SV9 Kréta, IS0 Sardinie, OH0 Alandy, HB0 Lichtenštejnsko.\n- **Britské ostrovy** mají **G + písmeno oblasti** (GW Wales, GI Severní Irsko, GJ Jersey, GU Guernsey, GD Ostrov Man, GM Skotsko); novější řada začíná M (MW, MI, MJ…).\n- **Nástupnické státy** převzaly nebo dostaly nové série: SSSR → U… (Rusko UA, Ukrajina UR); Jugoslávie → YU (Srbsko) a nové prefixy s číslicí (9A, S5, E7, Z3, 4O); Československo → OK/OL a OM.\n- Někde prefix **náhodou připomíná název**: **ES** – **Es**tonsko, **OE** – Ö jako **Ö**sterreich, **LX** – **L**ucemburk, **DL** – **D**eutschland, **F** – **F**rance, **I** – **I**talia. Jsou to pomůcky, ne pravidlo.\n\nV provozu se používá vždy jen několik nejběžnějších prefixů z přidělené série (Německo DA–DR, ale v praxi hlavně DL, DK, DJ…).",
+  "groups": [
+    {
+      "id": "stredni",
+      "name": "Střední Evropa"
+    },
+    {
+      "id": "zapadni",
+      "name": "Západní Evropa"
+    },
+    {
+      "id": "britanie",
+      "name": "Britské ostrovy a Irsko"
+    },
+    {
+      "id": "severni",
+      "name": "Severní Evropa"
+    },
+    {
+      "id": "jizni",
+      "name": "Jižní Evropa a malé státy"
+    },
+    {
+      "id": "balkan",
+      "name": "Balkán a jihovýchodní Evropa"
+    },
+    {
+      "id": "vychodni",
+      "name": "Východní Evropa a Pobaltí"
+    },
+    {
+      "id": "uzemi",
+      "name": "Ostrovy a zvláštní území evropských států"
+    },
+    {
+      "id": "asie",
+      "name": "Asie"
+    },
+    {
+      "id": "amerika",
+      "name": "Amerika"
+    },
+    {
+      "id": "afrika",
+      "name": "Afrika a Oceánie"
+    }
+  ],
+  "aliases": {
+    "USA": "Spojené státy americké"
+  },
+  "items": {
+    "Česká republika": [
+      "stredni",
+      "Po rozdělení Československa (1993) zůstaly Česku série **OK a OL**, Slovensko dostalo OM. Číslice za OK historicky: 1 Čechy, 2 Morava a Slezsko."
+    ],
+    "Slovensko": [
+      "stredni",
+      "Od roku 1993 **OM** – pomůcka: hned vedle českého OK (O**K** → O**M**)."
+    ],
+    "Polsko": [
+      "stredni",
+      "Nejběžnější prefix je **SP** (ze série SN–SR); dále HF a 3Z pro zvláštní stanice."
+    ],
+    "Německo": [
+      "stredni",
+      "Série DA–DR; nejčastější **DL**, DK, DJ, DF… Pomůcka: **D** = **D**eutschland."
+    ],
+    "Rakousko": [
+      "stredni",
+      "**OE** – pomůcka: Ö = OE, jako **Ö**sterreich. Číslice určuje spolkovou zemi (OE1 Vídeň)."
+    ],
+    "Švýcarsko": [
+      "stredni",
+      "**HB** (a HE). Pomůcka: **H**elvetia, latinský název Švýcarska. Pozor: **HB0** = Lichtenštejnsko."
+    ],
+    "Maďarsko": [
+      "stredni",
+      "**HA** a **HG**. Pomůcka: **H** jako **H**ungary."
+    ],
+    "Lichtenštejnsko": [
+      "stredni",
+      "**HB0** – švýcarský prefix HB s číslicí 0. Lichtenštejnsko má se Švýcarskem úzké vazby (měna, telekomunikace)."
+    ],
+    "Nizozemsko": [
+      "zapadni",
+      "Série PA–PI, nejčastěji **PA**, PD, PE. Pomůcka: **PA** jako **P**aís Bajo / **P**ays-Bas."
+    ],
+    "Belgie": [
+      "zapadni",
+      "Série ON–OT, nejčastěji **ON**."
+    ],
+    "Lucembursko": [
+      "zapadni",
+      "**LX** – pomůcka: **L**u**x**emburg."
+    ],
+    "Francie": [
+      "zapadni",
+      "**F** (F1–F0 podle oblasti), dále **TM** pro zvláštní stanice; HW, TH, TK, TO, TV jsou další francouzské série. Pomůcka: **F** = **F**rance."
+    ],
+    "Monako": [
+      "zapadni",
+      "**3A** – malé státy často dostaly prefix začínající číslicí (3A Monako, C3 Andorra, T7 San Marino)."
+    ],
+    "Andorra": [
+      "zapadni",
+      "**C3** – prefix s číslicí, typický pro malé státy."
+    ],
+    "Anglie": [
+      "britanie",
+      "**G** (a GX, M) – **G**reat Britain. Ostatní části Spojeného království mají G + písmeno oblasti."
+    ],
+    "Skotsko": [
+      "britanie",
+      "**GM** (a GS, MM) – G + M. Pomůcka: **M** jako **M**ac (skotská příjmení)."
+    ],
+    "Wales": [
+      "britanie",
+      "**GW** (a GC, MW) – G + **W**ales."
+    ],
+    "Severní Irsko": [
+      "britanie",
+      "**GI** (a GN, MI) – G + **I**reland."
+    ],
+    "Ostrov Man": [
+      "britanie",
+      "**GD** (a GT, MD) – G + D. Pomůcka: **D**ouglas, hlavní město ostrova."
+    ],
+    "Jersey": [
+      "britanie",
+      "**GJ** (a GH, MJ) – G + **J**ersey."
+    ],
+    "Guernsey": [
+      "britanie",
+      "**GU** (a GP, MU) – G + g**U**ernsey."
+    ],
+    "Irsko": [
+      "britanie",
+      "**EI** (a EJ) – samostatný stát, nepatří do britské řady G. Pomůcka: **E**ire **I**reland."
+    ],
+    "Švédsko": [
+      "severni",
+      "Série SA–SM, nejčastěji **SM**. Pomůcka: **S** = **S**verige."
+    ],
+    "Norsko": [
+      "severni",
+      "Série LA–LN, nejčastěji **LA**. **3Y** = norský ostrov Bouvet / Petra I. v Antarktidě."
+    ],
+    "Finsko": [
+      "severni",
+      "Série OF–OJ, nejčastěji **OH**. OH0 = Alandy, OJ0 = Market Reef."
+    ],
+    "Dánsko": [
+      "severni",
+      "Série OU–OZ, nejčastěji **OZ**. OX = Grónsko a OY = Faerské ostrovy patří do stejné dánské řady O."
+    ],
+    "Island": [
+      "severni",
+      "**TF**."
+    ],
+    "Estonsko": [
+      "vychodni",
+      "**ES** – pomůcka: **Es**tonsko (shoda s názvem)."
+    ],
+    "Lotyšsko": [
+      "vychodni",
+      "**YL** – pomůcka: Y + **L**atvia."
+    ],
+    "Litva": [
+      "vychodni",
+      "**LY** – pomůcka: **L**ietuva. Pozor na záměnu: LY Litva × YL Lotyšsko (přehozená písmena)."
+    ],
+    "Rusko": [
+      "vychodni",
+      "Série UA–UI, nejčastěji **UA** – U jako dřívější SSSR. Číslice odlišuje evropskou a asijskou část (UA9, UA0 = Asie)."
+    ],
+    "Ukrajina": [
+      "vychodni",
+      "**UR–UZ** (navazuje na sovětské U) a EM–EO."
+    ],
+    "Bělorusko": [
+      "vychodni",
+      "**EU–EW** – nová série po rozpadu SSSR."
+    ],
+    "Moldavsko": [
+      "vychodni",
+      "**ER** – nová série po rozpadu SSSR."
+    ],
+    "Španělsko": [
+      "jizni",
+      "Série EA–EH, nejčastěji **EA**. Pomůcka: **E**spaña. Území: EA6 Baleáry, EA8 Kanáry, EA9 Ceuta a Melilla."
+    ],
+    "Portugalsko": [
+      "jizni",
+      "Série CQ–CU, nejčastěji **CT**. Azory: Portugalsko + číslice 2 (CQ2–CU2), v provozu nejčastěji jako CU."
+    ],
+    "Itálie": [
+      "jizni",
+      "**I** – **I**talia; číslice podle oblasti. IS0 = Sardinie."
+    ],
+    "Vatikán": [
+      "jizni",
+      "**HV** – pomůcka: **H**oly **V**atican."
+    ],
+    "San Marino": [
+      "jizni",
+      "**T7** – malý stát, prefix s číslicí."
+    ],
+    "Malta": [
+      "jizni",
+      "**9H**."
+    ],
+    "Řecko": [
+      "jizni",
+      "Série SV–SZ (a J4), nejčastěji **SV**. Území: SV5 Dodekanés, SV9 Kréta."
+    ],
+    "Slovinsko": [
+      "balkan",
+      "**S5** – nástupnický stát Jugoslávie, nový prefix s číslicí."
+    ],
+    "Chorvatsko": [
+      "balkan",
+      "**9A** – nástupnický stát Jugoslávie."
+    ],
+    "Bosna a Hercegovina": [
+      "balkan",
+      "**E7** – nástupnický stát Jugoslávie."
+    ],
+    "Srbsko": [
+      "balkan",
+      "**YU** (YT–YU) – převzalo jugoslávský prefix: **Y**U = **Y**ugoslavia."
+    ],
+    "Černá hora": [
+      "balkan",
+      "**4O** – nejmladší nástupnický stát (2006)."
+    ],
+    "Makedonie": [
+      "balkan",
+      "**Z3** – Severní Makedonie, nástupnický stát Jugoslávie."
+    ],
+    "Albánie": [
+      "balkan",
+      "**ZA**."
+    ],
+    "Bulharsko": [
+      "balkan",
+      "**LZ**."
+    ],
+    "Rumunsko": [
+      "balkan",
+      "Série YO–YR, nejčastěji **YO**."
+    ],
+    "Turecko": [
+      "balkan",
+      "Série TA–TC, nejčastěji **TA** – pomůcka: **T**ürkiye. YM je další turecká série."
+    ],
+    "Baleáry": [
+      "uzemi",
+      "**EA6** – Španělsko EA + číslice 6."
+    ],
+    "Kanárské ostrovy": [
+      "uzemi",
+      "**EA8** – Španělsko EA + číslice 8 (geograficky Afrika)."
+    ],
+    "Ceuta & Melila": [
+      "uzemi",
+      "**EA9** – Španělsko EA + číslice 9 (španělská města v severní Africe)."
+    ],
+    "Azory": [
+      "uzemi",
+      "**CQ2–CU2** – portugalské série CQ–CU + číslice 2. V provozu se Azory nejčastěji ozývají s prefixem CU."
+    ],
+    "Sardinie": [
+      "uzemi",
+      "**IS0** (a IM0) – Itálie I + **S**ardegna + 0."
+    ],
+    "Korsika": [
+      "uzemi",
+      "**TK** – francouzská série T…; pomůcka: **K**orsika."
+    ],
+    "Dodecanese": [
+      "uzemi",
+      "**SV5** – Řecko SV + číslice 5 (Rhodos a okolí)."
+    ],
+    "Kréta": [
+      "uzemi",
+      "**SV9** – Řecko SV + číslice 9."
+    ],
+    "Alandské ostrovy": [
+      "uzemi",
+      "**OH0** – Finsko OH + číslice 0."
+    ],
+    "Market Reef": [
+      "uzemi",
+      "**OJ0** – maličký finsko-švédský ostrůvek s majákem, pro DXCC samostatná „země“."
+    ],
+    "Špicberky": [
+      "uzemi",
+      "**JW** – norské souostroví Svalbard. Pomůcka: JW a JX jsou norské arktické ostrovy vedle sebe."
+    ],
+    "Jan Mayen": [
+      "uzemi",
+      "**JX** – norský arktický ostrov."
+    ],
+    "Grónsko": [
+      "uzemi",
+      "**OX** – dánské území (dánská řada O…)."
+    ],
+    "Faerské ostrovy": [
+      "uzemi",
+      "**OY** – dánské území (dánská řada O…)."
+    ],
+    "Čína": [
+      "asie",
+      "**B** (BA–BZ), nejčastěji BY, BG, BD. BV = Tchaj-wan."
+    ],
+    "Tchaj-wan": [
+      "asie",
+      "**BV** – ze série B…, jako Čína."
+    ],
+    "Japonsko": [
+      "asie",
+      "Série JA–JS, 7J–7N, 8J–8N, nejčastěji **JA** – **J**apan."
+    ],
+    "Jižní Korea": [
+      "asie",
+      "Nejčastěji **HL** a DS; D7–D9 další série."
+    ],
+    "Severní Korea": [
+      "asie",
+      "**P5** – jedna z nejvzácnějších zemí pro DX."
+    ],
+    "Thajsko": [
+      "asie",
+      "**HS** – pomůcka: **S**iam, dřívější název Thajska."
+    ],
+    "Indie": [
+      "asie",
+      "**VU** – řada V… historicky pro země Britského impéria (VE Kanada, VK Austrálie, VU Indie)."
+    ],
+    "Saúdská Arábie": [
+      "asie",
+      "**HZ** (a 7Z)."
+    ],
+    "Izrael": [
+      "asie",
+      "**4X** a 4Z."
+    ],
+    "Gruzie": [
+      "asie",
+      "**4L**."
+    ],
+    "Arménie": [
+      "asie",
+      "**EK** – nová série po rozpadu SSSR."
+    ],
+    "Spojené státy americké": [
+      "amerika",
+      "**K, N, W** a AA–AK. Jednopísmenný prefix mají jen série začínající **B, F, G, I, K, M, N, R, W** (Čína, Francie, Británie, Itálie, USA, Rusko) – u nich k určení státu stačí první znak."
+    ],
+    "Kanada": [
+      "amerika",
+      "Nejčastěji **VE** (a VA, VO, VY) – řada V… byla historicky přidělována zemím Britského impéria (VE Kanada, VK Austrálie, VU Indie). VY = Yukon, VO = Newfoundland."
+    ],
+    "Mexiko": [
+      "amerika",
+      "Série XE–XI, nejčastěji **XE**."
+    ],
+    "Kuba": [
+      "amerika",
+      "**CO** (a CL, CM, T4)."
+    ],
+    "Brazílie": [
+      "amerika",
+      "Série PP–PY, nejčastěji **PY**."
+    ],
+    "Argentina": [
+      "amerika",
+      "Série LO–LW, nejčastěji **LU**."
+    ],
+    "Jihoafrická republika": [
+      "afrika",
+      "Série ZR–ZU, nejčastěji **ZS** – **Z**uid-Afrika / **S**outh."
+    ],
+    "Austrálie": [
+      "afrika",
+      "**VK** – řada V… historicky pro země Britského impéria; číslice za VK určuje stát (VK2 Nový Jižní Wales)."
+    ],
+    "Nový Zéland": [
+      "afrika",
+      "**ZL** (ZL–ZM) – pomůcka: **Z**ea**L**and."
+    ]
+  }
+}

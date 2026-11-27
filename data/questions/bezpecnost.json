@@ -1,0 +1,506 @@
+[
+  {
+    "id": "A-bezpecnost-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Jestliže zamýšlené použití elektrického zařízení nezvyšuje nebezpečí úrazu elektrickým proudem (dříve v tzv. „prostorech normálních“ a „nebezpečných“), považujeme při dotyku živých částí zařízení během jeho obsluhy za bezpečná jmenovitá napětí těchto živých částí:",
+    "correct": "stejnosměrná do 60 V a střídavá do 25 V",
+    "distractors": [
+      "stejnosměrná do 120 V a střídavá do 50 V",
+      "stejnosměrná i střídavá do 230 V"
+    ],
+    "explanation": "Norma pro ochranu před úrazem elektrickým proudem (**ČSN 33 2000-4-41**) stanoví napětí, která jsou při dotyku živých částí v běžných suchých podmínkách považována za **bezpečná** i bez další ochrany: **střídavé do 25 V** a **stejnosměrné do 60 V** (tzv. malé napětí SELV/PELV).\n\nStřídavý proud je pro člověka nebezpečnější (vyvolá křeč svalů – „nelze pustit“ – a snáze způsobí fibrilaci srdečních komor), proto je jeho limit nižší.\n\nHodnoty 50 V AC / 120 V DC jsou horní hranice **malého napětí** obecně, při nich je ale ochrana před dotykem již nutná. Napájení 13,8 V pro transceiver je tedy bezpečné, síť 230 V ne.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Ochranný vodič musí být označen barvou:",
+    "correct": "kombinací žluto-zelené",
+    "distractors": [
+      "modrou",
+      "černou"
+    ],
+    "explanation": "**Ochranný vodič (PE)** se v ČR i celé Evropě značí kombinací **žluté a zelené** (zelenožlutý pruh). Spojuje kovové kryty spotřebičů se zemí, aby se při poruše izolace nemohlo na krytu objevit nebezpečné napětí.\n\nDalší barvy v síťových kabelech:\n- **modrá** – střední (nulový) vodič N,\n- **hnědá, černá, šedá** – fázové vodiče L.\n\nZelenožlutý vodič se nesmí nikdy použít pro jiný účel.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Při úrazu elektrickým proudem:",
+    "correct": "vyprostíme postiženého z dosahu elektrického proudu, zavoláme záchrannou službu, provedeme záklon hlavy a dojde-li k selhání základních životních funkcí (tep, dech, vědomí), zahájíme resuscitaci masáží srdce až do příjezdu záchranářů, příp. umělým dýcháním,",
+    "distractors": [
+      "postiženého nejdříve vyprostíme holýma rukama a poté vypneme elektrický proud",
+      "postiženého uložíme do stabilizované polohy a čekáme na zlepšení stavu"
+    ],
+    "explanation": "Správné pořadí první pomoci:\n\n1. **Vlastní bezpečnost** – vypnout proud (vypínač, jistič, vytažení zástrčky). Nelze-li, vyprostit postiženého pomocí **nevodivého** předmětu (suché dřevo, plast). Holýma rukama nikdy – sami se stanete obětí.\n2. **Zavolat záchrannou službu 155** (nebo 112).\n3. **Zkontrolovat vědomí a dýchání**, záklon hlavy uvolní dýchací cesty.\n4. Při zástavě dýchání **ihned zahájit resuscitaci** – stlačování hrudníku (30 stlačení : 2 vdechy, nebo jen stlačování) až do příjezdu záchranářů.\n\nÚraz elektrickým proudem může způsobit fibrilaci srdce – čekat na zlepšení je nebezpečné, rozhodují minuty.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Před započetím umělého dýchání z plic do plic je třeba u postiženého:",
+    "correct": "odstranit překážky z ústní dutiny, zaklonit hlavu, sevřít nos",
+    "distractors": [
+      "podložit hlavu, aby byla v předklonu",
+      "podat postiženému vodu"
+    ],
+    "explanation": "Aby vdechnutý vzduch prošel do plic:\n\n1. **Vyčistit ústa** – odstranit zvratky, zubní protézu, cizí tělesa.\n2. **Zaklonit hlavu** (a zvednout bradu) – kořen jazyka se zvedne a uvolní dýchací cesty. V předklonu by jazyk dýchací cesty uzavřel.\n3. **Sevřít nos**, aby vzduch neunikl nosem.\n\nBezvědomému člověku nikdy nepodávat nic ústy – hrozí vdechnutí.\n\nAktuální doporučení laikům: pokud nejste vyškoleni nebo si dýchání netroufnete, provádějte **jen nepřerušované stlačování hrudníku**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Je-li v zařízení přerušena tavná pojistka:",
+    "correct": "vadnou pojistku vyměníme za novou s předepsanými hodnotami pro příslušný obvod",
+    "distractors": [
+      "pojistku přemostíme drátem, aby zařízení fungovalo",
+      "vyměníme ji za pojistku s větší proudovou hodnotou, aby se znovu nepřepálila"
+    ],
+    "explanation": "Pojistka je záměrně **nejslabší místo obvodu** – při přetížení nebo zkratu se přepálí a ochrání zařízení i kabely před požárem. Musí se nahradit pojistkou se **stejnými předepsanými hodnotami** (proud, napětí, charakteristika rychlá/pomalá).\n\n- Větší pojistka by při poruše nezareagovala → hrozí přehřátí, poškození zařízení, požár.\n- **Přemostění drátem** ochranu úplně ruší – nikdy!\n\nPokud se nová pojistka opět přepálí, je v zařízení porucha, kterou je třeba najít.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Za bezpečné z hlediska úrazu elektrickým proudem jsou považovány ustálené proudy tekoucí mezi částmi přístupnými při dotyku:",
+    "correct": "stejnosměrné do 10 mA a střídavé do 3,5 mA",
+    "distractors": [
+      "stejnosměrné do 100 mA a střídavé do 50 mA",
+      "stejnosměrné do 1 A a střídavé do 0,5 A"
+    ],
+    "explanation": "Pro člověka je nebezpečný hlavně **proud** tekoucí tělem, ne samotné napětí. Za **bezpečné** při dotyku jsou podle norem považovány ustálené proudy **střídavé do 3,5 mA** a **stejnosměrné do 10 mA**.\n\nOrientačně, jak střídavý proud 50 Hz působí na člověka:\n- asi 1 mA – práh vnímání,\n- 10–15 mA – svalová křeč, člověk se nedokáže pustit,\n- 50–100 mA – riziko **fibrilace srdečních komor** (smrtelné).\n\nStejnosměrný proud má vyšší limit, protože nevyvolává opakovanou svalovou křeč.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Antény umístěné na střeše budov nebo samostatně stojící musí být vždy:",
+    "correct": "řádně uzemněny",
+    "distractors": [
+      "natřeny reflexní barvou",
+      "umístěny výše než hromosvod"
+    ],
+    "explanation": "Venkovní anténa je vysoko položený vodivý předmět – může do ní udeřit **blesk** nebo se na ní nahromadí **statický náboj** (zvlášť za bouřky, větru se sněhem). Bez uzemnění by se náboj vybil přes napáječ do zařízení a do domu.\n\nProto musí být stožár i stínění napáječe **řádně uzemněny** podle norem pro ochranu před bleskem. Za bouřky je navíc vhodné anténu od zařízení **odpojit** a napáječ uzemnit.\n\nVýška vůči hromosvodu se řídí normami ochrany před bleskem; anténa nemá hromosvod „přečnívat“ bez ochrany.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Jímací tyč hromosvodu:",
+    "correct": "nesmí sloužit jako držák antény",
+    "distractors": [
+      "musí být umístěna vždy pod anténou",
+      "může sloužit jako nosník antény, pokud je anténa uzemněna"
+    ],
+    "explanation": "**Jímací tyč** hromosvodu je určena k zachycení blesku a jeho svedení do země. Kdyby na ní byla anténa, bleskový proud by se dostal přes napáječ přímo do domu a k zařízení – ohrožení života i požár.\n\nAnténa se proto instaluje na **samostatný stožár**, který se k hromosvodné soustavě připojí podle norem (případně přes oddáleně jiskřiště), ale jímač hromosvodu jako držák sloužit nesmí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Prodlužovací pohyblivé přívody pro elektrické předměty s ochranným vodičem (elektrické předměty třídy ochrany I) a síťové napětí 230 V musí mít:",
+    "correct": "3 vodiče",
+    "distractors": [
+      "2 vodiče",
+      "4 vodiče"
+    ],
+    "explanation": "Spotřebiče **třídy ochrany I** mají kovový kryt spojený s **ochranným vodičem (PE)**. Prodlužovací přívod pro jednofázových 230 V proto musí mít **3 vodiče**:\n\n- **L** – fáze (hnědá),\n- **N** – střední vodič (modrá),\n- **PE** – ochranný vodič (zelenožlutá).\n\nDvoužilový přívod by ochranu přerušil – při poruše izolace by byl kryt spotřebiče pod napětím. Čtyři (resp. pět) vodičů má trojfázový přívod.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Uzemňovací vodič antény:",
+    "correct": "musí být spojen s hromosvodným systémem",
+    "distractors": [
+      "nesmí být nikdy spojen s hromosvodem",
+      "musí být co nejdelší a vést vnitřkem budovy"
+    ],
+    "explanation": "Při úderu blesku vznikne mezi různými uzemněními (anténa, hromosvod, elektroinstalace) obrovský **rozdíl potenciálů** a mohlo by dojít k přeskoku jiskry – s rizikem požáru a úrazu. Proto se uzemnění antény **spojí s hromosvodnou soustavou** (pospojování), aby celý systém měl stejný potenciál.\n\nUzemňovací vodič se vede po **vnější** straně budovy, co nejkratší cestou a bez ostrých ohybů.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Jak umístíme vnitřní anténu:",
+    "correct": "co nejdále od vysílací pozice",
+    "distractors": [
+      "co nejblíže k vysílací pozici, aby byl kabel krátký",
+      "přímo na stůl vedle transceiveru"
+    ],
+    "explanation": "Vnitřní anténa vyzařuje přímo v místnosti, kde je obsluha. Blízko antény je silné **elektromagnetické pole** – hrozí překročení limitů expozice (zahřívání tkání), „horký mikrofon“, rušení vlastního zařízení a elektroniky v domě.\n\nProto umístit anténu **co nejdále od místa obsluhy** (i za cenu delšího kabelu), používat jen nezbytný výkon a pokud možno dát přednost venkovní anténě.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-bezpecnost-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaké bezpečnostní opatření musíme učinit při instalaci GP antény:",
+    "correct": "anténu umístíme tak, aby se jí nikdo nemohl dotknout",
+    "distractors": [
+      "anténu umístíme co nejníže, aby byla snadno dostupná",
+      "radiály necháme ležet volně na zemi v prostoru, kudy chodí lidé"
+    ],
+    "explanation": "Na konci zářiče GP (a na koncích radiálů) je při vysílání **vysoké vf napětí** – stovky až tisíce voltů i při běžném výkonu. Dotyk může způsobit **vf popáleniny**. V blízkosti antény je také silné pole.\n\nProto musí být anténa **mimo dosah osob** – dostatečně vysoko (střecha, stožár) nebo ohrazená, aby se jí nikdo, zejména děti, nemohl dotknout. Totéž platí pro radiály.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/bezpecnost",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-bezpecnost-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Jestliže zamýšlené použití elektrického zařízení nezvyšuje nebezpečí úrazu elektrickým proudem (dříve v tzv. „prostorech normálních“ a „nebezpečných“), považujeme při dotyku živých částí zařízení během jeho obsluhy za bezpečná jmenovitá napětí těchto živých částí:",
+    "correct": "stejnosměrná do 60 V a střídavá do 25 V",
+    "distractors": [
+      "stejnosměrná do 120 V a střídavá do 50 V",
+      "stejnosměrná i střídavá do 230 V"
+    ],
+    "explanation": "Norma pro ochranu před úrazem elektrickým proudem (**ČSN 33 2000-4-41**) stanoví napětí, která jsou při dotyku živých částí v běžných suchých podmínkách považována za **bezpečná** i bez další ochrany: **střídavé do 25 V** a **stejnosměrné do 60 V** (tzv. malé napětí SELV/PELV).\n\nStřídavý proud je pro člověka nebezpečnější (vyvolá křeč svalů – „nelze pustit“ – a snáze způsobí fibrilaci srdečních komor), proto je jeho limit nižší.\n\nHodnoty 50 V AC / 120 V DC jsou horní hranice **malého napětí** obecně, při nich je ale ochrana před dotykem již nutná. Napájení 13,8 V pro transceiver je tedy bezpečné, síť 230 V ne.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-001",
+    "syncHash": "2ca04bec3971"
+  },
+  {
+    "id": "N-bezpecnost-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Ochranný vodič musí být označen barvou:",
+    "correct": "kombinací žluto-zelené",
+    "distractors": [
+      "modrou",
+      "černou"
+    ],
+    "explanation": "**Ochranný vodič (PE)** se v ČR i celé Evropě značí kombinací **žluté a zelené** (zelenožlutý pruh). Spojuje kovové kryty spotřebičů se zemí, aby se při poruše izolace nemohlo na krytu objevit nebezpečné napětí.\n\nDalší barvy v síťových kabelech:\n- **modrá** – střední (nulový) vodič N,\n- **hnědá, černá, šedá** – fázové vodiče L.\n\nZelenožlutý vodič se nesmí nikdy použít pro jiný účel.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-002",
+    "syncHash": "992a6872ab12"
+  },
+  {
+    "id": "N-bezpecnost-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Při úrazu elektrickým proudem:",
+    "correct": "vyprostíme postiženého z dosahu elektrického proudu, zavoláme záchrannou službu, provedeme záklon hlavy a dojde-li k selhání základních životních funkcí (tep, dech, vědomí), zahájíme resuscitaci masáží srdce až do příjezdu záchranářů, příp. umělým dýcháním",
+    "distractors": [
+      "postiženého nejdříve vyprostíme holýma rukama a poté vypneme elektrický proud",
+      "postiženého uložíme do stabilizované polohy a čekáme na zlepšení stavu"
+    ],
+    "explanation": "Správné pořadí první pomoci:\n\n1. **Vlastní bezpečnost** – vypnout proud (vypínač, jistič, vytažení zástrčky). Nelze-li, vyprostit postiženého pomocí **nevodivého** předmětu (suché dřevo, plast). Holýma rukama nikdy – sami se stanete obětí.\n2. **Zavolat záchrannou službu 155** (nebo 112).\n3. **Zkontrolovat vědomí a dýchání**, záklon hlavy uvolní dýchací cesty.\n4. Při zástavě dýchání **ihned zahájit resuscitaci** – stlačování hrudníku (30 stlačení : 2 vdechy, nebo jen stlačování) až do příjezdu záchranářů.\n\nÚraz elektrickým proudem může způsobit fibrilaci srdce – čekat na zlepšení je nebezpečné, rozhodují minuty.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-003",
+    "syncHash": "fe12e97827ad"
+  },
+  {
+    "id": "N-bezpecnost-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Před započetím umělého dýchání z plic do plic je třeba u postiženého:",
+    "correct": "odstranit překážky z ústní dutiny, zaklonit hlavu, sevřít nos",
+    "distractors": [
+      "podložit hlavu, aby byla v předklonu",
+      "podat postiženému vodu"
+    ],
+    "explanation": "Aby vdechnutý vzduch prošel do plic:\n\n1. **Vyčistit ústa** – odstranit zvratky, zubní protézu, cizí tělesa.\n2. **Zaklonit hlavu** (a zvednout bradu) – kořen jazyka se zvedne a uvolní dýchací cesty. V předklonu by jazyk dýchací cesty uzavřel.\n3. **Sevřít nos**, aby vzduch neunikl nosem.\n\nBezvědomému člověku nikdy nepodávat nic ústy – hrozí vdechnutí.\n\nAktuální doporučení laikům: pokud nejste vyškoleni nebo si dýchání netroufnete, provádějte **jen nepřerušované stlačování hrudníku**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-004",
+    "syncHash": "d4186efdd80e"
+  },
+  {
+    "id": "N-bezpecnost-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Je-li v zřízení přerušena tavná pojistka:",
+    "correct": "vadnou pojistku vyměníme za novou s předepsanými hodnotami pro příslušný obvod",
+    "distractors": [
+      "pojistku přemostíme drátem, aby zařízení fungovalo",
+      "vyměníme ji za pojistku s větší proudovou hodnotou, aby se znovu nepřepálila"
+    ],
+    "explanation": "Pojistka je záměrně **nejslabší místo obvodu** – při přetížení nebo zkratu se přepálí a ochrání zařízení i kabely před požárem. Musí se nahradit pojistkou se **stejnými předepsanými hodnotami** (proud, napětí, charakteristika rychlá/pomalá).\n\n- Větší pojistka by při poruše nezareagovala → hrozí přehřátí, poškození zařízení, požár.\n- **Přemostění drátem** ochranu úplně ruší – nikdy!\n\nPokud se nová pojistka opět přepálí, je v zařízení porucha, kterou je třeba najít.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-005",
+    "syncHash": "297b1ab88ec4"
+  },
+  {
+    "id": "N-bezpecnost-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Za bezpečné z hlediska úrazu elektrickým proudem jsou považovány ustálené proudy tekoucí mezi částmi přístupnými při dotyku:",
+    "correct": "stejnosměrné do 10 mA a střídavé do 3,5 mA",
+    "distractors": [
+      "stejnosměrné do 100 mA a střídavé do 50 mA",
+      "stejnosměrné do 1 A a střídavé do 0,5 A"
+    ],
+    "explanation": "Pro člověka je nebezpečný hlavně **proud** tekoucí tělem, ne samotné napětí. Za **bezpečné** při dotyku jsou podle norem považovány ustálené proudy **střídavé do 3,5 mA** a **stejnosměrné do 10 mA**.\n\nOrientačně, jak střídavý proud 50 Hz působí na člověka:\n- asi 1 mA – práh vnímání,\n- 10–15 mA – svalová křeč, člověk se nedokáže pustit,\n- 50–100 mA – riziko **fibrilace srdečních komor** (smrtelné).\n\nStejnosměrný proud má vyšší limit, protože nevyvolává opakovanou svalovou křeč.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 6
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-006",
+    "syncHash": "b7483ed5f5f6"
+  },
+  {
+    "id": "N-bezpecnost-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Antény umístěné na střeše budov nebo samostatně stojící musí být vždy:",
+    "correct": "řádně uzemněny",
+    "distractors": [
+      "natřeny reflexní barvou",
+      "umístěny výše než hromosvod"
+    ],
+    "explanation": "Venkovní anténa je vysoko položený vodivý předmět – může do ní udeřit **blesk** nebo se na ní nahromadí **statický náboj** (zvlášť za bouřky, větru se sněhem). Bez uzemnění by se náboj vybil přes napáječ do zařízení a do domu.\n\nProto musí být stožár i stínění napáječe **řádně uzemněny** podle norem pro ochranu před bleskem. Za bouřky je navíc vhodné anténu od zařízení **odpojit** a napáječ uzemnit.\n\nVýška vůči hromosvodu se řídí normami ochrany před bleskem; anténa nemá hromosvod „přečnívat“ bez ochrany.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-007",
+    "syncHash": "0428ba568960"
+  },
+  {
+    "id": "N-bezpecnost-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Jímací tyč hromosvodu:",
+    "correct": "nesmí sloužit jako držák antény",
+    "distractors": [
+      "musí být umístěna vždy pod anténou",
+      "může sloužit jako nosník antény, pokud je anténa uzemněna"
+    ],
+    "explanation": "**Jímací tyč** hromosvodu je určena k zachycení blesku a jeho svedení do země. Kdyby na ní byla anténa, bleskový proud by se dostal přes napáječ přímo do domu a k zařízení – ohrožení života i požár.\n\nAnténa se proto instaluje na **samostatný stožár**, který se k hromosvodné soustavě připojí podle norem (případně přes oddáleně jiskřiště), ale jímač hromosvodu jako držák sloužit nesmí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 8
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-008",
+    "syncHash": "b21dc15f5a6e"
+  },
+  {
+    "id": "N-bezpecnost-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Prodlužovací pohyblivé přívody pro elektrické předměty s ochranným vodičem (elektrické předměty třídy ochrany I) a síťové napětí 230 V musí mít:",
+    "correct": "3 vodiče",
+    "distractors": [
+      "2 vodiče",
+      "4 vodiče"
+    ],
+    "explanation": "Spotřebiče **třídy ochrany I** mají kovový kryt spojený s **ochranným vodičem (PE)**. Prodlužovací přívod pro jednofázových 230 V proto musí mít **3 vodiče**:\n\n- **L** – fáze (hnědá),\n- **N** – střední vodič (modrá),\n- **PE** – ochranný vodič (zelenožlutá).\n\nDvoužilový přívod by ochranu přerušil – při poruše izolace by byl kryt spotřebiče pod napětím. Čtyři (resp. pět) vodičů má trojfázový přívod.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 9
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-009",
+    "syncHash": "23030e173ce5"
+  },
+  {
+    "id": "N-bezpecnost-010",
+    "classes": [
+      "N"
+    ],
+    "question": "Uzemňovací vodič antény:",
+    "correct": "musí být spojen s hromosvodným systémem",
+    "distractors": [
+      "nesmí být nikdy spojen s hromosvodem",
+      "musí být co nejdelší a vést vnitřkem budovy"
+    ],
+    "explanation": "Při úderu blesku vznikne mezi různými uzemněními (anténa, hromosvod, elektroinstalace) obrovský **rozdíl potenciálů** a mohlo by dojít k přeskoku jiskry – s rizikem požáru a úrazu. Proto se uzemnění antény **spojí s hromosvodnou soustavou** (pospojování), aby celý systém měl stejný potenciál.\n\nUzemňovací vodič se vede po **vnější** straně budovy, co nejkratší cestou a bez ostrých ohybů.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 10
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-010",
+    "syncHash": "eb13ff11df16"
+  },
+  {
+    "id": "N-bezpecnost-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Jak umístíme vnitřní anténu?",
+    "correct": "co nejdále od vysílací pozice",
+    "distractors": [
+      "co nejblíže k vysílací pozici, aby byl kabel krátký",
+      "přímo na stůl vedle transceiveru"
+    ],
+    "explanation": "Vnitřní anténa vyzařuje přímo v místnosti, kde je obsluha. Blízko antény je silné **elektromagnetické pole** – hrozí překročení limitů expozice (zahřívání tkání), „horký mikrofon“, rušení vlastního zařízení a elektroniky v domě.\n\nProto umístit anténu **co nejdále od místa obsluhy** (i za cenu delšího kabelu), používat jen nezbytný výkon a pokud možno dát přednost venkovní anténě.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 11
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-011",
+    "syncHash": "ca4f2827592f"
+  },
+  {
+    "id": "N-bezpecnost-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaké bezpečnostní opatření musíme učinit při instalaci GP antény?",
+    "correct": "anténu umístíme tak, aby se jí nikdo nemohl dotknout",
+    "distractors": [
+      "anténu umístíme co nejníže, aby byla snadno dostupná",
+      "radiály necháme ležet volně na zemi v prostoru, kudy chodí lidé"
+    ],
+    "explanation": "Na konci zářiče GP (a na koncích radiálů) je při vysílání **vysoké vf napětí** – stovky až tisíce voltů i při běžném výkonu. Dotyk může způsobit **vf popáleniny**. V blízkosti antény je také silné pole.\n\nProto musí být anténa **mimo dosah osob** – dostatečně vysoko (střecha, stožár) nebo ohrazená, aby se jí nikdo, zejména děti, nemohl dotknout. Totéž platí pro radiály.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/bezpecnost",
+      "number": 12
+    },
+    "status": "draft",
+    "sameAs": "A-bezpecnost-012",
+    "syncHash": "fa966dfec119"
+  }
+]

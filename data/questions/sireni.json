@@ -1,0 +1,514 @@
+[
+  {
+    "id": "A-sireni-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Značení vrstev ionosféry směrem od povrchu Země je:",
+    "correct": "D, E, F₁, F₂",
+    "distractors": [
+      "F₂, F₁, E, D",
+      "A, B, C, D"
+    ],
+    "explanation": "Ionosféra má několik **vrstev** pojmenovaných písmeny od nejnižší:\n\n- **D** (60–90 km) – existuje jen ve dne, **pohlcuje** nízké kmitočty (proto 160 a 80 m ve dne nesahají daleko),\n- **E** (cca 100 km) – odráží hlavně ve dne; občas sporadická vrstva Es (spojení na 6 m, 10 m),\n- **F₁** (cca 200 km) – ve dne,\n- **F₂** (250–400 km) – nejvyšší a nejvíce ionizovaná, umožňuje **dálková spojení** na KV; v noci F₁ a F₂ splynou ve vrstvu F.\n\nPořadí D – E – F stačí zapamatovat jako abecední.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Sluneční cyklus podílející se zásadně na šíření elektromagnetických vln má periodu:",
+    "correct": "11 let",
+    "distractors": [
+      "22 let",
+      "1 rok"
+    ],
+    "explanation": "**Sluneční cyklus** = kolísání počtu slunečních skvrn a sluneční aktivity s periodou zhruba **11 let**. V maximu Slunce víc ionizuje ionosféru – otevírají se vyšší pásma (15, 12, 10, 6 m) pro dálková spojení. V minimu jsou horní KV pásma často zavřená.\n\n(22 let je tzv. magnetický Haleův cyklus – po dvou 11letých cyklech se vrátí stejná magnetická polarita; pro šíření je rozhodující 11letý cyklus.)\n\nAktuální 25. cyklus měl maximum kolem let 2024–2025.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Pásma obvykle vhodná pro dálková spojení v noci jsou zejména:",
+    "correct": "160 m, 80 m, 40 m",
+    "distractors": [
+      "10 m, 12 m, 15 m",
+      "2 m, 70 cm, 23 cm"
+    ],
+    "explanation": "V noci **zmizí vrstva D**, která přes den pohlcuje nízké kmitočty. Zároveň ionizace vrstvy F klesá, takže MUF (nejvyšší použitelný kmitočet) je nízký. Výsledek: v noci jsou pro dálková spojení vhodná **nízká pásma – 160, 80 a 40 m** („noční pásma“).\n\nNaopak 10–15 m potřebují silnou ionizaci, takže se otevírají **ve dne** (a hlavně v maximu slunečního cyklu).\n\n2 m, 70 cm a 23 cm se ionosférou běžně neodrážejí – tam se šíří přímou vlnou nebo troposférou.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Běžná spojení v pásmu 70 cm jsou obvykle uskutečněna díky:",
+    "correct": "přímé viditelnosti obou stanic",
+    "distractors": [
+      "odrazu od vrstvy F₂",
+      "odrazu od vrstvy D"
+    ],
+    "explanation": "Na **UKV (70 cm, 430 MHz)** ionosféra signál neodráží – vlna jí projde do vesmíru. Běžná spojení jsou proto na **přímou viditelnost** (případně s mírným ohybem za obzor), dosah je dán hlavně výškou antén a terénem: z kopce desítky až stovky km.\n\nDelší spojení umožňují převáděče, družice, troposférické podmínky (inverze) nebo odraz od Měsíce (EME) – ty ale nejsou „běžná“.\n\nVrstva D signály nízkých kmitočtů pohlcuje, F₂ odráží KV – pro 70 cm nemá význam ani jedna.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Jak se chová ionosféra při velkém počtu slunečních skvrn?",
+    "correct": "pro dálkovou komunikaci jsou použitelné i kmitočty vyšší než 40 MHz",
+    "distractors": [
+      "pro dálkovou komunikaci jsou použitelná jen pásma pod 7 MHz",
+      "ionosféra zanikne a dálková spojení nejsou možná"
+    ],
+    "explanation": "Sluneční skvrny souvisí s vyšší sluneční aktivitou – Slunce vyzařuje víc UV a rentgenového záření, které **ionizuje** ionosféru. Čím vyšší ionizace, tím vyšší kmitočty se ještě odrazí – **MUF stoupá**.\n\nV maximu slunečního cyklu se tak otevírají 10 m a často i **6 m (50 MHz)** pro spojení přes F₂, tedy kmitočty nad 40 MHz.\n\nV minimu cyklu naopak bývá MUF nízké a horní KV pásma jsou zavřená.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Co ovlivňuje rádiovou komunikaci s výjimkou šíření přízemní vlnou a přímého paprsku?",
+    "correct": "sluneční aktivita",
+    "distractors": [
+      "délka napájecího kabelu",
+      "výška antény nad zemí"
+    ],
+    "explanation": "Přízemní vlna (šíří se podél povrchu Země) a přímý paprsek (přímá viditelnost) ionosféru nepotřebují. **Všechny ostatní** způsoby KV šíření – odraz od vrstev E a F, útlum ve vrstvě D – závisí na stavu ionosféry, a ten řídí **Slunce**: denní doba, roční období, 11letý cyklus, sluneční erupce a geomagnetické bouře.\n\nDélka kabelu a výška antény ovlivňují výkon a vyzařovací úhel vaší stanice, ale ne samotné podmínky šíření.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Co se obvykle stane s rádiovou vlnou o kmitočtu nižším než MUF, je-li vyslána do ionosféry?",
+    "correct": "její část se vrátí zpět k Zemi",
+    "distractors": [
+      "projde ionosférou a pokračuje do vesmíru",
+      "je ionosférou zcela pohlcena"
+    ],
+    "explanation": "**MUF** (Maximum Usable Frequency) = nejvyšší kmitočet, který se pro danou trasu a dobu ještě od ionosféry **odrazí** zpět k Zemi.\n\n- Kmitočet **pod MUF** → vlna se lomem v ionosféře ohne zpět a (alespoň částečně) se **vrátí k Zemi**. Část energie se pohltí nebo rozptýlí.\n- Kmitočet **nad MUF** → vlna ionosférou projde do vesmíru.\n\nNejlepší podmínky bývají těsně pod MUF (útlum je nejmenší). Příliš nízké kmitočty naopak pohlcuje vrstva D (pod tzv. LUF).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký vliv může mít geomagnetická bouře na šíření rádiových vln?",
+    "correct": "zhorší se šíření krátkých vln",
+    "distractors": [
+      "zlepší se šíření krátkých vln",
+      "šíření rádiových vln se nezmění"
+    ],
+    "explanation": "**Geomagnetická bouře** vzniká, když k Zemi dorazí oblak plazmatu ze Slunce (výron koronální hmoty, CME). Naruší magnetické pole Země a ionosféru – zejména vrstvu F₂.\n\nDůsledky pro KV: pokles MUF, silný útlum, „flutter“ (chvění) signálů, v polárních oblastech úplný výpadek (blackout). Spojení přes polární trasy je zasaženo nejvíc.\n\nVýjimka: na VKV (6 m, 2 m) může bouře vyvolat **polární záři (aurora)**, která umožňuje zvláštní spojení odrazem – signály zní chraplavě.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Na intenzitu přijímaného signálu nemá vliv:",
+    "correct": "napájecí napětí zdroje",
+    "distractors": [
+      "výkon vysílače protistanice",
+      "podmínky šíření v ionosféře"
+    ],
+    "explanation": "Síla přijatého signálu závisí na celé cestě: **výkon vysílače**, zisk vysílací a přijímací antény, ztráty v kabelech, vzdálenost a **podmínky šíření**.\n\nNapájecí napětí **vašeho** zdroje na intenzitu přijímaného signálu na anténě vliv nemá (pokud ovšem přijímač vůbec funguje). Pozor na záludnost: napětí zdroje u *vysílače* by ovlivnilo výkon, tady ale jde o *přijímaný* signál.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Maximální použitelný kmitočet pro spoj Praha–Tokio je 17 MHz. Které z uvedených pásem nabízí nejlepší podmínky pro spojení?",
+    "correct": "20 metrů",
+    "distractors": [
+      "10 metrů",
+      "80 metrů"
+    ],
+    "explanation": "Pro trasu je nejlepší pásmo **těsně pod MUF** – tam je nejmenší útlum.\n\n- MUF 17 MHz → 15 m (21 MHz) je **nad** MUF, signál projde do vesmíru. 10 m (28 MHz) tím spíš.\n- **20 m (14 MHz)** je nejvyšší pásmo pod MUF → nejlepší volba.\n- 80 m (3,5 MHz) je hluboko pod MUF – útlum ve vrstvě D (zvlášť ve dne) bude velký.\n\nPravidlo: optimální pracovní kmitočet ≈ 0,85 × MUF = 14,5 MHz.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Co způsobuje, že KV rozptýlené (scatter) signály zní často zkresleně?",
+    "correct": "rozptýlená energie se do odrazové zóny dostává po různých drahách",
+    "distractors": [
+      "signál je přijímán jen přízemní vlnou",
+      "přijímač je přetížen silným signálem"
+    ],
+    "explanation": "Při **rozptylovém (scatter)** šíření se energie odráží od nerovností v ionosféře (nebo troposféře) na mnoha místech. Do přijímače tak přichází několik kopií stejného signálu, které urazily **různě dlouhé dráhy** a dorazí s nepatrným časovým posunem a různou fází.\n\nKopie se navzájem sčítají a odčítají → signál zní dutě, rozmazaně, s ozvěnou a rychlým únikem (fading).\n\nPřízemní vlna dává naopak stabilní, čistý signál.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Který druh šíření umožňuje příjem signálů ve vzdálenostech větších, než umožňuje přízemní vlna a menších, než umožňuje ionosférické šíření?",
+    "correct": "rozptyl",
+    "distractors": [
+      "přímý paprsek",
+      "ionosférický odraz od vrstvy F₂"
+    ],
+    "explanation": "Mezi dosahem **přízemní vlny** (desítky km) a místem, kde dopadne první **ionosférický odraz** (stovky km), je na KV tzv. **pásmo ticha (skip zone)** – signál tam běžně není slyšet.\n\nDo tohoto pásma se energie může dostat **rozptylem (scatter)** – odrazem od nerovností v ionosféře nebo od zemského povrchu v místě dopadu (backscatter). Signály jsou slabé a zkreslené, ale spojení je možné.\n\nPřímý paprsek je omezen obzorem, odraz od F₂ naopak dopadá až za pásmem ticha.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaká je průměrná výška ionosférické vrstvy E?",
+    "correct": "100 km",
+    "distractors": [
+      "300 km",
+      "10 km"
+    ],
+    "explanation": "Výšky vrstev ionosféry (přibližně):\n\n- D: 60–90 km,\n- **E: kolem 100 km** (90–130 km),\n- F₁: 150–220 km, F₂: 250–400 km.\n\nJeden odraz od vrstvy E dá skok asi do **2000 km**, od F₂ až do **4000 km**.\n\n10 km je výška troposféry (zde se pohybují letadla a vzniká počasí), 300 km odpovídá vrstvě F₂.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Proč je ionosférická vrstva F2 nejdůležitější z hlediska dálkového šíření?",
+    "correct": "jelikož je to nejvyšší vrstva",
+    "distractors": [
+      "jelikož je to nejnižší vrstva",
+      "jelikož existuje jen v noci"
+    ],
+    "explanation": "Vrstva **F₂** je **nejvýše** (250–400 km). Čím výš se vlna odrazí, tím **delší skok** udělá – jeden odraz od F₂ překlene až asi **4000 km**, od vrstvy E jen asi 2000 km. Dálková (DX) spojení tedy vyžadují méně skoků a mají menší ztráty.\n\nNavíc je F₂ **nejvíce ionizovaná**, takže odráží i nejvyšší kmitočty KV.\n\nF₂ existuje ve dne i v noci (v noci splyne s F₁ do jedné vrstvy F). Nejnižší vrstva je D.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Při šíření ve volném prostoru ve vzdálenostech větších než 10 λ klesá intenzita elektromagnetického pole (mV/m):",
+    "correct": "lineárně v závislosti na vzdálenosti",
+    "distractors": [
+      "s druhou mocninou vzdálenosti",
+      "exponenciálně v závislosti na vzdálenosti"
+    ],
+    "explanation": "Ve volném prostoru (dál než asi 10 λ od antény = **vzdálená zóna**) je intenzita **elektrického pole nepřímo úměrná vzdálenosti**: E ~ 1/d. Dvojnásobná vzdálenost → poloviční intenzita pole. ČTÚ to formuluje jako „lineárně v závislosti na vzdálenosti“ – myšleno lineárně nepřímo úměrně.\n\n**Výkonová hustota** (W/m²) naopak klesá s **druhou mocninou** vzdálenosti: S ~ 1/d². Je to stejný jev – výkon je úměrný druhé mocnině intenzity pole. Proto je třeba hlídat, zda otázka mluví o poli (mV/m), nebo o výkonu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-016",
+    "classes": [
+      "A"
+    ],
+    "question": "Spojení odrazem od Měsíce (EME) se zpravidla uskutečňují:",
+    "correct": "v pásmech 3 cm až 6 m",
+    "distractors": [
+      "v pásmech 160 m až 40 m",
+      "v pásmu 10 m"
+    ],
+    "explanation": "**EME** (Earth–Moon–Earth) = signál se odrazí od Měsíce (cca 385 000 km daleko) a vrátí se na Zemi. Aby prošel **ionosférou** tam i zpět, musí mít kmitočet vysoko nad MUF – proto se EME dělá na **VKV, UKV a mikrovlnách**: od **6 m** (50 MHz) až po **3 cm** (10 GHz) a výš.\n\nZtráty na trase jsou obrovské (kolem 250 dB na 2 m), takže EME vyžaduje velké antény, dobré předzesilovače a často digitální provoz (JT65, Q65).\n\nKV pásma by ionosféra odrazila zpět k Zemi dřív, než by signál doletěl k Měsíci.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-sireni-017",
+    "classes": [
+      "A"
+    ],
+    "question": "Dopplerův jev se často objevuje při:",
+    "correct": "provozu přes družice",
+    "distractors": [
+      "spojení přes převáděč s pevným stanovištěm",
+      "spojení přízemní vlnou na KV"
+    ],
+    "explanation": "**Dopplerův jev** = změna přijímaného kmitočtu, když se zdroj a přijímač vůči sobě **pohybují**. Při přibližování kmitočet roste, při vzdalování klesá.\n\nDružice na nízké oběžné dráze (LEO) se pohybují rychlostí asi **7,5 km/s**. Na 70 cm (435 MHz) to dá posun až asi **±10 kHz** během jednoho přeletu – je nutné průběžně dolaďovat (ručně nebo programem, např. přes CAT).\n\nU pevného převáděče ani u spojení přízemní vlnou se stanice nepohybují, takže Dopplerův posun nevzniká.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/sireni",
+      "number": 17
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-sireni-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Značení vrstev ionosféry směrem od povrchu Země je:",
+    "correct": "D, E, F1, F2",
+    "distractors": [
+      "F2, F1, E, D",
+      "A, B, C, D"
+    ],
+    "explanation": "Ionosféra má několik **vrstev** pojmenovaných písmeny od nejnižší:\n\n- **D** (60–90 km) – existuje jen ve dne, **pohlcuje** nízké kmitočty (proto 160 a 80 m ve dne nesahají daleko),\n- **E** (cca 100 km) – odráží hlavně ve dne; občas sporadická vrstva Es (spojení na 6 m, 10 m),\n- **F₁** (cca 200 km) – ve dne,\n- **F₂** (250–400 km) – nejvyšší a nejvíce ionizovaná, umožňuje **dálková spojení** na KV; v noci F₁ a F₂ splynou ve vrstvu F.\n\nPořadí D – E – F stačí zapamatovat jako abecední.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/sireni",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-sireni-001"
+  },
+  {
+    "id": "N-sireni-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Sluneční cyklus podílející se zásadně na šíření elektromagnetických vln má periodu:",
+    "correct": "11 let",
+    "distractors": [
+      "22 let",
+      "1 rok"
+    ],
+    "explanation": "**Sluneční cyklus** = kolísání počtu slunečních skvrn a sluneční aktivity s periodou zhruba **11 let**. V maximu Slunce víc ionizuje ionosféru – otevírají se vyšší pásma (15, 12, 10, 6 m) pro dálková spojení. V minimu jsou horní KV pásma často zavřená.\n\n(22 let je tzv. magnetický Haleův cyklus – po dvou 11letých cyklech se vrátí stejná magnetická polarita; pro šíření je rozhodující 11letý cyklus.)\n\nAktuální 25. cyklus měl maximum kolem let 2024–2025.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/sireni",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-sireni-002",
+    "syncHash": "a7273bf2c0f5"
+  },
+  {
+    "id": "N-sireni-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Co se obvykle stane s rádiovou vlnou o kmitočtu nižším než MUF, je-li vyslána do ionosféry?",
+    "correct": "vrátí se zpět k Zemi",
+    "distractors": [
+      "projde ionosférou a pokračuje do vesmíru",
+      "je ionosférou zcela pohlcena"
+    ],
+    "explanation": "**MUF** (Maximum Usable Frequency) = nejvyšší kmitočet, který se pro danou trasu a dobu ještě od ionosféry **odrazí** zpět k Zemi.\n\n- Kmitočet **pod MUF** → vlna se lomem v ionosféře ohne zpět a (alespoň částečně) se **vrátí k Zemi**. Část energie se pohltí nebo rozptýlí.\n- Kmitočet **nad MUF** → vlna ionosférou projde do vesmíru.\n\nNejlepší podmínky bývají těsně pod MUF (útlum je nejmenší). Příliš nízké kmitočty naopak pohlcuje vrstva D (pod tzv. LUF).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/sireni",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-sireni-007",
+    "syncHash": "8f67b4b76fd0"
+  },
+  {
+    "id": "N-sireni-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Běžná spojení v pásmu 2 m jsou obvykle uskutečněna díky:",
+    "correct": "přímé viditelnosti obou stanic",
+    "distractors": [
+      "odrazu od vrstvy F2",
+      "odrazu od vrstvy D"
+    ],
+    "explanation": "Na **VKV (2 m, 145 MHz)** se signál od ionosféry běžně neodráží – projde jí do vesmíru. Běžná spojení jsou proto na **přímou viditelnost**; dosah je dán výškou antén a terénem: z kopce desítky až stovky km.\n\nDelší spojení umožňují převáděče, troposférické podmínky (teplotní inverze), sporadická vrstva E (vzácně), meteorické odrazy nebo EME – nejsou však „běžná“.\n\nVrstva D pohlcuje nízké kmitočty, F2 odráží KV – pro 2 m nemá význam ani jedna.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/sireni",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-sireni-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Na intenzitu přijímaného signálu nemá vliv:",
+    "correct": "napájecí napětí zdroje",
+    "distractors": [
+      "výkon vysílače protistanice",
+      "podmínky šíření v ionosféře"
+    ],
+    "explanation": "Síla přijatého signálu závisí na celé cestě: **výkon vysílače**, zisk vysílací a přijímací antény, ztráty v kabelech, vzdálenost a **podmínky šíření**.\n\nNapájecí napětí **vašeho** zdroje na intenzitu přijímaného signálu na anténě vliv nemá (pokud ovšem přijímač vůbec funguje). Pozor na záludnost: napětí zdroje u *vysílače* by ovlivnilo výkon, tady ale jde o *přijímaný* signál.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/sireni",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-sireni-009",
+    "syncHash": "dd0814ba063d"
+  },
+  {
+    "id": "N-sireni-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Co ovlivňuje rádiovou komunikaci s výjimkou šíření přízemní vlnou a přímého paprsku?",
+    "correct": "sluneční aktivita",
+    "distractors": [
+      "délka napájecího kabelu",
+      "výška antény nad zemí"
+    ],
+    "explanation": "Přízemní vlna (šíří se podél povrchu Země) a přímý paprsek (přímá viditelnost) ionosféru nepotřebují. **Všechny ostatní** způsoby KV šíření – odraz od vrstev E a F, útlum ve vrstvě D – závisí na stavu ionosféry, a ten řídí **Slunce**: denní doba, roční období, 11letý cyklus, sluneční erupce a geomagnetické bouře.\n\nDélka kabelu a výška antény ovlivňují výkon a vyzařovací úhel vaší stanice, ale ne samotné podmínky šíření.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/sireni",
+      "number": 6
+    },
+    "status": "draft",
+    "sameAs": "A-sireni-006",
+    "syncHash": "be6e7302fc00"
+  },
+  {
+    "id": "N-sireni-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaká je průměrná výška ionosférické vrstvy E?",
+    "correct": "100 km",
+    "distractors": [
+      "300 km",
+      "10 km"
+    ],
+    "explanation": "Výšky vrstev ionosféry (přibližně):\n\n- D: 60–90 km,\n- **E: kolem 100 km** (90–130 km),\n- F₁: 150–220 km, F₂: 250–400 km.\n\nJeden odraz od vrstvy E dá skok asi do **2000 km**, od F₂ až do **4000 km**.\n\n10 km je výška troposféry (zde se pohybují letadla a vzniká počasí), 300 km odpovídá vrstvě F₂.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/sireni",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-sireni-013",
+    "syncHash": "bc725c794a74"
+  },
+  {
+    "id": "N-sireni-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Proč je ionosférická vrstva F2 nejdůležitější z hlediska dálkového šíření?",
+    "correct": "protože je to nejvyšší vrstva",
+    "distractors": [
+      "protože je to nejnižší vrstva",
+      "protože existuje jen v noci"
+    ],
+    "explanation": "Vrstva **F₂** je **nejvýše** (250–400 km). Čím výš se vlna odrazí, tím **delší skok** udělá – jeden odraz od F₂ překlene až asi **4000 km**, od vrstvy E jen asi 2000 km. Dálková (DX) spojení tedy vyžadují méně skoků a mají menší ztráty.\n\nNavíc je F₂ **nejvíce ionizovaná**, takže odráží i nejvyšší kmitočty KV.\n\nF₂ existuje ve dne i v noci (v noci splyne s F₁ do jedné vrstvy F). Nejnižší vrstva je D.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/sireni",
+      "number": 8
+    },
+    "status": "draft",
+    "sameAs": "A-sireni-014"
+  }
+]

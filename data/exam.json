@@ -1,0 +1,21 @@
+{
+  "_source": "ČTÚ – Otázky a správné odpovědi pro písemné testy, upraveno 25. 5. 2026 (čj. 26 273/2025-613)",
+  "classes": {
+    "A": {
+      "name": "HAREC (třída A)",
+      "parts": [
+        { "name": "Radiokomunikační předpisy", "minCorrect": 16, "topics": { "predpisy-itu": 6, "predpisy-cept": 2, "predpisy-cr": 12 } },
+        { "name": "Radiokomunikační provoz", "minCorrect": 32, "topics": { "rozvrh-kmitoctu": 6, "hlaskovaci-abeceda": 3, "provozni-dovednosti": 4, "q-kody": 4, "zkratky": 15, "prefixy": 8 } },
+        { "name": "Elektrotechnika a radiotechnika", "minCorrect": 16, "topics": { "teorie": 4, "soucastky": 2, "obvody": 4, "prijimace": 2, "vysilace": 2, "anteny": 1, "sireni": 1, "mereni": 1, "ruseni": 2, "bezpecnost": 1 } }
+      ]
+    },
+    "N": {
+      "name": "NOVICE (třída N)",
+      "parts": [
+        { "name": "Radiokomunikační předpisy", "minCorrect": 14, "topics": { "predpisy-itu": 6, "predpisy-cept": 2, "predpisy-cr": 12 } },
+        { "name": "Radiokomunikační provoz", "minCorrect": 28, "topics": { "rozvrh-kmitoctu": 6, "hlaskovaci-abeceda": 3, "provozni-dovednosti": 4, "q-kody": 4, "zkratky": 15, "prefixy": 8 } },
+        { "name": "Elektrotechnika a radiotechnika", "minCorrect": 14, "topics": { "teorie": 4, "soucastky": 2, "obvody": 4, "anteny": 2, "sireni": 2, "mereni": 2, "ruseni": 2, "bezpecnost": 2 } }
+      ]
+    }
+  }
+}

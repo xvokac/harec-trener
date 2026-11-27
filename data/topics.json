@@ -1,0 +1,33 @@
+{
+  "source": {
+    "id": "ctu-2026-05",
+    "title": "ČTÚ – Otázky a správné odpovědi pro písemné testy (05/2026)",
+    "url": "https://ctu.gov.cz/sites/default/files/obsah/Prukazy/amaterske_zkousky_faq_05-2026.pdf"
+  },
+  "groups": [
+    { "id": "predpisy", "name": "Radiokomunikační předpisy" },
+    { "id": "provoz", "name": "Radiokomunikační provoz" },
+    { "id": "technika", "name": "Elektrotechnika a radiotechnika" }
+  ],
+  "topics": [
+    { "id": "predpisy-itu", "group": "predpisy", "name": "Předpisy ITU", "explain": "context" },
+    { "id": "predpisy-cept", "group": "predpisy", "name": "Předpisy CEPT", "explain": "context" },
+    { "id": "predpisy-cr", "group": "predpisy", "name": "Předpisy ČR", "explain": "context" },
+    { "id": "rozvrh-kmitoctu", "group": "provoz", "name": "Rozvrh kmitočtů a druhů provozu", "explain": "context" },
+    { "id": "hlaskovaci-abeceda", "group": "provoz", "name": "Hláskovací abeceda", "explain": "none" },
+    { "id": "provozni-dovednosti", "group": "provoz", "name": "Provozní dovednosti", "explain": "context" },
+    { "id": "q-kody", "group": "provoz", "name": "Q kódy", "explain": "none" },
+    { "id": "zkratky", "group": "provoz", "name": "Zkratky", "explain": "none" },
+    { "id": "prefixy", "group": "provoz", "name": "Prefixy volacích značek", "explain": "none" },
+    { "id": "teorie", "group": "technika", "name": "Elektrická, elektromagnetická a rádiová teorie", "explain": "full" },
+    { "id": "soucastky", "group": "technika", "name": "Součástky", "explain": "full" },
+    { "id": "obvody", "group": "technika", "name": "Elektrické obvody", "explain": "full" },
+    { "id": "prijimace", "group": "technika", "name": "Rádiové přijímače", "explain": "full" },
+    { "id": "vysilace", "group": "technika", "name": "Rádiové vysílače", "explain": "full" },
+    { "id": "anteny", "group": "technika", "name": "Antény a napájecí vedení", "explain": "full" },
+    { "id": "sireni", "group": "technika", "name": "Šíření rádiových vln", "explain": "full" },
+    { "id": "mereni", "group": "technika", "name": "Měření elektrických veličin", "explain": "full" },
+    { "id": "ruseni", "group": "technika", "name": "Rušení a odolnost proti rušení", "explain": "full" },
+    { "id": "bezpecnost", "group": "technika", "name": "Bezpečnost elektrických zařízení", "explain": "full" }
+  ]
+}

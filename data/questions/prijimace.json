@@ -1,0 +1,302 @@
+[
+  {
+    "id": "A-prijimace-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Ovládací prvek transceiveru označený „RIT“ umožňuje:",
+    "correct": "jemné rozladění kmitočtu přijímače od kmitočtu vysílače",
+    "distractors": [
+      "jemné doladění kmitočtu vysílače při stálém kmitočtu přijímače",
+      "zapnutí útlumového článku na vstupu přijímače"
+    ],
+    "explanation": "**RIT** = Receiver Incremental Tuning. Posune jen **přijímací** kmitočet o malou hodnotu (typicky ±1 až ±10 kHz), vysílací kmitočet zůstává.\n\nPoužití: protistanice vysílá kousek vedle vašeho kmitočtu nebo „ujíždí“ – doladíte si ji pomocí RIT, aniž byste sami změnili kmitočet, na kterém vysíláte (a na kterém vás volají ostatní).\n\nOpačnou funkci – posun jen vysílače – má **XIT**. Útlumový článek se označuje **ATT**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Principem komunikačních přijímačů typu „Up-convertor“ je:",
+    "correct": "že 1. mf kmitočet je vyšší než maximální přijímaný kmitočet",
+    "distractors": [
+      "že 1. mf kmitočet je nižší než minimální přijímaný kmitočet",
+      "že přijímač pracuje bez mezifrekvence (přímé směšování)"
+    ],
+    "explanation": "**Up-konvertor** = „směšování nahoru“: první mezifrekvence je **nad** celým přijímaným rozsahem (u KV transceiverů např. 45 nebo 70 MHz).\n\nVýhoda: **zrcadlový kmitočet** leží o 2 × mf od přijímaného – tedy daleko nad KV pásmem (např. 90 MHz), kde ho snadno odfiltruje jednoduchá dolní propust na vstupu. Navíc stačí jeden oscilátor laditelný přes celé KV bez přepínání filtrů.\n\nKlasický superhet s nízkou mf (455 kHz) má zrcadlo blízko a musí mít laděné vstupní obvody.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Pro příjem SSB a CW signálů nelze použít:",
+    "correct": "superhet bez záznějového oscilátoru",
+    "distractors": [
+      "superhet se záznějovým oscilátorem",
+      "přijímač s přímým směšováním"
+    ],
+    "explanation": "**SSB** nemá nosnou a **CW** je nemodulovaná nosná. K demodulaci obou je potřeba přidat v přijímači pomocný kmitočet – **záznějový oscilátor (BFO)** – a signál s ním smíchat.\n\nSuperhet **bez BFO** (např. obyčejný AM rozhlasový přijímač s diodovým detektorem) dá u CW jen šum a u SSB nesrozumitelné „kačení“.\n\nPřijímač s **přímým směšováním** naopak SSB i CW přijímat umí – místní oscilátor tam přímo plní funkci BFO.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Superhet pracuje s mezifrekvenčním kmitočtem 455 kHz. Na jakém kmitočtu bude pracovat oscilátor přijímače, je-li přijímaný kmitočet 3,750 MHz?",
+    "correct": "4,205 MHz",
+    "distractors": [
+      "4,660 MHz",
+      "3,750 MHz"
+    ],
+    "explanation": "Superhet vytváří mezifrekvenci jako **rozdíl** kmitočtu oscilátoru a signálu: f_mf = f_osc − f_sig.\n\nOscilátor nad přijímaným kmitočtem: f_osc = 3,750 + 0,455 = **4,205 MHz**.\n\n(Technicky by šel i oscilátor pod signálem, 3,295 MHz – ten ale mezi možnostmi není.)\n\n- 4,660 MHz = 3,750 + 2 × 0,455 – to je **zrcadlový kmitočet**, ne kmitočet oscilátoru.\n- 3,750 MHz je přijímaný kmitočet sám.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Který stupeň u superhetu z přijímaného signálu a místního oscilátoru vytváří mezifrekvenční signál?",
+    "correct": "směšovač",
+    "distractors": [
+      "detektor",
+      "mezifrekvenční zesilovač"
+    ],
+    "explanation": "**Směšovač** je nelineární obvod. Když do něj přivedeme přijímaný signál (f_s) a signál místního oscilátoru (f_o), na výstupu vzniknou mimo jiné jejich **součet a rozdíl**. Filtr za směšovačem vybere rozdíl – **mezifrekvenci**, která je pro každý přijímaný kmitočet stejná.\n\nPořadí stupňů superhetu: vstupní obvody → vf zesilovač → **směšovač** (+ oscilátor) → mf filtr a **mf zesilovač** → **detektor** → nf zesilovač.\n\nDetektor až z mezifrekvence získá nízkofrekvenční (zvukový) signál.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Směšuje-li přijímač přijímaný signál 14,255 MHz s kmitočtem VFO 13,8 MHz, aby získal mezifrekvenční kmitočet 455 kHz, vytváří nežádoucí signál o kmitočtu:",
+    "correct": "28,055 MHz",
+    "distractors": [
+      "0,455 MHz",
+      "27,600 MHz"
+    ],
+    "explanation": "Směšovač vytváří **součet i rozdíl** vstupních kmitočtů:\n\n- rozdíl: 14,255 − 13,8 = 0,455 MHz → to je žádaná mezifrekvence,\n- součet: 14,255 + 13,8 = **28,055 MHz** → nežádoucí produkt, který musí odfiltrovat mf filtr.\n\n0,455 MHz je tedy žádaný (ne nežádoucí) signál a 27,600 MHz je druhá harmonická oscilátoru (2 × 13,8), ne základní produkt směšování.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-007",
+    "classes": [
+      "A"
+    ],
+    "question": "S-metr slouží:",
+    "correct": "k určování síly přijímaných signálů",
+    "distractors": [
+      "k měření stojatých vln na anténním napáječi",
+      "k měření kmitočtu přijímaného signálu"
+    ],
+    "explanation": "**S-metr** ukazuje sílu přijímaného signálu ve stupních **S1 až S9**, nad tím v dB (např. S9 + 20 dB). Je to údaj, který se předává v reportu RST (písmeno S = strength).\n\nPodle doporučení IARU odpovídá na KV **S9 = 50 µV** na vstupu 50 Ω a jeden stupeň S = **6 dB** (dvojnásobek napětí). U většiny přístrojů je ale cejchování jen přibližné.\n\nStojaté vlny měří **PSV-metr (SWR-metr)**, kmitočet čítač nebo stupnice.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Zrcadlový kmitočet vzniká:",
+    "correct": "jako produkt směšování",
+    "distractors": [
+      "jako harmonický kmitočet místního oscilátoru",
+      "kladnou zpětnou vazbou v mezifrekvenčním zesilovači"
+    ],
+    "explanation": "Směšovač dá mezifrekvenci ze **dvou** různých vstupních kmitočtů – jeden pod a jeden nad kmitočtem oscilátoru, oba ve vzdálenosti f_mf. Jeden je žádaný signál, druhý je **zrcadlový kmitočet**:\n\n**f_zrc = f_sig ± 2 · f_mf** (podle toho, zda je oscilátor nad nebo pod signálem).\n\nPříklad: příjem 3,750 MHz, mf 455 kHz, oscilátor 4,205 MHz → zrcadlo na 4,660 MHz. Stanice na 4,660 MHz projde stejnou mezifrekvencí a bude slyšet také.\n\nObrana: kvalitní **vstupní filtry** nebo **vysoká mezifrekvence** (up-konvertor), kdy je zrcadlo daleko.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Šumové číslo přijímače udává:",
+    "correct": "kolikrát se zhorší poměr signál/šum při jeho průchodu ze vstupu na výstup přijímače",
+    "distractors": [
+      "kolikrát přijímač zesílí vstupní signál",
+      "nejmenší napětí, které přijímač ještě zachytí"
+    ],
+    "explanation": "Každý zesilovač k signálu přidává svůj vlastní šum. **Šumové číslo F** (v dB jako šumový faktor NF) říká, o kolik se cestou přijímačem **zhorší poměr signál/šum**:\n\nF = (S/N na vstupu) / (S/N na výstupu).\n\nIdeální přijímač bez vlastního šumu má F = 1 (0 dB). Čím menší šumové číslo, tím lépe. Rozhoduje hlavně **první stupeň** – proto se na VKV a UKV dávají předzesilovače s nízkým šumem (LNA) přímo k anténě.\n\nZesílení je jiný parametr; nejmenší zpracovatelný signál popisuje **citlivost**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Citlivost přijímače udává:",
+    "correct": "velikost vstupního napětí, při kterém je dosaženo požadovaného poměru signál/ šum (zpravidla10 dB)",
+    "distractors": [
+      "šíři pásma, kterou přijímač propustí",
+      "největší napětí, které přijímač zpracuje bez zkreslení"
+    ],
+    "explanation": "**Citlivost** = nejmenší vstupní signál (v µV), který dá na výstupu ještě **použitelný** poměr signál/šum – obvykle **10 dB** (S+N/N). Čím menší číslo, tím citlivější přijímač; dobrý KV přijímač má citlivost kolem 0,2 µV pro SSB.\n\nBez udání poměru S/N by údaj nedával smysl – zesílením se dá „zvětšit“ i šum.\n\n- Šíři propouštěného pásma popisuje **selektivita** (šíře filtru).\n- Odolnost proti silným signálům popisuje **dynamický rozsah**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Intermodulační zkreslení vzniká:",
+    "correct": "jako produkt směšování více silných signálů a jejich harmonických",
+    "distractors": [
+      "jako šum vlastních obvodů přijímače",
+      "v důsledku slabého signálu protistanice"
+    ],
+    "explanation": "Žádný zesilovač ani směšovač není dokonale lineární. Když na vstup přijdou **dva nebo více silných signálů** (f₁, f₂), vzniknou v obvodu jejich směšovací produkty – nejčastěji **2f₁ − f₂ a 2f₂ − f₁** (intermodulace 3. řádu). Ty leží blízko původních signálů, tedy přímo v pásmu, a jsou slyšet jako „fantomové“ stanice, které ve skutečnosti nevysílají.\n\nObrana: útlumový článek (**ATT**), vypnutí předzesilovače, kvalitní vstupní filtry a přijímač s velkým dynamickým rozsahem. Typický příznak: po zapnutí ATT 10 dB intermodulační signál zeslábne o mnohem víc než 10 dB.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Selektivita přijímače je:",
+    "correct": "schopnost vzájemně rozlišit různé signály",
+    "distractors": [
+      "schopnost zachytit co nejslabší signál",
+      "schopnost potlačit šum vlastních obvodů"
+    ],
+    "explanation": "**Selektivita** = schopnost vybrat žádaný signál a potlačit signály na **sousedních kmitočtech**. Určují ji hlavně **mezifrekvenční filtry** (krystalové, digitální v SDR).\n\nVolba šíře filtru podle provozu: CW kolem 500 Hz, SSB asi 2,4–2,7 kHz, AM 6 kHz. Užší filtr = lepší oddělení stanic, ale příliš úzký zhorší srozumitelnost.\n\n- Schopnost zachytit slabý signál je **citlivost**.\n- Vlastní šum popisuje **šumové číslo**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Umlčovač šumu (squelch) slouží:",
+    "correct": "k uzavření výstupu nf zesilovače, pokud přijímač nepřijímá užitečný signál",
+    "distractors": [
+      "k potlačení atmosférických poruch v přijímaném signálu",
+      "k automatickému řízení zesílení podle síly signálu"
+    ],
+    "explanation": "**Squelch** (umlčovač) hlídá, zda je na kmitočtu signál. Když není, **vypne nf výstup**, takže z reproduktoru nešumí. Jakmile přijde signál silnější než nastavená úroveň, nf se otevře.\n\nPoužívá se hlavně u **FM** (převáděče, ruční stanice), kde je šum bez signálu velmi hlasitý a nepříjemný.\n\n- Automatické řízení zesílení je **AGC/AVC**.\n- Impulzní rušení (jiskření, atmosférické poruchy) tlumí **noise blanker** (NB) nebo potlačovač šumu (NR).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Mezifrekvenční zesilovač zesiluje:",
+    "correct": "signály převedené na pevný mezifrekvenční kmitočet",
+    "distractors": [
+      "signály na přijímaném kmitočtu před směšovačem",
+      "nízkofrekvenční signály za detektorem"
+    ],
+    "explanation": "V superhetu se každý přijímaný kmitočet směšovačem převede na **jeden pevný kmitočet – mezifrekvenci** (např. 455 kHz, 9 MHz). Mf zesilovač proto může být naladěn natrvalo a mít kvalitní filtry a velké zesílení – to je hlavní výhoda superhetu.\n\nPořadí: vf zesilovač (přijímaný kmitočet) → směšovač → **mf zesilovač** (pevný kmitočet) → detektor → nf zesilovač (zvuk).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-prijimace-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Pro rádiové přijímače SDR je typické:",
+    "correct": "u SDR přijímačů je přijatý signál zpracováván digitálně namísto použití klasických analogových obvodů",
+    "distractors": [
+      "SDR přijímače nepotřebují anténu",
+      "u SDR přijímačů se kmitočet ladí výhradně ručně otočným kondenzátorem"
+    ],
+    "explanation": "**SDR** = Software Defined Radio. Signál se co nejdřív převede **AD převodníkem** na čísla a filtrace, demodulace, AGC i potlačení šumu se dělají **výpočtem** (v procesoru, FPGA nebo počítači).\n\nVýhody: filtry libovolné šíře změnou softwaru, zobrazení celého pásma (panoráma, vodopád), snadné digitální provozy, aktualizace přes firmware.\n\nAnténu SDR samozřejmě potřebuje stejně jako jakýkoli přijímač a ladění je elektronické.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/prijimace",
+      "number": 15
+    },
+    "status": "draft"
+  }
+]

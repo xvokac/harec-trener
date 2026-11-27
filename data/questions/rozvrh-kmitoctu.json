@@ -1,0 +1,1434 @@
+[
+  {
+    "id": "A-rozvrh-kmitoctu-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Rozvrh kmitočtů a druhů provozu v radioamatérských pásmech se řídí:",
+    "correct": "doporučením Mezinárodní radioamatérské unie (IARU) Region 1",
+    "distractors": [
+      "doporučením Mezinárodní telekomunikační unie (ITU)",
+      "rozhodnutím Českého radioklubu"
+    ],
+    "explanation": "**ITU** přiděluje amatérské službě **pásma** jako celek a **vyhláška** stanoví podmínky v ČR (výkony, status). Jak se pásmo **dělí uvnitř** – kde je CW, digitální provozy, fonie, majáky, družice – určuje **doporučení IARU Region 1** (band plan). Vyhláška č. 156/2005 Sb. ho v § 4 odst. 3 činí závazným.\n\nIARU (Mezinárodní radioamatérská unie) sdružuje národní radiokluby; Region 1 = Evropa, Afrika, Blízký východ a sever Asie. Rozvrh se pravidelně aktualizuje na konferencích IARU.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-002",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 1,8 MHz je celý úsek pro FONE provoz:",
+    "correct": "1 840 kHz – 2 000 kHz",
+    "distractors": [
+      "1 810 kHz – 2 000 kHz",
+      "1 810 kHz – 1 840 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 160 m: **CW 1 810–1 838 kHz**, **digitální provozy 1 838–1 843 kHz**, fonie (a všechny druhy provozu) **od 1 840 kHz do 2 000 kHz**.\n\nPozor: fonie se zde vysílá v **LSB** (signál leží pod naladěným kmitočtem), takže nejnižší použitelný kmitočet pro naladění SSB je asi 1 843 kHz.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-003",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 1,8 MHz je výhradně pro CW provoz určen kmitočtový úsek:",
+    "correct": "1 810 kHz – 1 838 kHz",
+    "distractors": [
+      "1 838 kHz – 1 843 kHz",
+      "1 840 kHz – 2 000 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 160 m je **výhradně pro CW** úsek **1 810–1 838 kHz**. Následuje úsek pro digitální provozy (1 838–1 843 kHz) a od 1 840 kHz fonie.\n\nObecné uspořádání KV pásem: **dole CW**, nad ním **digitální provozy**, nahoře **fonie**. Pod 10 MHz se fonie vysílá v **LSB**, nad 10 MHz v **USB**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-004",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 1,8 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "1 838 kHz – 1 843 kHz",
+    "distractors": [
+      "1 810 kHz – 1 838 kHz",
+      "1 900 kHz – 1 910 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nDigitální provozy mají na 160 m úzký úsek **1 838–1 843 kHz**, mezi CW částí a fonií. Úzké pásmo stačí, protože digitální druhy provozu (FT8, PSK31, RTTY) zabírají jen desítky až stovky Hz.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-005",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 3,5 MHz je celý úsek pro FONE provoz:",
+    "correct": "3 600 kHz – 3 800 kHz",
+    "distractors": [
+      "3 500 kHz – 3 800 kHz",
+      "3 500 kHz – 3 600 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 80 m: **CW 3 500–3 580 kHz** (z toho 3 500–3 510 kHz jen pro DX), **digitální provozy 3 580–3 620 kHz**, **fonie 3 600–3 800 kHz** (v LSB).\n\nCelé pásmo 3 500–3 800 kHz tedy fonii neslouží – spodní část je vyhrazena telegrafii.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-006",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 3,5 MHz je výhradně pro CW DX provoz určen úsek:",
+    "correct": "3 500 kHz – 3 510 kHz",
+    "distractors": [
+      "3 500 kHz – 3 580 kHz",
+      "3 775 kHz – 3 800 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nÚplně dole v pásmu 80 m (**3 500–3 510 kHz**) je úsek **jen pro CW dálková (DX) spojení**. Na začátek pásma se soustředí slabé signály ze vzdálených zemí a místní stanice by je zde přehlušily.\n\nZbytek CW části (do 3 580 kHz) slouží běžnému CW provozu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-007",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 3,5 MHz je výhradně pro CW provoz určen kmitočtový úsek:",
+    "correct": "3 500 kHz – 3 580 kHz",
+    "distractors": [
+      "3 500 kHz – 3 510 kHz",
+      "3 580 kHz – 3 620 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 80 m je výhradně **CW** úsek **3 500–3 580 kHz**. Prvních 10 kHz (3 500–3 510) je přednostně pro CW DX. Nad CW částí jsou digitální provozy (3 580–3 620 kHz), pak fonie.\n\nObecné uspořádání KV pásem: **dole CW**, nad ním **digitální provozy**, nahoře **fonie**. Pod 10 MHz se fonie vysílá v **LSB**, nad 10 MHz v **USB**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-008",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 3,5 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "3 580 kHz – 3 620 kHz",
+    "distractors": [
+      "3 500 kHz – 3 580 kHz",
+      "3 700 kHz – 3 800 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nDigitální provozy mají na 80 m úsek **3 580–3 620 kHz**. Úsek se překrývá se spodním okrajem fonie (od 3 600 kHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-009",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 7 MHz je celý úsek pro FONE provoz:",
+    "correct": "7 050 kHz – 7 200 kHz",
+    "distractors": [
+      "7 000 kHz – 7 200 kHz",
+      "7 100 kHz – 7 300 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 40 m: **CW 7 000–7 040 kHz**, **digitální provozy 7 040–7 060 kHz**, **fonie 7 050–7 200 kHz** (LSB).\n\nPásmo v Regionu 1 končí na **7 200 kHz** – 7 300 kHz je horní hranice jen v Regionu 2 (Amerika).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-010",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 7 MHz je výhradně pro CW provoz určen kmitočtový úsek:",
+    "correct": "7 000 kHz – 7 040 kHz",
+    "distractors": [
+      "7 000 kHz – 7 060 kHz",
+      "7 040 kHz – 7 060 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 40 m je výhradně pro CW úsek **7 000–7 040 kHz**. Úsek 7 040–7 060 kHz je pro digitální provozy, od 7 050 kHz začíná fonie.\n\nObecné uspořádání KV pásem: **dole CW**, nad ním **digitální provozy**, nahoře **fonie**. Pod 10 MHz se fonie vysílá v **LSB**, nad 10 MHz v **USB**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-011",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 7 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "7 040 kHz – 7 060 kHz",
+    "distractors": [
+      "7 000 kHz – 7 040 kHz",
+      "7 100 kHz – 7 200 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nDigitální provozy mají na 40 m úsek **7 040–7 060 kHz**, mezi CW (do 7 040) a fonií (od 7 050).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-012",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 10 MHz je celý úsek pro FONE provoz:",
+    "correct": "FONE provoz není povolen",
+    "distractors": [
+      "10 100 kHz – 10 150 kHz",
+      "10 120 kHz – 10 150 kHz"
+    ],
+    "explanation": "**Pásmo 30 m (10 100–10 150 kHz) nemá fonický úsek** – fonie v něm není povolena.\n\nVyhláška č. 156/2005 Sb. (příloha č. 1) zde povoluje jen telegrafii a úzké digitální provozy (A1A, F1A, G1A, J2A; v horní části J1D, J2D, F1D, G1D). Pásmo je jen 50 kHz široké a amatérská služba je zde podružná – fonie by zabrala příliš místa.\n\n30 m je pásmo WARC – nekonají se na něm závody.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-013",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 10 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "10 140 kHz – 10 150 kHz",
+    "distractors": [
+      "10 100 kHz – 10 140 kHz",
+      "10 120 kHz – 10 130 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 30 m: **CW 10 100–10 140 kHz**, **digitální provozy 10 140–10 150 kHz**. Fonie zde není.\n\nTotéž plyne i z vyhlášky: úsek 10 140–10 150 kHz je určen jen pro druhy provozu J1D, J2D, F1D, G1D (D = data).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-014",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 14 MHz je výhradně pro CW provoz určen kmitočtový úsek:",
+    "correct": "14 000 kHz – 14 070 kHz",
+    "distractors": [
+      "14 000 kHz – 14 099 kHz",
+      "14 070 kHz – 14 099 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 20 m: **CW 14 000–14 070 kHz**, **digitální provozy 14 070–14 099 kHz**, úsek **14 099–14 101 kHz** pro **majáky** (síť IBP), **fonie 14 101–14 350 kHz** (USB).\n\nObecné uspořádání KV pásem: **dole CW**, nad ním **digitální provozy**, nahoře **fonie**. Pod 10 MHz se fonie vysílá v **LSB**, nad 10 MHz v **USB**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-015",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 14 MHz je celý úsek pro FONE provoz:",
+    "correct": "14 101 kHz – 14 350 kHz",
+    "distractors": [
+      "14 000 kHz – 14 350 kHz",
+      "14 070 kHz – 14 350 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 20 m je fonie (USB) v úseku **14 101–14 350 kHz**. Pod ní je úsek pro majáky (14 099–14 101 kHz, síť majáků IBP), digitální provozy (14 070–14 099) a CW (14 000–14 070).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-016",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 14 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "14 070 kHz – 14 099 kHz",
+    "distractors": [
+      "14 000 kHz – 14 070 kHz",
+      "14 101 kHz – 14 125 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nDigitální provozy mají na 20 m úsek **14 070–14 099 kHz** (RTTY, PSK31; FT8 na 14 074 kHz). Těsně nad ním, 14 099–14 101 kHz, jsou majáky – tam se nevysílá.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-017",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 18 MHz je výhradně pro CW provoz určen kmitočtový úsek:",
+    "correct": "18 068 kHz – 18 095 kHz",
+    "distractors": [
+      "18 068 kHz – 18 109 kHz",
+      "18 095 kHz – 18 109 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 17 m: **CW 18 068–18 095 kHz**, **digitální provozy 18 095–18 109 kHz**, majáky 18 109–18 111 kHz, **fonie 18 111–18 168 kHz**.\n\n17 m je pásmo **WARC** – nekonají se na něm závody.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 17
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-018",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 18 MHz je celý úsek pro FONE provoz:",
+    "correct": "18 111 kHz – 18 168 kHz",
+    "distractors": [
+      "18 068 kHz – 18 168 kHz",
+      "18 095 kHz – 18 168 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 17 m (WARC) je fonie v úseku **18 111–18 168 kHz**. Pod ní: majáky (18 109–18 111), digitální provozy (18 095–18 109), CW (18 068–18 095).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 18
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-019",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 18 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "18 095 kHz – 18 109 kHz",
+    "distractors": [
+      "18 068 kHz – 18 095 kHz",
+      "18 111 kHz – 18 120 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 17 m mají digitální provozy úsek **18 095–18 109 kHz**, mezi CW a majáky (18 109–18 111 kHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 19
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-020",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 21 MHz je výhradně pro CW provoz určen kmitočtový úsek:",
+    "correct": "21 000 kHz – 21 070 kHz",
+    "distractors": [
+      "21 000 kHz – 21 150 kHz",
+      "21 070 kHz – 21 120 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 15 m: **CW 21 000–21 070 kHz**, **digitální provozy 21 070–21 120 kHz**, CW a úzké provozy 21 120–21 149, majáky 21 149–21 151 kHz, **fonie 21 151–21 450 kHz**.\n\nObecné uspořádání KV pásem: **dole CW**, nad ním **digitální provozy**, nahoře **fonie**. Pod 10 MHz se fonie vysílá v **LSB**, nad 10 MHz v **USB**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 20
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-021",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 21 MHz je celý úsek pro FONE provoz:",
+    "correct": "21 151 kHz – 21 450 kHz",
+    "distractors": [
+      "21 000 kHz – 21 450 kHz",
+      "21 070 kHz – 21 450 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 15 m je fonie v úseku **21 151–21 450 kHz** (USB). Pod ní jsou majáky (21 149–21 151), digitální provozy a CW.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 21
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-022",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 21 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "21 070 kHz – 21 120 kHz",
+    "distractors": [
+      "21 000 kHz – 21 070 kHz",
+      "21 151 kHz – 21 200 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 15 m mají digitální provozy úsek **21 070–21 120 kHz** (FT8 na 21 074 kHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 22
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-023",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 24 MHz je celý úsek pro FONE provoz:",
+    "correct": "24 931 kHz – 24 990 kHz",
+    "distractors": [
+      "24 890 kHz – 24 990 kHz",
+      "24 915 kHz – 24 990 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 12 m: **CW 24 890–24 915 kHz**, **digitální provozy 24 915–24 929 kHz**, majáky 24 929–24 931 kHz, **fonie 24 931–24 990 kHz**.\n\n12 m je pásmo **WARC** – bez závodů.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 23
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-024",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 24 MHz je výhradně pro CW provoz určen kmitočtový úsek:",
+    "correct": "24 890 kHz – 24 915 kHz",
+    "distractors": [
+      "24 890 kHz – 24 929 kHz",
+      "24 915 kHz – 24 929 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 12 m je výhradně pro CW úsek **24 890–24 915 kHz**. Nad ním digitální provozy (24 915–24 929), majáky a fonie.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 24
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-025",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 24 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "24 915 kHz – 24 929 kHz",
+    "distractors": [
+      "24 890 kHz – 24 915 kHz",
+      "24 931 kHz – 24 940 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 12 m mají digitální provozy úsek **24 915–24 929 kHz** (FT8 na 24 915 kHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 25
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-026",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 28 MHz je pro FONE provoz určen úsek:",
+    "correct": "28 225 kHz – 29 300 kHz",
+    "distractors": [
+      "28 000 kHz – 29 700 kHz",
+      "29 300 kHz – 29 700 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nPásmo 10 m je široké (28,0–29,7 MHz):\n- **CW 28 000–28 070 kHz**, **digitální 28 070–28 190 kHz**, majáky 28 190–28 225 kHz,\n- **fonie (SSB) 28 225–29 300 kHz**,\n- **družice (down-link) 29 300–29 510 kHz**,\n- 29 510–29 700 kHz: FM provoz a převáděče.\n\n29 300–29 700 kHz tedy fonii SSB neslouží – je tam družicový úsek a FM.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 26
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-027",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 28 MHz je výhradně pro CW provoz určen kmitočtový úsek:",
+    "correct": "28 000 kHz – 28 070 kHz",
+    "distractors": [
+      "28 000 kHz – 28 190 kHz",
+      "28 070 kHz – 28 190 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 10 m je výhradně pro CW úsek **28 000–28 070 kHz**. Následují digitální provozy (28 070–28 190), majáky (28 190–28 225) a fonie.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 27
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-028",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 28 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "28 070 kHz – 28 190 kHz",
+    "distractors": [
+      "28 000 kHz – 28 070 kHz",
+      "28 225 kHz – 28 300 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 10 m mají digitální provozy úsek **28 070–28 190 kHz** (FT8 na 28 074 kHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 28
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-029",
+    "classes": [
+      "A"
+    ],
+    "question": "Výhradně pro družicový „down-link“ je v pásmu 28 MHz určen úsek:",
+    "correct": "29 300 kHz – 29 510 kHz",
+    "distractors": [
+      "28 190 kHz – 28 225 kHz",
+      "29 510 kHz – 29 700 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nÚsek **29 300–29 510 kHz** je vyhrazen pro **sestupné spoje (down-link) amatérských družic** – družice zde vysílají k Zemi. Pozemní stanice zde vysílat nemají, aby nerušily slabé signály z družic.\n\n28 190–28 225 kHz jsou majáky, 29 510–29 700 kHz FM a převáděče.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 29
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-030",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 50–52 MHz jsou povoleny všechny úzkopásmové provozy v úseku:",
+    "correct": "50,1 MHz – 52 MHz",
+    "distractors": [
+      "50,0 MHz – 50,1 MHz",
+      "51,41 MHz – 51,59 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 6 m: **50,0–50,1 MHz jen CW** (s úsekem pro majáky), od **50,1 MHz** výš jsou povoleny **všechny úzkopásmové druhy provozu** (CW, SSB, digitální). Výš v pásmu je FM (51,41–51,59 MHz) a převáděče.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 30
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-031",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 50–52 MHz je přímý FM FONE provoz povolen v pásmu:",
+    "correct": "51,410 MHz – 51,590 MHz",
+    "distractors": [
+      "50,1 MHz – 50,5 MHz",
+      "50,0 MHz – 50,1 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nPřímý (simplexní) **FM fonický provoz** má na 6 m úsek **51,410–51,590 MHz** (FM kanály po 20 kHz, volací 51,510 MHz). Dolní část pásma je vyhrazena úzkopásmovým provozům (CW, SSB, data), kde by širší FM signál překážel.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 31
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-032",
+    "classes": [
+      "A"
+    ],
+    "question": "Pro pouze CW provoz je v pásmu 50–52 MHz určen úsek:",
+    "correct": "50 MHz – 50,1 MHz",
+    "distractors": [
+      "50,1 MHz – 52 MHz",
+      "51,41 MHz – 51,59 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 6 m je **jen pro CW** úsek **50,000–50,100 MHz** (zahrnuje i majáky). DX spojení na 6 m (sporadická vrstva E, F2 v maximu cyklu) se často navazují právě zde telegrafií.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 32
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-033",
+    "classes": [
+      "A"
+    ],
+    "question": "Pro pouze CW provoz je v pásmu 144–146 MHz určen úsek:",
+    "correct": "144,000 MHz – 144,110 MHz",
+    "distractors": [
+      "144,000 MHz – 144,500 MHz",
+      "144,400 MHz – 144,490 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 2 m je **jen pro CW** úsek **144,000–144,110 MHz** (zahrnuje i EME). Pak následují úzkopásmové provozy (SSB od 144,150), majáky 144,400–144,490 MHz, a výš FM, převáděče a družice.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 33
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-034",
+    "classes": [
+      "A"
+    ],
+    "question": "Výhradně pro EME CW provoz je v pásmu 144–146 MHz určen úsek:",
+    "correct": "úsek není určen",
+    "distractors": [
+      "144,000 MHz – 144,025 MHz",
+      "144,400 MHz – 144,490 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nPro **EME CW** (odraz od Měsíce) není v pásmu 2 m **vyhrazen samostatný úsek „výhradně pro EME“** – EME telegrafie probíhá v dolní části pásma společně s ostatním CW provozem (144,000–144,110 MHz). (Pozor, tato otázka testuje slovo **výhradně**.)\n\n144,400–144,490 MHz jsou majáky.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 34
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-035",
+    "classes": [
+      "A"
+    ],
+    "question": "Výhradně pro provoz přes družice je v pásmu 144–146 MHz určen úsek:",
+    "correct": "145,806 MHz – 146,0 MHz",
+    "distractors": [
+      "144,400 MHz – 144,490 MHz",
+      "145,000 MHz – 145,200 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nÚsek **145,806–146,000 MHz** je na 2 m vyhrazen **pro provoz přes družice**. Signály z družic jsou slabé – proto zde nemá probíhat pozemní provoz.\n\n144,400–144,490 MHz jsou majáky, 145,000–145,200 MHz vstupy převáděčů.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 35
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-036",
+    "classes": [
+      "A"
+    ],
+    "question": "Výhradně pro majáky je v pásmu 144–146 MHz určen úsek:",
+    "correct": "144,400 MHz – 144,490 MHz",
+    "distractors": [
+      "144,000 MHz – 144,110 MHz",
+      "145,806 MHz – 146,000 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\n**Majáky** mají na 2 m úsek **144,400–144,490 MHz**. Majáky vysílají nepřetržitě – podle jejich slyšitelnosti se posuzují podmínky šíření (troposféra, Es). Pozemní provoz v úseku nesmí být, aby majáky nebyly rušeny.\n\nPomůcka: na 2 m i na 70 cm leží majáky na „…,400–…,490“ (144,4 a 432,4 MHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 36
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-037",
+    "classes": [
+      "A"
+    ],
+    "question": "Výhradně pro majáky je v pásmu 430–440 MHz určen úsek:",
+    "correct": "432,400 MHz – 432,490 MHz",
+    "distractors": [
+      "432,000 MHz – 432,100 MHz",
+      "435,000 MHz – 438,000 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\n**Majáky** mají na 70 cm úsek **432,400–432,490 MHz** – obdobně jako na 2 m (144,400–144,490 MHz).\n\n435–438 MHz je úsek pro družice, 432,000–432,100 MHz CW a EME.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 37
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-038",
+    "classes": [
+      "A"
+    ],
+    "question": "V pásmu 430–440 MHz jsou všechny druhy provozu povoleny v pásmu:",
+    "correct": "432,5 MHz – 432,975 MHz",
+    "distractors": [
+      "432,025 MHz – 432,100 MHz",
+      "432,400 MHz – 432,490 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nV pásmu 70 cm jsou **všechny druhy provozu** povoleny v úseku **432,500–432,975 MHz**. Níže jsou úseky vyhrazené (CW 432,025–432,100; CW a SSB 432,100–432,400; majáky 432,400–432,490), kde by širokopásmové signály překážely.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 38
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-039",
+    "classes": [
+      "A"
+    ],
+    "question": "CW provoz se v pásmu 430–440 MHz přednostně uskutečňuje v úseku:",
+    "correct": "432,025 MHz – 432,1 MHz",
+    "distractors": [
+      "432,400 MHz – 432,490 MHz",
+      "432,5 MHz – 432,975 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nCW provoz se na 70 cm přednostně uskutečňuje v úseku **432,025–432,100 MHz** (pod ním je EME). Nad ním je úsek pro CW i SSB (432,100–432,400 MHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 39
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-040",
+    "classes": [
+      "A"
+    ],
+    "question": "Pro CW i SSB provoz je v pásmu 430–440 MHz určen úsek:",
+    "correct": "432,1 MHz – 432,400 MHz",
+    "distractors": [
+      "432,400 MHz – 432,490 MHz",
+      "433,000 MHz – 433,600 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nÚsek **432,100–432,400 MHz** je na 70 cm určen pro **CW i SSB** (úzkopásmový provoz; SSB volací kmitočet 432,200 MHz). Pod ním je čistě CW, nad ním majáky (432,400–432,490).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 40
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-rozvrh-kmitoctu-041",
+    "classes": [
+      "A"
+    ],
+    "question": "Mezi pásma WARC patří:",
+    "correct": "30 m, 17 m, 12 m",
+    "distractors": [
+      "80 m, 40 m, 20 m",
+      "160 m, 6 m, 2 m"
+    ],
+    "explanation": "Pásma **WARC** jsou **30 m (10 MHz), 17 m (18 MHz) a 12 m (24 MHz)**. Název pochází od **World Administrative Radio Conference 1979** (WARC-79), která tato pásma radioamatérům přidělila.\n\nZvláštnosti: jsou úzká, často sdílená s jinými službami, a podle doporučení IARU se na nich **nekonají závody**. Na 30 m navíc není fonie.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/rozvrh-kmitoctu",
+      "number": 41
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Rozvrh kmitočtů a druhů provozu v radioamatérských pásmech se řídí:",
+    "correct": "doporučením IARU Region 1",
+    "distractors": [
+      "doporučením Mezinárodní telekomunikační unie (ITU)",
+      "rozhodnutím Českého radioklubu"
+    ],
+    "explanation": "**ITU** přiděluje amatérské službě **pásma** jako celek a **vyhláška** stanoví podmínky v ČR (výkony, status). Jak se pásmo **dělí uvnitř** – kde je CW, digitální provozy, fonie, majáky, družice – určuje **doporučení IARU Region 1** (band plan). Vyhláška č. 156/2005 Sb. ho v § 4 odst. 3 činí závazným.\n\nIARU (Mezinárodní radioamatérská unie) sdružuje národní radiokluby; Region 1 = Evropa, Afrika, Blízký východ a sever Asie. Rozvrh se pravidelně aktualizuje na konferencích IARU.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-001",
+    "syncHash": "e9587771f6cb"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-002",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 1,8 MHz je pro provoz třídy N určen kmitočtový úsek:",
+    "correct": "1 830 kHz – 2 000 kHz",
+    "distractors": [
+      "1 810 kHz – 2 000 kHz",
+      "1 810 kHz – 1 838 kHz"
+    ],
+    "explanation": "Třída N má na 160 m povolen úsek **1 830–2 000 kHz** (příloha č. 1, tabulka 2 vyhláška č. 156/2005 Sb.): 1 830–1 850 kHz se statusem P a 1 850–2 000 kHz se statusem NIB, vše s výkonem do 10 W.\n\nSpodních 20 kHz (1 810–1 830 kHz) je vyhrazeno třídě A.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-003",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 1,8 MHz je celý kmitočtový úsek pro FONE provoz třídy N:",
+    "correct": "1 840 kHz – 2 000 kHz",
+    "distractors": [
+      "1 810 kHz – 2 000 kHz",
+      "1 810 kHz – 1 840 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 160 m: **CW 1 810–1 838 kHz**, **digitální provozy 1 838–1 843 kHz**, fonie (a všechny druhy provozu) **od 1 840 kHz do 2 000 kHz**.\n\nPozor: fonie se zde vysílá v **LSB** (signál leží pod naladěným kmitočtem), takže nejnižší použitelný kmitočet pro naladění SSB je asi 1 843 kHz.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-002",
+    "syncHash": "eefdb27556c8"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-004",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 1,8 MHz je výhradně pro CW provoz třídy A určen kmitočtový úsek:",
+    "correct": "1 810 kHz – 1 838 kHz",
+    "distractors": [
+      "1 838 kHz – 1 843 kHz",
+      "1 840 kHz – 2 000 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 160 m je **výhradně pro CW** úsek **1 810–1 838 kHz**. Následuje úsek pro digitální provozy (1 838–1 843 kHz) a od 1 840 kHz fonie.\n\nObecné uspořádání KV pásem: **dole CW**, nad ním **digitální provozy**, nahoře **fonie**. Pod 10 MHz se fonie vysílá v **LSB**, nad 10 MHz v **USB**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-003",
+    "syncHash": "c582d1588c23"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-005",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 1,8 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "1 838 kHz – 1 843 kHz",
+    "distractors": [
+      "1 810 kHz – 1 838 kHz",
+      "1 900 kHz – 1 910 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nDigitální provozy mají na 160 m úzký úsek **1 838–1 843 kHz**, mezi CW částí a fonií. Úzké pásmo stačí, protože digitální druhy provozu (FT8, PSK31, RTTY) zabírají jen desítky až stovky Hz.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-004",
+    "syncHash": "3f8ed725ec06"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-006",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 3,5 MHz je pro provoz třídy N určen kmitočtový úsek:",
+    "correct": "3 550 kHz – 3 700 kHz",
+    "distractors": [
+      "3 500 kHz – 3 800 kHz",
+      "3 600 kHz – 3 800 kHz"
+    ],
+    "explanation": "Třída N má na 80 m povolen jen úsek **3 550–3 700 kHz** (příloha č. 1, tabulka 2 vyhláška č. 156/2005 Sb.), třída A celé pásmo 3 500–3 800 kHz.\n\nUvnitř úseku pak platí rozvrh IARU: CW 3 550–3 580, digitální provozy 3 580–3 620, fonie 3 600–3 700 kHz.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-007",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 3,5 MHz je kmitočtový úsek pro FONE provoz třídy N:",
+    "correct": "3 600 kHz – 3 700 kHz",
+    "distractors": [
+      "3 600 kHz – 3 800 kHz",
+      "3 550 kHz – 3 700 kHz"
+    ],
+    "explanation": "Fonický úsek na 80 m je podle rozvrhu IARU 3 600–3 800 kHz. Třída N má ale povoleno jen pásmo **3 550–3 700 kHz** – průnik obou dává fonii pro třídu N **3 600–3 700 kHz**.\n\nPravidlo: nejdřív zjistit, co **povoluje vyhláška pro třídu N**, a pak v tom hledat úsek podle **rozvrhu IARU**.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-008",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 3,5 MHz je pro CW DX provoz třídy N určen kmitočtový úsek:",
+    "correct": "kmitočtový úsek není určen",
+    "distractors": [
+      "3 500 kHz – 3 510 kHz",
+      "3 550 kHz – 3 560 kHz"
+    ],
+    "explanation": "Úsek pro CW DX je na 80 m **3 500–3 510 kHz**. Třída N má ale povoleno pásmo až **od 3 550 kHz** – úsek pro CW DX tedy pro třídu N **není určen**.\n\nJiný „DX úsek“ uvnitř pásma třídy N rozvrh nestanoví.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-009",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 3,5 MHz je výhradně pro CW provoz třídy N určen kmitočtový úsek:",
+    "correct": "3 550 kHz – 3 580 kHz",
+    "distractors": [
+      "3 500 kHz – 3 580 kHz",
+      "3 580 kHz – 3 620 kHz"
+    ],
+    "explanation": "CW úsek na 80 m je podle rozvrhu IARU 3 500–3 580 kHz. Třída N má povoleno pásmo od **3 550 kHz** – CW pro třídu N je tedy **3 550–3 580 kHz**.\n\n3 580–3 620 kHz je úsek digitálních provozů.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-010",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 3,5 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "3 580 kHz – 3 620 kHz",
+    "distractors": [
+      "3 500 kHz – 3 580 kHz",
+      "3 700 kHz – 3 800 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nDigitální provozy mají na 80 m úsek **3 580–3 620 kHz**. Úsek se překrývá se spodním okrajem fonie (od 3 600 kHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 10
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-008",
+    "syncHash": "093f50039944"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-011",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 21 MHz je pro provoz třídy N určen kmitočtový úsek:",
+    "correct": "21 050 kHz – 21 200 kHz",
+    "distractors": [
+      "21 000 kHz – 21 450 kHz",
+      "21 151 kHz – 21 450 kHz"
+    ],
+    "explanation": "Třída N má na 15 m povolen jen úsek **21 050–21 200 kHz** (příloha č. 1, tabulka 2 vyhláška č. 156/2005 Sb.), třída A celé pásmo 21 000–21 450 kHz.\n\nV úseku třídy N je CW (21 050–21 070), digitální provozy (21 070–21 120) i začátek fonie (od 21 151 kHz).\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-012",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 21 MHz je kmitočtový úsek pro FONE provoz třídy N:",
+    "correct": "21 151 kHz – 21 200 kHz",
+    "distractors": [
+      "21 151 kHz – 21 450 kHz",
+      "21 050 kHz – 21 200 kHz"
+    ],
+    "explanation": "Fonie je na 15 m podle rozvrhu IARU od **21 151 kHz** výš. Třída N má povoleno jen do **21 200 kHz** – fonie pro třídu N je tedy **21 151–21 200 kHz**.\n\nPozor na USB: signál leží nad naladěným kmitočtem, takže nejvyšší použitelné naladění je asi 21 197 kHz.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-013",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 21 MHz je výhradně pro CW provoz třídy N určen kmitočtový úsek:",
+    "correct": "21 050 kHz – 21 070 kHz",
+    "distractors": [
+      "21 000 kHz – 21 070 kHz",
+      "21 070 kHz – 21 120 kHz"
+    ],
+    "explanation": "CW úsek na 15 m je podle rozvrhu IARU 21 000–21 070 kHz. Třída N má povoleno od **21 050 kHz** – CW pro třídu N je **21 050–21 070 kHz**.\n\n21 070–21 120 kHz jsou digitální provozy.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-014",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 21 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "21 070 kHz – 21 120 kHz",
+    "distractors": [
+      "21 000 kHz – 21 070 kHz",
+      "21 151 kHz – 21 200 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 15 m mají digitální provozy úsek **21 070–21 120 kHz** (FT8 na 21 074 kHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 14
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-022",
+    "syncHash": "c029d4b10f70"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-015",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 28 MHz je pro provoz třídy N určen kmitočtový úsek:",
+    "correct": "28 050 kHz – 28 400 kHz",
+    "distractors": [
+      "28 000 kHz – 29 700 kHz",
+      "28 225 kHz – 29 300 kHz"
+    ],
+    "explanation": "Třída N má na 10 m povolen úsek **28 050–28 400 kHz** (příloha č. 1, tabulka 2 vyhláška č. 156/2005 Sb.), třída A celé pásmo 28,0–29,7 MHz.\n\nV úseku třídy N je CW (28 050–28 070), digitální provozy (28 070–28 190), majáky (28 190–28 225) a fonie (28 225–28 400 kHz).\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-016",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 28 MHz je kmitočtový úsek pro FONE provoz třídy N:",
+    "correct": "28 225 kHz – 28 400 kHz",
+    "distractors": [
+      "28 225 kHz – 29 300 kHz",
+      "28 050 kHz – 28 400 kHz"
+    ],
+    "explanation": "Fonie (SSB) je na 10 m podle rozvrhu IARU 28 225–29 300 kHz. Třída N má povoleno jen do **28 400 kHz** – fonie pro třídu N je tedy **28 225–28 400 kHz**.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-017",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 28 MHz je výhradně pro CW provoz třídy N určen kmitočtový úsek:",
+    "correct": "28 050 kHz – 28 070 kHz",
+    "distractors": [
+      "28 000 kHz – 28 070 kHz",
+      "28 070 kHz – 28 190 kHz"
+    ],
+    "explanation": "CW úsek na 10 m je podle rozvrhu IARU 28 000–28 070 kHz. Třída N má povoleno od **28 050 kHz** – CW pro třídu N je **28 050–28 070 kHz**.\n\n28 070–28 190 kHz jsou digitální provozy.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 17
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-018",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 28 MHz je pro digitální provozy určen kmitočtový úsek:",
+    "correct": "28 070 kHz – 28 190 kHz",
+    "distractors": [
+      "28 000 kHz – 28 070 kHz",
+      "28 225 kHz – 28 300 kHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 10 m mají digitální provozy úsek **28 070–28 190 kHz** (FT8 na 28 074 kHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 18
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-028",
+    "syncHash": "51324e384af4"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-019",
+    "classes": [
+      "N"
+    ],
+    "question": "Výhradně pro CW provoz je v pásmu 144–146 MHz určen úsek:",
+    "correct": "144,000 MHz – 144,110 MHz",
+    "distractors": [
+      "144,000 MHz – 144,500 MHz",
+      "144,400 MHz – 144,490 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nNa 2 m je **jen pro CW** úsek **144,000–144,110 MHz** (zahrnuje i EME). Pak následují úzkopásmové provozy (SSB od 144,150), majáky 144,400–144,490 MHz, a výš FM, převáděče a družice.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 19
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-033",
+    "syncHash": "8058be24c811"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-020",
+    "classes": [
+      "N"
+    ],
+    "question": "Výhradně pro EME CW provoz je v pásmu 144–146 MHz určen úsek:",
+    "correct": "úsek není určen",
+    "distractors": [
+      "144,000 MHz – 144,025 MHz",
+      "144,400 MHz – 144,490 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nPro **EME CW** (odraz od Měsíce) není v pásmu 2 m **vyhrazen samostatný úsek „výhradně pro EME“** – EME telegrafie probíhá v dolní části pásma společně s ostatním CW provozem (144,000–144,110 MHz). (Pozor, tato otázka testuje slovo **výhradně**.)\n\n144,400–144,490 MHz jsou majáky.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 20
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-034",
+    "syncHash": "885dac85461a"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-021",
+    "classes": [
+      "N"
+    ],
+    "question": "Výhradně pro provoz přes družice je v pásmu 144–146 MHz určen úsek:",
+    "correct": "145,806 MHz – 146,0 MHz",
+    "distractors": [
+      "144,400 MHz – 144,490 MHz",
+      "145,000 MHz – 145,200 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nÚsek **145,806–146,000 MHz** je na 2 m vyhrazen **pro provoz přes družice**. Signály z družic jsou slabé – proto zde nemá probíhat pozemní provoz.\n\n144,400–144,490 MHz jsou majáky, 145,000–145,200 MHz vstupy převáděčů.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 21
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-035",
+    "syncHash": "e68292aa9a0c"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-022",
+    "classes": [
+      "N"
+    ],
+    "question": "Výhradně pro majáky je v pásmu 144–146 MHz určen úsek:",
+    "correct": "144,400 MHz – 144,490 MHz",
+    "distractors": [
+      "144,000 MHz – 144,110 MHz",
+      "145,806 MHz – 146,000 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\n**Majáky** mají na 2 m úsek **144,400–144,490 MHz**. Majáky vysílají nepřetržitě – podle jejich slyšitelnosti se posuzují podmínky šíření (troposféra, Es). Pozemní provoz v úseku nesmí být, aby majáky nebyly rušeny.\n\nPomůcka: na 2 m i na 70 cm leží majáky na „…,400–…,490“ (144,4 a 432,4 MHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 22
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-036",
+    "syncHash": "186823a8ccec"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-023",
+    "classes": [
+      "N"
+    ],
+    "question": "Výhradně pro majáky je v pásmu 430–440 MHz určen úsek:",
+    "correct": "432,400 MHz – 432,490 MHz",
+    "distractors": [
+      "432,000 MHz – 432,100 MHz",
+      "435,000 MHz – 438,000 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\n**Majáky** mají na 70 cm úsek **432,400–432,490 MHz** – obdobně jako na 2 m (144,400–144,490 MHz).\n\n435–438 MHz je úsek pro družice, 432,000–432,100 MHz CW a EME.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 23
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-037",
+    "syncHash": "7314e9da84e1"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-024",
+    "classes": [
+      "N"
+    ],
+    "question": "V pásmu 430–440 MHz jsou všechny druhy provozu povoleny v úseku:",
+    "correct": "432,5 MHz – 432,975 MHz",
+    "distractors": [
+      "432,025 MHz – 432,100 MHz",
+      "432,400 MHz – 432,490 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nV pásmu 70 cm jsou **všechny druhy provozu** povoleny v úseku **432,500–432,975 MHz**. Níže jsou úseky vyhrazené (CW 432,025–432,100; CW a SSB 432,100–432,400; majáky 432,400–432,490), kde by širokopásmové signály překážely.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 24
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-038",
+    "syncHash": "208408753190"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-025",
+    "classes": [
+      "N"
+    ],
+    "question": "CW provoz se v pásmu 430–440 MHz přednostně uskutečňuje v úseku:",
+    "correct": "432,025 MHz – 432,1 MHz",
+    "distractors": [
+      "432,400 MHz – 432,490 MHz",
+      "432,5 MHz – 432,975 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nCW provoz se na 70 cm přednostně uskutečňuje v úseku **432,025–432,100 MHz** (pod ním je EME). Nad ním je úsek pro CW i SSB (432,100–432,400 MHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 25
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-039",
+    "syncHash": "1d5704af3e57"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-026",
+    "classes": [
+      "N"
+    ],
+    "question": "Pro CW i SSB provoz je v pásmu 430–440 MHz určen úsek:",
+    "correct": "432,1 MHz – 432,400 MHz",
+    "distractors": [
+      "432,400 MHz – 432,490 MHz",
+      "433,000 MHz – 433,600 MHz"
+    ],
+    "explanation": "Rozvrh (band plan) stanoví doporučení **IARU Region 1**, které je závazné podle § 4 odst. 3 vyhlášky č. 156/2005 Sb.\n\nÚsek **432,100–432,400 MHz** je na 70 cm určen pro **CW i SSB** (úzkopásmový provoz; SSB volací kmitočet 432,200 MHz). Pod ním je čistě CW, nad ním majáky (432,400–432,490).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 26
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-040",
+    "syncHash": "73e4a513bf4f"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-027",
+    "classes": [
+      "N"
+    ],
+    "question": "Pro provoz třídy N je v pásmu 1 240 – 1 300 MHz určen kmitočtový úsek:",
+    "correct": "1 240 – 1 300 MHz",
+    "distractors": [
+      "1 240 – 1 260 MHz",
+      "pásmo není pro třídu N povoleno"
+    ],
+    "explanation": "Pásmo **23 cm (1 240–1 300 MHz)** má třída N povoleno **celé**, stejně jako třída A – se statusem S (podružný) a výkonem do 10 W.\n\nNa mikrovlnách (od 23 cm výš) jsou pásma pro třídu A i N stejná; liší se jen výkon (750 W vs. 10 W).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 27
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-028",
+    "classes": [
+      "N"
+    ],
+    "question": "Pro provoz třídy N je v pásmu 2 300 – 2 450 MHz určen kmitočtový úsek:",
+    "correct": "2 300 – 2 450 MHz",
+    "distractors": [
+      "2 300 – 2 400 MHz",
+      "pásmo není pro třídu N povoleno"
+    ],
+    "explanation": "Pásmo **13 cm (2 300–2 450 MHz)** má třída N povoleno **celé**, stejně jako třída A – se statusem S (podružný) a výkonem do 10 W.\n\nNa mikrovlnách jsou pásma pro obě třídy stejná, liší se jen výkon.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 28
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-rozvrh-kmitoctu-029",
+    "classes": [
+      "N"
+    ],
+    "question": "Mezi pásma WARC patří:",
+    "correct": "30 m, 17 m, 12 m",
+    "distractors": [
+      "80 m, 40 m, 20 m",
+      "160 m, 6 m, 2 m"
+    ],
+    "explanation": "Pásma **WARC** jsou **30 m (10 MHz), 17 m (18 MHz) a 12 m (24 MHz)**. Název pochází od **World Administrative Radio Conference 1979** (WARC-79), která tato pásma radioamatérům přidělila.\n\nZvláštnosti: jsou úzká, často sdílená s jinými službami, a podle doporučení IARU se na nich **nekonají závody**. Na 30 m navíc není fonie.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/rozvrh-kmitoctu",
+      "number": 29
+    },
+    "status": "draft",
+    "sameAs": "A-rozvrh-kmitoctu-041",
+    "syncHash": "206c48a65676"
+  }
+]

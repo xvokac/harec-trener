@@ -1,0 +1,556 @@
+[
+  {
+    "id": "A-anteny-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Změřená hodnota PSV 1:3 znamená, že se do antény z vysílače přenese cca:",
+    "correct": "75 % výkonu",
+    "distractors": [
+      "33 % výkonu",
+      "100 % výkonu"
+    ],
+    "explanation": "Z PSV spočítáme **činitel odrazu**: |Γ| = (PSV − 1) / (PSV + 1) = (3 − 1) / (3 + 1) = **0,5**.\n\nOdražený výkon je úměrný druhé mocnině: Γ² = 0,5² = **0,25 → 25 %** se odrazí, **75 %** projde do antény.\n\nOrientační tabulka: PSV 1,5 → 4 % odraz, PSV 2 → 11 %, PSV 3 → 25 %. Pozn.: odražený výkon se v ideálním vedení „neztratí“ úplně (část se znovu odrazí od vysílače), ale zvyšuje ztráty v kabelu a zatěžuje koncový stupeň.\n\n33 % vyjde naivním výpočtem 1/3 – PSV ale není přímý poměr výkonů.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Půlvlnný otevřený dipól pro 3,5 MHz má délku jednoho ramene přibližně:",
+    "correct": "20 m",
+    "distractors": [
+      "40 m",
+      "10 m"
+    ],
+    "explanation": "Vlnová délka: λ = 300 / f = 300 / 3,5 ≈ **86 m**.\n\nPůlvlnný dipól má celkovou délku λ/2 ≈ 43 m, po započtení **zkracovacího činitele** (asi 0,95, vliv tloušťky vodiče a konců) cca **41 m**. Dipól má dvě ramena, každé tedy asi **20 m**.\n\n- 40 m je délka celého dipólu, ne jednoho ramene.\n- 10 m by odpovídalo čtvrtině ramene (λ/8).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Vstupní impedance uzavřeného dipólu ve volném prostoru je přibližně:",
+    "correct": "300 Ω",
+    "distractors": [
+      "75 Ω",
+      "50 Ω"
+    ],
+    "explanation": "**Uzavřený (skládaný) dipól** tvoří dva rovnoběžné vodiče spojené na koncích. Proud se rozdělí do obou vodičů, a proto má impedanci asi **4× větší** než otevřený dipól: 4 × 73 Ω ≈ **300 Ω**.\n\n- Otevřený půlvlnný dipól ve volném prostoru má impedanci asi **73–75 Ω**.\n- 50 Ω je impedance běžného koaxiálního kabelu a výstupu vysílače.\n\nUzavřený dipól se dříve napájel 300 Ω dvoulinkou (TV antény) nebo přes balun 4:1.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-004",
+    "classes": [
+      "A"
+    ],
+    "question": "O správném impedančním přizpůsobení vysílače k napáječi hovoříme tehdy, je-li poměr stojatých vln roven:",
+    "correct": "1",
+    "distractors": [
+      "0",
+      "∞"
+    ],
+    "explanation": "**PSV** (poměr stojatých vln, SWR) = U_max / U_min na vedení. Když je zátěž dokonale přizpůsobena, žádná vlna se neodráží, napětí je po celé délce vedení stejné a **PSV = 1** (zapisuje se i 1:1).\n\nČím horší přizpůsobení, tím víc se PSV blíží nekonečnu (vedení naprázdno nebo nakrátko).\n\nPSV nikdy nemůže být menší než 1 – nula je fyzikálně nemožná, protože U_max je vždy alespoň U_min.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Impedance koaxiálního kabelu je dána:",
+    "correct": "průměrem vnitřního a vnějšího vodiče a typem použitého dielektrika",
+    "distractors": [
+      "délkou kabelu",
+      "výkonem, který kabelem prochází"
+    ],
+    "explanation": "**Charakteristická impedance** koaxiálního kabelu závisí jen na jeho **geometrii a izolaci**:\n\nZ₀ ≈ (60 / √ε_r) · ln(D / d), kde D je vnitřní průměr stínění, d průměr středního vodiče a ε_r relativní permitivita dielektrika.\n\nProto má kabel 50 Ω stejnou impedanci, ať je dlouhý 1 m nebo 100 m. Délka ovlivňuje **útlum**, ne impedanci. Výkon určuje jen, zda kabel nepřehřejeme.\n\nBěžné hodnoty: **50 Ω** (radioamatérská technika), **75 Ω** (televize, satelit).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Zkracovací činitel u vf napájecích vedení vyjadřuje důsledek:",
+    "correct": "rozdílné rychlosti šíření elektromagnetických vln na vedení a ve volném prostoru",
+    "distractors": [
+      "ohmických ztrát ve středním vodiči",
+      "vyzařování vedení do okolí"
+    ],
+    "explanation": "Ve vedení se vlna šíří **pomaleji** než ve volném prostoru, protože prochází dielektrikem (izolací). **Zkracovací činitel** (velocity factor) k = v / c udává, jak moc pomaleji:\n\n- koaxiál s plným polyetylenem (RG-58, RG-213): **k ≈ 0,66**,\n- pěnový dielektrikum: k ≈ 0,8–0,85,\n- dvoulinka se vzduchem: k ≈ 0,95–0,98.\n\nDůsledek: vedení o „elektrické délce“ λ/4 je fyzicky kratší – např. čtvrtvlnný úsek RG-58 pro 145 MHz má jen 0,25 · 2,07 m · 0,66 ≈ 34 cm. To je důležité u přizpůsobovacích úseků a slučovačů antén.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Jeden z určujících parametrů použitelnosti vlnovodu jako napájecího vedení je:",
+    "correct": "mezní kmitočet",
+    "distractors": [
+      "počet vodičů",
+      "průřez středního vodiče"
+    ],
+    "explanation": "**Vlnovod** je dutá kovová trubka (obdélníková nebo kruhová), ve které se vlna šíří odrazy od stěn. Funguje jen nad svým **mezním kmitočtem** – vlnová délka musí být dost malá vzhledem k rozměrům trubky (u obdélníkového vlnovodu musí být širší strana větší než λ/2).\n\nPod mezním kmitočtem vlna vlnovodem neprojde. Proto se vlnovody používají až na **mikrovlnách** (GHz) – pro KV by musely mít rozměry v metrech.\n\nVlnovod nemá žádný střední vodič, ani „počet vodičů“ v obvyklém smyslu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Anténa typu GP (ground plane) má v horizontální rovině kruhový vyzařovací diagram a její polarizace je:",
+    "correct": "vertikální",
+    "distractors": [
+      "horizontální",
+      "kruhová"
+    ],
+    "explanation": "**Polarizace** antény odpovídá orientaci **elektrické složky** pole, která je rovnoběžná s vyzařujícím prvkem. GP má svislý zářič (λ/4) a vodorovné nebo šikmé radiály (protiváha) – je tedy polarizovaná **vertikálně**.\n\nSvislá anténa vyzařuje stejně do všech světových stran (kruhový diagram ve vodorovné rovině), proto se GP hodí pro FM provoz a převáděče na VKV, kde se také používá vertikální polarizace.\n\nKruhovou polarizaci mají např. šroubovicové (helix) antény pro družice.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Balun je obvod, kterým se realizuje:",
+    "correct": "přechod ze symetrického vedení na nesymetrické",
+    "distractors": [
+      "přizpůsobení vysílače k anténě s libovolnou impedancí",
+      "potlačení harmonických kmitočtů vysílače"
+    ],
+    "explanation": "**BALUN** = **BAL**anced – **UN**balanced, tedy přechod mezi **symetrickým** a **nesymetrickým** vedením.\n\n- **Dipól** je symetrický – obě ramena mají vůči zemi stejné napětí, ale opačné fáze.\n- **Koaxiální kabel** je nesymetrický – stínění je na potenciálu země.\n\nPři přímém připojení koaxu na dipól teče část proudu po vnějším povrchu stínění, kabel vyzařuje a zkresluje diagram antény (a do šacku se dostává vf). Balun tomu brání; často zároveň transformuje impedanci (1:1, 4:1).\n\nPřizpůsobení libovolné impedance je úkol **anténního tuneru**, harmonické potlačuje **dolní propust**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Zisk antény typu Yagi lze zvětšit především:",
+    "correct": "zvýšením počtu prvků",
+    "distractors": [
+      "zvýšením výšky nosného ráhna nad zemí",
+      "použitím silnějšího napájecího kabelu"
+    ],
+    "explanation": "Yagi tvoří **zářič** (dipól), za ním **reflektor** a před ním **direktory**. Každý další direktor zužuje hlavní lalok a zvyšuje **zisk**. Proto se zisk Yagi antény zvětšuje především **prodloužením ráhna a přidáním prvků**: 3prvková Yagi má asi 7 dBi, 10prvková kolem 12–13 dBi.\n\nHrubě platí: zdvojnásobení délky ráhna přinese asi +2 až 3 dB.\n\nVýška nad zemí ovlivňuje vyzařovací úhel a dosah, ale ne vlastní zisk antény. Silnější kabel jen sníží ztráty ve vedení.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Mezi tzv. „smyčkové antény“ patří anténa typu:",
+    "correct": "quad",
+    "distractors": [
+      "Yagi",
+      "GP (ground plane)"
+    ],
+    "explanation": "**Quad** je anténa, jejíž prvky tvoří **uzavřené smyčky** – čtverce o obvodu asi jedné vlnové délky. Podobně jako Yagi má zářič, reflektor a případně direktory, při stejném počtu prvků má o něco vyšší zisk.\n\nMezi smyčkové antény patří také **delta loop** (trojúhelník), magnetická smyčka (malá smyčka s ladicím kondenzátorem) nebo rámová anténa.\n\nYagi tvoří přímé (tyčové) dipóly, GP je svislý zářič s radiály – ani jedna není smyčková.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaká opatření musí být učiněna, aby na anténním napáječi nevznikaly stojaté vlny?",
+    "correct": "impedance antény musí být přizpůsobena k charakteristické impedanci napáječe",
+    "distractors": [
+      "napáječ musí být co nejkratší",
+      "napáječ musí být co nejdelší a stočený do kotouče"
+    ],
+    "explanation": "Stojaté vlny vznikají **odrazem** vlny od konce vedení. K odrazu dojde, když se impedance zátěže (antény) **liší od charakteristické impedance napáječe**. Je-li anténa přizpůsobena (např. 50 Ω anténa na 50 Ω kabelu), vlna se celá pohltí a PSV = 1.\n\nDélka napáječe stojaté vlny neodstraní – pouze mění, jakou hodnotu impedance „uvidí“ vysílač na konci kabelu. Stočený kabel navíc může tvořit tlumivku, ale přizpůsobení antény neřeší.\n\nPřizpůsobení: úprava délky prvků antény, gama/T-match, přizpůsobovací úsek, anténní tuner u antény.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Co znamená výraz „předozadní poměr“?",
+    "correct": "poměr vyzářeného výkonu v hlavním vyzařovacím laloku vzhledem k výkonu vyzářenému v opačném směru",
+    "distractors": [
+      "poměr zisku antény vůči izotropnímu zářiči",
+      "poměr vyzářeného výkonu v hlavním laloku vzhledem k výkonu dodanému z vysílače"
+    ],
+    "explanation": "**Předozadní poměr** (F/B, front-to-back) říká, kolikrát (v dB) směrová anténa vyzařuje víc **dopředu** (hlavní lalok) než **dozadu** (opačný směr, 180°). Udává se v dB, např. F/B = 20 dB znamená, že dozadu jde 100× méně výkonu.\n\nPrakticky: dobrý F/B potlačí rušení a stanice ze směru za anténou. Obvyklé hodnoty u Yagi: 15–25 dB.\n\nPoměr vůči izotropnímu zářiči je **zisk (dBi)**, poměr vyzářeného k dodanému výkonu je **účinnost** antény.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký tvar má vyzařovací diagram ideálního dipólu ve volném prostoru?",
+    "correct": "má přibližně tvar číslice 8 rotující kolem podélné osy antény",
+    "distractors": [
+      "kruh v rovině procházející osou antény",
+      "úzký lalok ve směru osy antény"
+    ],
+    "explanation": "Dipól vyzařuje nejvíc **kolmo na svou osu** a **ve směru osy nevyzařuje vůbec**. V rovině, která prochází dipólem, má proto diagram tvar **osmičky** (dva laloky). Protože je anténa souměrná kolem své osy, je prostorový diagram osmička „orotovaná“ kolem osy – tvar připomíná **prstenec (donut)**.\n\nPrakticky: vodorovný dipól nejlépe vyzařuje do stran kolmo na drát, ve směru drátu je minimum.\n\nÚzký lalok ve směru osy má naopak Yagi (vyzařuje podél ráhna).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-anteny-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Který z uvedených typů není zpravidla konstruován jako drátová anténa?",
+    "correct": "Yagi",
+    "distractors": [
+      "dipól",
+      "long wire (dlouhý drát)"
+    ],
+    "explanation": "Drátové antény se dělají z **lanka nebo drátu**, natažené mezi body: dipól, inverted V, long wire, G5RV, windom, delta loop.\n\n**Yagi** vyžaduje pevné **ráhno a tuhé prvky** (trubky) v přesných rozestupech – proto se zpravidla staví z hliníkových trubek, ne z drátu. Výjimkou jsou drátové Yagi pro nízká pásma zavěšené mezi stromy, ale ty jsou vzácné.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/anteny",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-anteny-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Vstupní impedance dipólu ve volném prostoru je přibližně:",
+    "correct": "75 Ω",
+    "distractors": [
+      "300 Ω",
+      "50 Ω"
+    ],
+    "explanation": "Otevřený **půlvlnný dipól** ve volném prostoru má vstupní (vyzařovací) impedanci asi **73–75 Ω**. Ve skutečné výšce nad zemí se hodnota mění (typicky 50–75 Ω), proto se dipól obvykle dobře napájí i koaxiálním kabelem 50 Ω.\n\n- 300 Ω má **uzavřený (skládaný)** dipól – asi 4× víc.\n- 50 Ω je impedance koaxiálního kabelu a výstupu transceiveru, ne dipólu ve volném prostoru.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-anteny-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Půlvlnný otevřený dipól pro 3,5 MHz má délku jednoho ramene přibližně:",
+    "correct": "20 m",
+    "distractors": [
+      "40 m",
+      "10 m"
+    ],
+    "explanation": "Vlnová délka: λ = 300 / f = 300 / 3,5 ≈ **86 m**.\n\nPůlvlnný dipól má celkovou délku λ/2 ≈ 43 m, po započtení **zkracovacího činitele** (asi 0,95, vliv tloušťky vodiče a konců) cca **41 m**. Dipól má dvě ramena, každé tedy asi **20 m**.\n\n- 40 m je délka celého dipólu, ne jednoho ramene.\n- 10 m by odpovídalo čtvrtině ramene (λ/8).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-anteny-002",
+    "syncHash": "6be4491a4fe6"
+  },
+  {
+    "id": "N-anteny-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Konektor PL259 na zařízení slouží k:",
+    "correct": "připojení antény",
+    "distractors": [
+      "připojení mikrofonu",
+      "připojení napájecího zdroje"
+    ],
+    "explanation": "**PL-259** je zástrčka konektoru typu **UHF** (zásuvka na přístroji je SO-239). Je to nejběžnější anténní konektor KV a VKV transceiverů – připojuje se jím **koaxiální kabel k anténě**.\n\nHodí se do zhruba 150–300 MHz; na vyšších kmitočtech se používají konektory **N** nebo **BNC/SMA**, které mají stálou impedanci 50 Ω.\n\nMikrofon se připojuje vícepinovým konektorem (např. RJ-45 nebo kulatým 8pinovým), napájení dvoupólovým konektorem s pojistkou.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-anteny-004",
+    "classes": [
+      "N"
+    ],
+    "question": "O správném impedančním přizpůsobení vysílače k napáječi hovoříme tehdy, je- li poměr stojatého vlnění roven:",
+    "correct": "1",
+    "distractors": [
+      "0",
+      "∞"
+    ],
+    "explanation": "**PSV** (poměr stojatých vln, SWR) = U_max / U_min na vedení. Když je zátěž dokonale přizpůsobena, žádná vlna se neodráží, napětí je po celé délce vedení stejné a **PSV = 1** (zapisuje se i 1:1).\n\nČím horší přizpůsobení, tím víc se PSV blíží nekonečnu (vedení naprázdno nebo nakrátko).\n\nPSV nikdy nemůže být menší než 1 – nula je fyzikálně nemožná, protože U_max je vždy alespoň U_min.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-anteny-004",
+    "syncHash": "d9c47c5eed92"
+  },
+  {
+    "id": "N-anteny-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Anténa typu GP (ground plane) má v horizontální rovině kruhový vyzařovací diagram a její polarizace je:",
+    "correct": "vertikální",
+    "distractors": [
+      "horizontální",
+      "kruhová"
+    ],
+    "explanation": "**Polarizace** antény odpovídá orientaci **elektrické složky** pole, která je rovnoběžná s vyzařujícím prvkem. GP má svislý zářič (λ/4) a vodorovné nebo šikmé radiály (protiváha) – je tedy polarizovaná **vertikálně**.\n\nSvislá anténa vyzařuje stejně do všech světových stran (kruhový diagram ve vodorovné rovině), proto se GP hodí pro FM provoz a převáděče na VKV, kde se také používá vertikální polarizace.\n\nKruhovou polarizaci mají např. šroubovicové (helix) antény pro družice.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-anteny-008",
+    "syncHash": "5bf9f5a4d1ac"
+  },
+  {
+    "id": "N-anteny-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Dipól na VKV je:",
+    "correct": "kratší, než je na KV",
+    "distractors": [
+      "delší, než je na KV",
+      "stejně dlouhý jako na KV"
+    ],
+    "explanation": "Délka dipólu je dána **vlnovou délkou**: λ/2. A vlnová délka je nepřímo úměrná kmitočtu: λ = 300 / f [MHz].\n\n- KV, 7 MHz: λ ≈ 43 m → dipól asi **20 m**,\n- VKV, 145 MHz: λ ≈ 2 m → dipól asi **1 m**.\n\nVyšší kmitočet → kratší vlna → **kratší anténa**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-anteny-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Zisk antény typu Yagi lze zvětšit především:",
+    "correct": "zvýšením počtu prvků",
+    "distractors": [
+      "zvýšením výšky nosného ráhna nad zemí",
+      "použitím silnějšího napájecího kabelu"
+    ],
+    "explanation": "Yagi tvoří **zářič** (dipól), za ním **reflektor** a před ním **direktory**. Každý další direktor zužuje hlavní lalok a zvyšuje **zisk**. Proto se zisk Yagi antény zvětšuje především **prodloužením ráhna a přidáním prvků**: 3prvková Yagi má asi 7 dBi, 10prvková kolem 12–13 dBi.\n\nHrubě platí: zdvojnásobení délky ráhna přinese asi +2 až 3 dB.\n\nVýška nad zemí ovlivňuje vyzařovací úhel a dosah, ale ne vlastní zisk antény. Silnější kabel jen sníží ztráty ve vedení.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-anteny-010",
+    "syncHash": "1d326cb5bb8e"
+  },
+  {
+    "id": "N-anteny-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Balun je obvod, kterým se realizuje:",
+    "correct": "přechod ze symetrického vedení na nesymetrické",
+    "distractors": [
+      "přizpůsobení vysílače k anténě s libovolnou impedancí",
+      "potlačení harmonických kmitočtů vysílače"
+    ],
+    "explanation": "**BALUN** = **BAL**anced – **UN**balanced, tedy přechod mezi **symetrickým** a **nesymetrickým** vedením.\n\n- **Dipól** je symetrický – obě ramena mají vůči zemi stejné napětí, ale opačné fáze.\n- **Koaxiální kabel** je nesymetrický – stínění je na potenciálu země.\n\nPři přímém připojení koaxu na dipól teče část proudu po vnějším povrchu stínění, kabel vyzařuje a zkresluje diagram antény (a do šacku se dostává vf). Balun tomu brání; často zároveň transformuje impedanci (1:1, 4:1).\n\nPřizpůsobení libovolné impedance je úkol **anténního tuneru**, harmonické potlačuje **dolní propust**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 8
+    },
+    "status": "draft",
+    "sameAs": "A-anteny-009",
+    "syncHash": "5870a90a8ac5"
+  },
+  {
+    "id": "N-anteny-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaká opatření musí být učiněna, aby na anténním napáječi nevznikaly stojaté vlny?",
+    "correct": "impedance antény musí být přizpůsobena k charakteristické impedanci napáječe",
+    "distractors": [
+      "napáječ musí být co nejkratší",
+      "napáječ musí být co nejdelší a stočený do kotouče"
+    ],
+    "explanation": "Stojaté vlny vznikají **odrazem** vlny od konce vedení. K odrazu dojde, když se impedance zátěže (antény) **liší od charakteristické impedance napáječe**. Je-li anténa přizpůsobena (např. 50 Ω anténa na 50 Ω kabelu), vlna se celá pohltí a PSV = 1.\n\nDélka napáječe stojaté vlny neodstraní – pouze mění, jakou hodnotu impedance „uvidí“ vysílač na konci kabelu. Stočený kabel navíc může tvořit tlumivku, ale přizpůsobení antény neřeší.\n\nPřizpůsobení: úprava délky prvků antény, gama/T-match, přizpůsobovací úsek, anténní tuner u antény.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 9
+    },
+    "status": "draft",
+    "sameAs": "A-anteny-012",
+    "syncHash": "a0b702e06b83"
+  },
+  {
+    "id": "N-anteny-010",
+    "classes": [
+      "N"
+    ],
+    "question": "K přizpůsobení antén na KV slouží:",
+    "correct": "anténní přizpůsobovací člen",
+    "distractors": [
+      "dolní propust",
+      "koaxiální přepínač"
+    ],
+    "explanation": "Na KV se často používají antény pro více pásem, jejichž impedance se mění s kmitočtem (např. dipól napájený žebříčkem, long wire). Transceiver ale potřebuje zátěž 50 Ω. **Anténní přizpůsobovací člen** (anténní tuner, ATU) obsahuje laditelné cívky a kondenzátory a impedanci antény převede na 50 Ω – PSV klesne a vysílač dodá plný výkon.\n\nTuner neodstraní stojaté vlny na kabelu mezi tunerem a anténou, jen „vyladí“ to, co vidí vysílač.\n\nDolní propust potlačuje harmonické, koaxiální přepínač jen přepíná antény – ani jeden impedanci nepřizpůsobí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-anteny-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaké jsou vyzařovací charakteristiky antény typu Yagi ve srovnání s dipólem?",
+    "correct": "anténa Yagi má větší směrovost",
+    "distractors": [
+      "anténa Yagi vyzařuje stejně do všech směrů",
+      "anténa Yagi má menší zisk a širší vyzařovací diagram"
+    ],
+    "explanation": "**Yagi** vznikne přidáním **reflektoru** (za zářič) a **direktorů** (před zářič) k dipólu. Pasivní prvky soustředí energii do jednoho směru – podél ráhna směrem k direktorům.\n\nVýsledek ve srovnání s dipólem:\n- **větší směrovost** – užší hlavní lalok, vyzařuje převážně jedním směrem,\n- **větší zisk** (3prvková asi o 5 dB víc než dipól),\n- dobrý předozadní poměr – potlačí signály zezadu.\n\nDo všech směrů stejně (ve vodorovné rovině) vyzařuje svislá anténa, např. GP.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-anteny-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaký tvar má vyzařovací diagram ideálního dipólu ve volném prostoru?",
+    "correct": "má tvar číslice 8 kolmé k anténě",
+    "distractors": [
+      "kruh v rovině procházející osou antény",
+      "úzký lalok ve směru osy antény"
+    ],
+    "explanation": "Dipól vyzařuje nejvíc **kolmo na svou osu** a **ve směru osy nevyzařuje vůbec**. V rovině, která prochází dipólem, má proto diagram tvar **osmičky** (dva laloky). Protože je anténa souměrná kolem své osy, je prostorový diagram osmička „orotovaná“ kolem osy – tvar připomíná **prstenec (donut)**.\n\nPrakticky: vodorovný dipól nejlépe vyzařuje do stran kolmo na drát, ve směru drátu je minimum.\n\nÚzký lalok ve směru osy má naopak Yagi (vyzařuje podél ráhna).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/anteny",
+      "number": 12
+    },
+    "status": "draft",
+    "sameAs": "A-anteny-014",
+    "syncHash": "a6e204f3882c"
+  }
+]

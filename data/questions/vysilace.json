@@ -1,0 +1,222 @@
+[
+  {
+    "id": "A-vysilace-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Oscilátor vysílače by měl:",
+    "correct": "mít pokud možno maximální stabilitu kmitočtu",
+    "distractors": [
+      "mít co největší výstupní výkon",
+      "co nejrychleji měnit kmitočet podle modulace"
+    ],
+    "explanation": "Oscilátor určuje kmitočet, na kterém vysíláte. Pokud „ujíždí“ (teplotou, změnou napětí, zatížením), protistanice vás ztrácí, SSB signál zní nepřirozeně a můžete se dostat i **mimo pásmo**. Proto je hlavním požadavkem **stabilita kmitočtu**.\n\nDosahuje se jí krystalem (TCXO, OCXO), syntezátorem PLL/DDS řízeným krystalem, stabilizovaným napájením a oddělovacím stupněm za oscilátorem.\n\nVýkon oscilátor nemusí mít velký – zesilují ho další stupně. Kmitočet podle modulace se mění jen u FM, a to záměrně v modulátoru.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Modulace SSB je odvozena od:",
+    "correct": "amplitudové modulace",
+    "distractors": [
+      "kmitočtové modulace",
+      "fázové modulace"
+    ],
+    "explanation": "**SSB** (Single Side Band, jednopásmová modulace) vzniká z **AM**: AM signál obsahuje nosnou a dvě shodná postranní pásma. Nosná se potlačí a jedno postranní pásmo odfiltruje – zůstane jen jedno postranní pásmo (USB nebo LSB).\n\nProto je SSB amplitudový druh modulace: síla vysílaného signálu sleduje hlasitost řeči a v pauzách vysílač nevysílá téměř nic.\n\nFM a PM mění kmitočet/fázi nosné – z nich se SSB neodvozuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Modulace SSB je odvozena z amplitudové modulace, ve které je:",
+    "correct": "potlačen nosný kmitočet a jedno z postranních pásem",
+    "distractors": [
+      "potlačena obě postranní pásma a ponechán nosný kmitočet",
+      "ponechána obě postranní pásma a zvýšen nosný kmitočet"
+    ],
+    "explanation": "AM signál = **nosná + horní postranní pásmo + dolní postranní pásmo**. Informaci nesou postranní pásma (obě stejnou), nosná žádnou.\n\nSSB odstraní všechno nadbytečné: **potlačí nosnou** a **jedno z postranních pásem**. Výhody:\n- poloviční šíře pásma (asi 2,7 kHz místo 6 kHz),\n- veškerý výkon jde do užitečného signálu – SSB je při stejném výkonu výrazně „silnější“ než AM.\n\nNa KV se pod 10 MHz používá dolní postranní pásmo (**LSB**), nad 10 MHz horní (**USB**).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Pokud mi protistanice sdělí, že můj signál má malý zdvih, znamená to že:",
+    "correct": "výkon je dostatečný, ale modulace slabá",
+    "distractors": [
+      "výkon vysílače je příliš malý",
+      "vysílám mimo nastavený kmitočet"
+    ],
+    "explanation": "**Zdvih** (deviace) je pojem z kmitočtové modulace (**FM**): o kolik se okamžitý kmitočet nosné odchyluje podle modulačního signálu. Velikost zdvihu je úměrná **hlasitosti (amplitudě) modulace** – tedy jak silně mluvím do mikrofonu a jak je nastaven mikrofonní zisk.\n\nS výkonem vysílače zdvih nesouvisí: slabý signál se projeví šumem, ne „tichou“ modulací. Malý zdvih = protistanice mě slyší čistě, ale potichu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Nejčastějšími příčinami obsahu síťového brumu ve vysílaném signálu jsou:",
+    "correct": "nedostatečně vyhlazené napájecí napětí, nebo poškozená mikrofonní šňůra",
+    "distractors": [
+      "příliš velký výstupní výkon vysílače",
+      "špatně nastavený kmitočet oscilátoru"
+    ],
+    "explanation": "**Brum** je hluboký tón 50 Hz (nebo 100 Hz po dvoucestném usměrnění) ze sítě, který se přimíchá do modulace.\n\nNejčastější příčiny:\n- **nedostatečně vyhlazené napájení** – vysloužilé filtrační kondenzátory ve zdroji, zdroj přetížený při špičkách vysílání,\n- **mikrofonní šňůra** – přerušené stínění nebo zemní vodič; mikrofonní vstup je velmi citlivý a nastydne na něj brum ze sítě,\n- zemní smyčky mezi zařízeními (počítač, zdroj, transceiver).\n\nVýkon ani kmitočet oscilátoru brum nezpůsobují.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Výkon 100wattového SSB vysílače ve špičce modulační obálky je označován jako:",
+    "correct": "100 W PEP",
+    "distractors": [
+      "100 W RMS",
+      "100 W CW"
+    ],
+    "explanation": "**PEP** (Peak Envelope Power) = výkon ve **špičce modulační obálky**, tedy výkon v okamžiku nejsilnějšího místa modulace. U SSB, kde výkon kolísá s hlasem, je to jediný rozumný způsob, jak výkon vysílače udat. Povolené výkony v povolení se také udávají jako PEP.\n\nPrůměrný výkon SSB při řeči je mnohem menší než PEP (bez komprese asi 10–20 %).\n\nÚdaj „W CW“ by se týkal nemodulované nosné při telegrafii; „RMS výkon“ je nepřesné označení, které se u vysílačů nepoužívá.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Elektronkové výkonové stupně používají na výstupu především:",
+    "correct": "laděné obvody",
+    "distractors": [
+      "širokopásmové transformátory bez ladění",
+      "pevné dolní propusti pro každé pásmo"
+    ],
+    "explanation": "Elektronka má vysokou výstupní impedanci (kiloohmy), anténa obvykle 50 Ω. Mezi ně se proto zařazuje **laděný obvod** – nejčastěji **π-článek** (dva ladicí kondenzátory a cívka). Ten:\n\n- **přizpůsobí impedanci** elektronky k anténě,\n- jako dolní propust **potlačí harmonické**.\n\nProto se u elektronkových koncových stupňů musí ladit („LOAD“ a „TUNE“) při každé změně kmitočtu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Tranzistorové výkonové stupně používají na výstupu především:",
+    "correct": "pásmové propusti",
+    "distractors": [
+      "laděné obvody s otočnými kondenzátory",
+      "sériové rezonanční obvody laděné na každý kmitočet"
+    ],
+    "explanation": "Tranzistorový koncový stupeň má nízkou výstupní impedanci a pracuje **širokopásmově** (přes celé KV bez ladění). Přizpůsobení k 50 Ω řeší širokopásmový transformátor.\n\nProtože se nic neladí, je potřeba **potlačit harmonické** jinak: za koncový stupeň se zařadí sada **filtrů** (dolní propusti pro jednotlivá pásma nebo skupiny pásem), které se přepínají automaticky podle zvoleného pásma.\n\nVýhoda pro obsluhu: žádné ladění koncového stupně, přeladění na jiné pásmo je okamžité.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Potlačení nežádoucího postranního pásma u SSB vysílače uskutečňujeme obvykle:",
+    "correct": "výběrem žádaného postranního pásma pomocí pásmového filtru",
+    "distractors": [
+      "zvýšením mikrofonního zisku",
+      "vypnutím záznějového oscilátoru"
+    ],
+    "explanation": "Nejběžnější je **filtrová metoda**:\n\n1. **balanční modulátor** vytvoří DSB signál – obě postranní pásma, nosná je potlačena,\n2. strmý **krystalový (nebo digitální) pásmový filtr** propustí jen žádané postranní pásmo a druhé odřízne.\n\nVolba USB/LSB se dělá posunem nosné (BFO) vůči filtru, nebo dvěma filtry.\n\nExistuje i fázová metoda (používaná v SDR), ale „obvykle“ = filtr. Mikrofonní zisk ani vypnutí oscilátoru postranní pásmo nepotlačí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Kdy dodá vysílač nejvíce energie do zátěže (antény)?",
+    "correct": "je-li výstupní impedance vysílače rovna impedanci zátěže",
+    "distractors": [
+      "je-li impedance zátěže co největší",
+      "je-li impedance zátěže co nejmenší"
+    ],
+    "explanation": "Platí **věta o přizpůsobení**: zdroj předá do zátěže největší výkon, když se impedance zátěže **rovná** výstupní impedanci zdroje (u vysílačů typicky **50 Ω**).\n\n- Při příliš velké zátěži teče malý proud – výkon je malý.\n- Při příliš malé zátěži je malé napětí – výkon je také malý, a koncový stupeň se přetěžuje proudem.\n\nNepřizpůsobení se projeví **stojatými vlnami** (PSV > 1). Řeší se anténním tunerem nebo úpravou antény. Moderní transceivery při vysokém PSV samy snižují výkon, aby se ochránily.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-vysilace-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Co hrozí, pokud budu vysílat bez připojené antény či umělé zátěže?",
+    "correct": "zničení koncového stupně vysílače",
+    "distractors": [
+      "nic, vysílač jen nevyzáří žádný signál",
+      "přepálení pojistky v síťovém zdroji"
+    ],
+    "explanation": "Bez antény (nebo zátěže) je výstup vysílače **naprázdno** – PSV je teoreticky nekonečné. Výkon, který se nemá kam vyzářit, se **odrazí zpět** do koncového stupně, kde se změní v teplo a vytvoří napěťové špičky.\n\nHrozí **zničení koncových tranzistorů** (nebo přetížení elektronky). Moderní transceivery mají ochranu, která výkon sníží, ale spoléhat se na ni nelze.\n\nProto: před vysíláním zkontrolovat připojení antény a při zkouškách a ladění používat **umělou zátěž** (bezindukční odpor 50 Ω s dostatečnou výkonovou zatížitelností).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/vysilace",
+      "number": 11
+    },
+    "status": "draft"
+  }
+]

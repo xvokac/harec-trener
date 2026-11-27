@@ -1,0 +1,365 @@
+[
+  {
+    "id": "A-soucastky-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Indukčnost cívky měříme v jednotkách:",
+    "correct": "H",
+    "distractors": [
+      "F",
+      "Ω"
+    ],
+    "explanation": "Indukčnost (**L**) se měří v **henry [H]**. V praxi se setkáte hlavně s mH a µH.\n\n- **F** (farad) je jednotka kapacity kondenzátoru,\n- **Ω** (ohm) je jednotka odporu (v ohmech se sice udává i *reaktance* cívky X_L, ale ne její indukčnost).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Kapacitu kondenzátoru měříme v jednotkách:",
+    "correct": "F",
+    "distractors": [
+      "H",
+      "C"
+    ],
+    "explanation": "Kapacita (**C**) se měří ve **faradech [F]**. Farad je obrovská jednotka, běžné kondenzátory mají pF, nF nebo µF.\n\n- **H** (henry) je jednotka indukčnosti,\n- **C** (coulomb) je jednotka *náboje*. Matoucí je, že písmeno C je zároveň značka veličiny kapacita – ale jednotkou kapacity je farad.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-003",
+    "classes": [
+      "A"
+    ],
+    "question": "1,5 nF lze též vyjádřit jako:",
+    "correct": "1500 pF",
+    "distractors": [
+      "150 pF",
+      "15 000 pF"
+    ],
+    "explanation": "1 nF = 1000 pF (nano = 10⁻⁹, piko = 10⁻¹², rozdíl je 10³).\n\n1,5 nF · 1000 = **1500 pF**.\n\nPostup: při převodu na *menší* jednotku číslo *roste* – posunout čárku o 3 místa doprava.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Označení hodnoty odporu 1M2 vyjadřuje hodnotu:",
+    "correct": "1200000 Ω",
+    "distractors": [
+      "12000 Ω",
+      "120000 Ω"
+    ],
+    "explanation": "Jde o kód **RKM** (IEC 60062): písmeno nahrazuje desetinnou čárku a zároveň určuje násobitel.\n\n- R = ×1, k = ×10³, **M = ×10⁶**\n\n1M2 = **1,2 MΩ** = 1 200 000 Ω.\n\nDalší příklady: 4k7 = 4,7 kΩ, R47 = 0,47 Ω, 100R = 100 Ω. Výhodou je, že se na rozmazaném tisku neztratí desetinná tečka.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Polovodičová dioda zapojená v propustném směru má na anodě:",
+    "correct": "kladný pól",
+    "distractors": [
+      "záporný pól",
+      "nezáleží na polaritě"
+    ],
+    "explanation": "Dioda vede proud jen jedním směrem – **z anody do katody**. Aby vedla (propustný směr), musí být anoda kladnější než katoda: **anoda +, katoda −**.\n\nPři obrácené polaritě (závěrný směr) dioda nevede (kromě nepatrného závěrného proudu). Proto „nezáleží“ je chybně – na polaritě záleží právě u diody nejvíc.\n\nPomůcka: katoda je na pouzdře označena proužkem, ve schématu je to strana s čárkou.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Zenerova dioda se chová jako stabilizátor napětí, je-li:",
+    "correct": "zapojená v závěrném směru",
+    "distractors": [
+      "zapojená v propustném směru",
+      "zapojená bez předřadného odporu"
+    ],
+    "explanation": "Zenerova dioda je konstruována tak, aby v **závěrném směru** při dosažení tzv. Zenerova napětí (např. 5,1 V) začala prudce vést. Napětí na ní se pak téměř nemění, i když se mění proud – a to je stabilizace.\n\n- V propustném směru se chová jako obyčejná dioda (cca 0,6 V).\n- Bez **předřadného odporu** by proud nebyl ničím omezen a dioda by se zničila – rezistor je nutnou součástí stabilizátoru.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Běžná křemíková dioda má prahové napětí cca:",
+    "correct": "0,6 V",
+    "distractors": [
+      "0,2 V",
+      "1,5 V"
+    ],
+    "explanation": "Křemíkový přechod PN začne výrazně vést při napětí **0,6–0,7 V** v propustném směru.\n\n- **0,2–0,3 V** je typické pro *germaniové* nebo *Schottkyho* diody – proto se používají v detektorech slabých signálů.\n- Kolem **1,5–2 V** a více mají *LED* (podle barvy).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Jak se chová cívka, připojíme-li k ní střídavé napětí?",
+    "correct": "při zvyšování kmitočtu přivedeného napětí se reaktance zvětšuje",
+    "distractors": [
+      "při zvyšování kmitočtu přivedeného napětí se reaktance zmenšuje",
+      "reaktance nezávisí na kmitočtu"
+    ],
+    "explanation": "Induktivní reaktance: **X_L = 2π · f · L**. Roste přímo úměrně s kmitočtem.\n\nFyzikálně: cívka se brání *změnám* proudu. Čím vyšší kmitočet, tím rychlejší změny a tím větší „odpor“ klade.\n\nU **kondenzátoru** je to naopak: X_C = 1 / (2π · f · C) – s rostoucím kmitočtem klesá. Tuhle dvojici je dobré si pamatovat spolu: *cívka vysoké kmitočty blokuje, kondenzátor je propouští*. Proto se cívka používá jako tlumivka (VF tlumivka) a kondenzátor jako blokovací/vazební.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Jak se chová kondenzátor, připojíme-li k němu střídavé napětí?",
+    "correct": "při zvyšování kmitočtu přivedeného napětí se reaktance zmenšuje",
+    "distractors": [
+      "při zvyšování kmitočtu přivedeného napětí se reaktance zvětšuje",
+      "reaktance nezávisí na kmitočtu"
+    ],
+    "explanation": "Kapacitní reaktance: **X_C = 1 / (2π · f · C)**. Kmitočet je ve jmenovateli, takže s rostoucím kmitočtem reaktance **klesá**.\n\nFyzikálně: při vyšším kmitočtu se kondenzátor stihne nabíjet a vybíjet častěji, protéká jím větší proud – klade menší odpor. Pro stejnosměrný proud (f = 0) je reaktance nekonečná – kondenzátor ho nepropustí.\n\nU cívky je to naopak (X_L = 2π · f · L roste s kmitočtem). Proto kondenzátor slouží jako **vazební** (oddělí stejnosměrnou složku) nebo **blokovací** (svede VF na zem).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Napětí a proud jsou u ideálních kondenzátorů posunuty a:",
+    "correct": "proud předbíhá napětí o 90 stupňů",
+    "distractors": [
+      "napětí předbíhá proud o 90 stupňů",
+      "napětí a proud jsou ve fázi"
+    ],
+    "explanation": "Na kondenzátoru může napětí vzniknout až tehdy, když do něj nateče náboj. Proud tedy musí „přijít první“ – **proud předbíhá napětí o 90°** (čtvrt periody).\n\nPomůcka **CIVIL**:\n- **C**: u kapacity **I** před **V** (proud před napětím),\n- **L**: u indukčnosti **V** před **I** (napětí před proudem).\n\nVe fázi jsou napětí a proud jen u ideálního **odporu**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-soucastky-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Napětí a proud jsou u ideálních indukčností posunuty a:",
+    "correct": "napětí předbíhá proud o 90 stupňů",
+    "distractors": [
+      "proud předbíhá napětí o 90 stupňů",
+      "napětí a proud jsou ve fázi"
+    ],
+    "explanation": "Cívka se brání změnám proudu – při připojení napětí proud teprve postupně narůstá. Napětí je tedy na cívce dřív než proud: **napětí předbíhá proud o 90°**.\n\nPomůcka **CIVIL**: u **C** je **I** před **V**, u **L** je **V** před **I**.\n\nU kondenzátoru je to obráceně (proud předbíhá napětí), u odporu jsou napětí a proud ve fázi.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/soucastky",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-soucastky-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Indukčnost cívky měříme v jednotkách:",
+    "correct": "H",
+    "distractors": [
+      "F",
+      "Ω"
+    ],
+    "explanation": "Indukčnost (**L**) se měří v **henry [H]**. V praxi se setkáte hlavně s mH a µH.\n\n- **F** (farad) je jednotka kapacity kondenzátoru,\n- **Ω** (ohm) je jednotka odporu (v ohmech se sice udává i *reaktance* cívky X_L, ale ne její indukčnost).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/soucastky",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-soucastky-001",
+    "syncHash": "93d8f397ac22"
+  },
+  {
+    "id": "N-soucastky-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Kapacitu kondenzátoru měříme v jednotkách:",
+    "correct": "F",
+    "distractors": [
+      "H",
+      "C"
+    ],
+    "explanation": "Kapacita (**C**) se měří ve **faradech [F]**. Farad je obrovská jednotka, běžné kondenzátory mají pF, nF nebo µF.\n\n- **H** (henry) je jednotka indukčnosti,\n- **C** (coulomb) je jednotka *náboje*. Matoucí je, že písmeno C je zároveň značka veličiny kapacita – ale jednotkou kapacity je farad.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/soucastky",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-soucastky-002",
+    "syncHash": "5308f192d099"
+  },
+  {
+    "id": "N-soucastky-003",
+    "classes": [
+      "N"
+    ],
+    "question": "1,5 nF lze též vyjádřit jako:",
+    "correct": "1500 pF",
+    "distractors": [
+      "150 pF",
+      "15 000 pF"
+    ],
+    "explanation": "1 nF = 1000 pF (nano = 10⁻⁹, piko = 10⁻¹², rozdíl je 10³).\n\n1,5 nF · 1000 = **1500 pF**.\n\nPostup: při převodu na *menší* jednotku číslo *roste* – posunout čárku o 3 místa doprava.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/soucastky",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-soucastky-003",
+    "syncHash": "dda14395d41d"
+  },
+  {
+    "id": "N-soucastky-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Označení hodnoty rezistoru 1M2 vyjadřuje hodnotu odporu:",
+    "correct": "1200000 Ω",
+    "distractors": [
+      "12000 Ω",
+      "120000 Ω"
+    ],
+    "explanation": "Jde o kód **RKM** (IEC 60062): písmeno nahrazuje desetinnou čárku a zároveň určuje násobitel.\n\n- R = ×1, k = ×10³, **M = ×10⁶**\n\n1M2 = **1,2 MΩ** = 1 200 000 Ω.\n\nDalší příklady: 4k7 = 4,7 kΩ, R47 = 0,47 Ω, 100R = 100 Ω. Výhodou je, že se na rozmazaném tisku neztratí desetinná tečka.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/soucastky",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-soucastky-004",
+    "syncHash": "ab69571a91b0"
+  },
+  {
+    "id": "N-soucastky-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Germaniová dioda má prahové napětí oproti běžné křemíkové:",
+    "correct": "menší",
+    "distractors": [
+      "větší",
+      "stejné"
+    ],
+    "explanation": "Germaniový přechod PN začíná vést už při **0,2–0,3 V**, křemíkový až při **0,6–0,7 V**. Germaniová dioda má tedy prahové napětí **menší**.\n\nProto se germaniové (nebo Schottkyho) diody používají jako **detektory** slabých signálů – například v krystalce nebo v měřicí sondě – protože zareagují i na velmi malé napětí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/soucastky",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-soucastky-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Polovodičová dioda zapojená v propustném směru má na anodě:",
+    "correct": "kladný pól",
+    "distractors": [
+      "záporný pól",
+      "nezáleží na polaritě"
+    ],
+    "explanation": "Dioda vede proud jen jedním směrem – **z anody do katody**. Aby vedla (propustný směr), musí být anoda kladnější než katoda: **anoda +, katoda −**.\n\nPři obrácené polaritě (závěrný směr) dioda nevede (kromě nepatrného závěrného proudu). Proto „nezáleží“ je chybně – na polaritě záleží právě u diody nejvíc.\n\nPomůcka: katoda je na pouzdře označena proužkem, ve schématu je to strana s čárkou.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/soucastky",
+      "number": 6
+    },
+    "status": "draft",
+    "sameAs": "A-soucastky-005",
+    "syncHash": "b86d4481a2a1"
+  },
+  {
+    "id": "N-soucastky-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Zenerova dioda se používá:",
+    "correct": "k stabilizaci napětí ve zdrojích",
+    "distractors": [
+      "k usměrnění střídavého napětí",
+      "k detekci AM signálu"
+    ],
+    "explanation": "Zenerova dioda je konstruována tak, aby v **závěrném směru** při dosažení tzv. Zenerova napětí (např. 5,1 V) začala prudce vést. Napětí na ní se pak téměř nemění, i když se mění proud – a to je stabilizace.\n\n- V propustném směru se chová jako obyčejná dioda (cca 0,6 V).\n- Bez **předřadného odporu** by proud nebyl ničím omezen a dioda by se zničila – rezistor je nutnou součástí stabilizátoru.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/soucastky",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-soucastky-006"
+  }
+]

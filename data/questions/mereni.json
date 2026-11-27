@@ -1,0 +1,333 @@
+[
+  {
+    "id": "A-mereni-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Velikost měřícího rozsahu u ampérmetru lze zvětšit:",
+    "correct": "bočníkem (paralelní odpor)",
+    "distractors": [
+      "předřadníkem (sériový odpor)",
+      "zvětšením počtu závitů měřidla"
+    ],
+    "explanation": "Ampérmetr snese jen malý proud (např. 1 mA). Pro měření většího proudu se k němu **paralelně** připojí **bočník** – malý odpor, kterým teče většina proudu, a měřidlem jen jeho definovaná část.\n\nPříklad: měřidlo 1 mA s vnitřním odporem 100 Ω, chceme rozsah 1 A → bočníkem musí téct 999 mA, odpor bočníku ≈ 100 / 999 ≈ 0,1 Ω.\n\n**Předřadník** (sériový odpor) naopak zvětšuje rozsah **voltmetru**. Pomůcka: **bočník = boční cesta = paralelně = proud**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/mereni",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-mereni-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Vstupní odpor voltmetru by měl být pokud možno:",
+    "correct": "velký",
+    "distractors": [
+      "malý",
+      "přesně 50 Ω"
+    ],
+    "explanation": "Voltmetr se připojuje **paralelně** k měřenému místu. Malým proudem, který jím protéká, ale obvod **zatěžuje** – a ten proud mění měřené napětí. Čím **větší** vstupní odpor voltmetru, tím menší proud odebírá a tím přesnější je měření.\n\nDigitální multimetry mají typicky **10 MΩ**, staré ručkové přístroje řádově 20 kΩ/V.\n\nAmpérmetr má mít naopak co **nejmenší** odpor (zapojuje se do série a nemá vytvářet úbytek napětí).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/mereni",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-mereni-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Umělá zátěž pro nastavení vysílače by měla mít charakter:",
+    "correct": "čistě ohmický",
+    "distractors": [
+      "čistě indukční",
+      "čistě kapacitní"
+    ],
+    "explanation": "**Umělá zátěž** nahrazuje anténu při nastavování a zkouškách vysílače – výkon se v ní změní na teplo a nevyzařuje se. Musí mít impedanci **50 Ω čistě ohmickou** (reálnou), bez indukčnosti a kapacity, a to v celém používaném kmitočtovém rozsahu. Pak vysílač „vidí“ ideální zátěž, PSV = 1.\n\nDělá se z **bezindukčních** (uhlíkových, tlustovrstvých) odporů – drátové odpory mají indukčnost a nehodí se. Často je zátěž ponořená v oleji nebo na chladiči.\n\nIndukční nebo kapacitní zátěž by výkon nepohltila, ale odrazila zpět do vysílače.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/mereni",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-mereni-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Na osciloskopu je znázorněn sinusový signál, jehož perioda je 20 ms. Jaký je kmitočet znázorněného signálu?",
+    "correct": "50 Hz",
+    "distractors": [
+      "20 Hz",
+      "500 Hz"
+    ],
+    "explanation": "Kmitočet je převrácená hodnota periody: **f = 1 / T**.\n\nPozor na jednotky: 20 ms = 0,02 s → f = 1 / 0,02 = **50 Hz**.\n\n- 20 Hz vyjde, když se milisekundy nepřevedou a jen se „otočí“ číslo.\n- 500 Hz odpovídá periodě 2 ms.\n\nPerioda 20 ms = síťový kmitočet 50 Hz – na osciloskopu typický obraz brumu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/mereni",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-mereni-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Reflektometrický můstek slouží k:",
+    "correct": "určení (nastavení) přizpůsobení antény",
+    "distractors": [
+      "měření kmitočtu vysílače",
+      "měření stejnosměrného napětí na napáječi"
+    ],
+    "explanation": "**Reflektometr** (reflektometrický můstek) se zapojuje do napáječe a odděleně měří **postupnou** (dopřednou) a **odraženou** vlnu. Z jejich poměru se určí **PSV** – tedy jak dobře je anténa přizpůsobena k napáječi.\n\nPoužívá se k nastavení antény (délka prvků, přizpůsobovací člen) a anténního tuneru: ladíme tak, aby odražená vlna byla minimální.\n\nPSV-metr v transceiveru je vlastně vestavěný reflektometr.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/mereni",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-mereni-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Měříme-li odebíraný proud, měřící přístroj připojíme:",
+    "correct": "do série mezi zdroj a spotřebič",
+    "distractors": [
+      "paralelně ke zdroji",
+      "paralelně ke spotřebiči"
+    ],
+    "explanation": "Proud musí **projít** měřicím přístrojem, proto se ampérmetr zapojuje **do série** – obvod se rozpojí a ampérmetr se vloží do vzniklé mezery.\n\nPozor: ampérmetr má velmi malý vnitřní odpor. Připojením **paralelně** ke zdroji nebo spotřebiči by vznikl téměř **zkrat** – poškodila by se pojistka v multimetru, měřidlo nebo zdroj.\n\nPomůcka: **voltmetr paralelně, ampérmetr sériově**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/mereni",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-mereni-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Spektrální analyzátor prioritně neslouží:",
+    "correct": "k měření napětí stejnosměrných napájecích zdrojů",
+    "distractors": [
+      "k zobrazení harmonických kmitočtů vysílače",
+      "k zobrazení intermodulačních produktů"
+    ],
+    "explanation": "**Spektrální analyzátor** zobrazuje signál v **kmitočtové oblasti**: vodorovná osa = kmitočet, svislá = úroveň. Typické použití:\n\n- kontrola **harmonických a nežádoucích produktů** vysílače,\n- měření **intermodulace**, šíře pásma, filtrů,\n- hledání zdrojů rušení.\n\nStejnosměrné napětí zdroje nemá žádné kmitočtové spektrum (je to 0 Hz) – měří se obyčejným **voltmetrem**. Na to spektrální analyzátor není určen.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/mereni",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-mereni-008",
+    "classes": [
+      "A"
+    ],
+    "question": "K čemu slouží PSV (SWR) metr?",
+    "correct": "k nepřímému měření impedančního přizpůsobení antény",
+    "distractors": [
+      "k přímému měření výkonu dodávaného do antény",
+      "k měření kmitočtu, na kterém anténa rezonuje"
+    ],
+    "explanation": "PSV metr měří **dopřednou a odraženou** vlnu na napáječi a z jejich poměru ukáže **poměr stojatých vln**. Hodnota PSV prozrazuje, jak dobře je impedance antény přizpůsobena k napáječi – měření je **nepřímé**, impedanci samotnou (ani její reálnou a imaginární složku) PSV metr nezobrazí.\n\n- Na výkon v anténě se dá z PSV jen usuzovat; přímo ho měří **wattmetr**.\n- Rezonanční kmitočet antény lze hledat tak, že najdeme minimum PSV, ale to je až nepřímý závěr; přímo ho měří **anténní analyzátor**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/mereni",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-mereni-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Velikost měřícího rozsahu u ampérmetru lze změnit:",
+    "correct": "bočníkem (paralelním odporem)",
+    "distractors": [
+      "předřadníkem (sériovým odporem)",
+      "zvětšením počtu závitů měřidla"
+    ],
+    "explanation": "Ampérmetr snese jen malý proud (např. 1 mA). Pro měření většího proudu se k němu **paralelně** připojí **bočník** – malý odpor, kterým teče většina proudu, a měřidlem jen jeho definovaná část.\n\nPříklad: měřidlo 1 mA s vnitřním odporem 100 Ω, chceme rozsah 1 A → bočníkem musí téct 999 mA, odpor bočníku ≈ 100 / 999 ≈ 0,1 Ω.\n\n**Předřadník** (sériový odpor) naopak zvětšuje rozsah **voltmetru**. Pomůcka: **bočník = boční cesta = paralelně = proud**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/mereni",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-mereni-001"
+  },
+  {
+    "id": "N-mereni-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Vstupní odpor voltmetru by měl být pokud možno:",
+    "correct": "velký",
+    "distractors": [
+      "malý",
+      "přesně 50 Ω"
+    ],
+    "explanation": "Voltmetr se připojuje **paralelně** k měřenému místu. Malým proudem, který jím protéká, ale obvod **zatěžuje** – a ten proud mění měřené napětí. Čím **větší** vstupní odpor voltmetru, tím menší proud odebírá a tím přesnější je měření.\n\nDigitální multimetry mají typicky **10 MΩ**, staré ručkové přístroje řádově 20 kΩ/V.\n\nAmpérmetr má mít naopak co **nejmenší** odpor (zapojuje se do série a nemá vytvářet úbytek napětí).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/mereni",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-mereni-002",
+    "syncHash": "9d3a9d9b10e6"
+  },
+  {
+    "id": "N-mereni-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Umělá zátěž pro nastavení vysílače by měla mít charakter:",
+    "correct": "čistě ohmický",
+    "distractors": [
+      "čistě indukční",
+      "čistě kapacitní"
+    ],
+    "explanation": "**Umělá zátěž** nahrazuje anténu při nastavování a zkouškách vysílače – výkon se v ní změní na teplo a nevyzařuje se. Musí mít impedanci **50 Ω čistě ohmickou** (reálnou), bez indukčnosti a kapacity, a to v celém používaném kmitočtovém rozsahu. Pak vysílač „vidí“ ideální zátěž, PSV = 1.\n\nDělá se z **bezindukčních** (uhlíkových, tlustovrstvých) odporů – drátové odpory mají indukčnost a nehodí se. Často je zátěž ponořená v oleji nebo na chladiči.\n\nIndukční nebo kapacitní zátěž by výkon nepohltila, ale odrazila zpět do vysílače.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/mereni",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-mereni-003",
+    "syncHash": "2789f61e15c3"
+  },
+  {
+    "id": "N-mereni-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Měříme-li odebíraný proud, měřící přístroj připojíme:",
+    "correct": "do série mezi zdroj a spotřebič",
+    "distractors": [
+      "paralelně ke zdroji",
+      "paralelně ke spotřebiči"
+    ],
+    "explanation": "Proud musí **projít** měřicím přístrojem, proto se ampérmetr zapojuje **do série** – obvod se rozpojí a ampérmetr se vloží do vzniklé mezery.\n\nPozor: ampérmetr má velmi malý vnitřní odpor. Připojením **paralelně** ke zdroji nebo spotřebiči by vznikl téměř **zkrat** – poškodila by se pojistka v multimetru, měřidlo nebo zdroj.\n\nPomůcka: **voltmetr paralelně, ampérmetr sériově**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/mereni",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-mereni-006",
+    "syncHash": "b78758d1302e"
+  },
+  {
+    "id": "N-mereni-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Reflektometrický můstek slouží k:",
+    "correct": "určení (nastavení) přizpůsobení antény",
+    "distractors": [
+      "měření kmitočtu vysílače",
+      "měření stejnosměrného napětí na napáječi"
+    ],
+    "explanation": "**Reflektometr** (reflektometrický můstek) se zapojuje do napáječe a odděleně měří **postupnou** (dopřednou) a **odraženou** vlnu. Z jejich poměru se určí **PSV** – tedy jak dobře je anténa přizpůsobena k napáječi.\n\nPoužívá se k nastavení antény (délka prvků, přizpůsobovací člen) a anténního tuneru: ladíme tak, aby odražená vlna byla minimální.\n\nPSV-metr v transceiveru je vlastně vestavěný reflektometr.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/mereni",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-mereni-005",
+    "syncHash": "370741ae1fea"
+  },
+  {
+    "id": "N-mereni-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Vstupní odpor ampérmetru by měl být pokud možno:",
+    "correct": "velmi malý",
+    "distractors": [
+      "velmi velký",
+      "přesně 50 Ω"
+    ],
+    "explanation": "Ampérmetr se zapojuje **do série** – celý měřený proud jím protéká. Každý jeho odpor vytvoří úbytek napětí a **sníží proud** v obvodu, takže by měření zkreslil. Proto má mít ampérmetr odpor **co nejmenší**.\n\nNaopak **voltmetr** (zapojený paralelně) má mít odpor **co největší**, aby obvod nezatěžoval.\n\nPomůcka: ampérmetr = sériově = malý odpor; voltmetr = paralelně = velký odpor.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/mereni",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-mereni-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Měříme-li napětí zdroje, měřící přístroj připojíme:",
+    "correct": "paralelně ke svorkám zdroje",
+    "distractors": [
+      "do série se zdrojem",
+      "do série se spotřebičem"
+    ],
+    "explanation": "Napětí je rozdíl potenciálů mezi **dvěma body** – voltmetr se proto připojuje **paralelně**, přímo na svorky zdroje (nebo spotřebiče), jehož napětí měříme.\n\nDo série se zapojuje **ampérmetr** (měří proud). Voltmetr zapojený do série by obvod téměř přerušil, protože má velký vnitřní odpor.\n\nPomůcka: **voltmetr paralelně, ampérmetr sériově**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/mereni",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-mereni-008",
+    "classes": [
+      "N"
+    ],
+    "question": "K čemu slouží PSV (SWR) metr?",
+    "correct": "K nepřímému měření impedančního přizpůsobení antény",
+    "distractors": [
+      "k přímému měření výkonu dodávaného do antény",
+      "k měření kmitočtu, na kterém anténa rezonuje"
+    ],
+    "explanation": "PSV metr měří **dopřednou a odraženou** vlnu na napáječi a z jejich poměru ukáže **poměr stojatých vln**. Hodnota PSV prozrazuje, jak dobře je impedance antény přizpůsobena k napáječi – měření je **nepřímé**, impedanci samotnou (ani její reálnou a imaginární složku) PSV metr nezobrazí.\n\n- Na výkon v anténě se dá z PSV jen usuzovat; přímo ho měří **wattmetr**.\n- Rezonanční kmitočet antény lze hledat tak, že najdeme minimum PSV, ale to je až nepřímý závěr; přímo ho měří **anténní analyzátor**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/mereni",
+      "number": 8
+    },
+    "status": "draft",
+    "sameAs": "A-mereni-008",
+    "syncHash": "beea2ac59d88"
+  }
+]

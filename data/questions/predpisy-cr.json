@@ -1,0 +1,1616 @@
+[
+  {
+    "id": "A-predpisy-cr-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Stanici amatérské radiokomunikační služby lze provozovat:",
+    "correct": "na základě oprávnění, které vydal Český telekomunikační úřad",
+    "distractors": [
+      "bez oprávnění, pokud má operátor průkaz HAREC",
+      "na základě registrace u Českého radioklubu"
+    ],
+    "explanation": "Využívat rádiové kmitočty (vysílat) lze jen na základě **individuálního oprávnění**, které vydává **Český telekomunikační úřad** podle zákona o elektronických komunikacích (č. 127/2005 Sb.). Druhy oprávnění pro amatérskou službu (stanice jednotlivce, klubová, neobsluhovaná) uvádí § 2 vyhláška č. 156/2005 Sb..\n\nPrůkaz HAREC/NOVICE jen dokládá **odbornou způsobilost** – sám k vysílání neopravňuje. Český radioklub je zájmová organizace, oprávnění nevydává.\n\nVýjimka: zahraniční operátor s licencí CEPT může krátkodobě (méně než 3 měsíce) vysílat bez českého oprávnění (§ 2 odst. 2).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Staniční deník:",
+    "correct": "je požadován pouze u klubových stanic",
+    "distractors": [
+      "je povinný u všech stanic",
+      "je povinný jen u neobsluhovaných stanic"
+    ],
+    "explanation": "vyhláška č. 156/2005 Sb. ukládá vést staniční deník jen u **klubových stanic** (§ 5 odst. 2 a 3). Zapisují se jména vedoucího operátora, dozírajícího operátora a operátora a údaje o provozu: datum, čas a doba spojení, pásmo, druh provozu, volací značka a stanoviště protistanice.\n\nDůvod: klubovou stanici obsluhuje víc lidí pod jednou značkou – deník ukazuje, kdo a kdy vysílal.\n\nU stanice jednotlivce deník povinný není, ale většina radioamatérů si ho vede (elektronicky) kvůli QSL, diplomům a závodům.\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Během změny vysílacího kmitočtu:",
+    "correct": "nesmí být vyzařována žádná energie s výjimkou provozu přes družice",
+    "distractors": [
+      "smí být vyzařován výkon nejvýše 1 W",
+      "nesmí být vyzařována žádná energie bez výjimky"
+    ],
+    "explanation": "§ 9 odst. 3 vyhláška č. 156/2005 Sb.: při změně vysílacího kmitočtu nesmí anténa vyzařovat žádnou elektromagnetickou energii. Přelaďování „za vysílání“ by vytvářelo rušivý signál přes celé přeladěné pásmo.\n\n**Výjimka** platí pro **družicový provoz** – kvůli Dopplerovu jevu se během spojení přes družici kmitočet průběžně dolaďuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Zkušební provoz vysílače musí být:",
+    "correct": "prováděn pouze do umělé zátěže s výjimkou nastavení antén a výstupních obvodů vysílače",
+    "distractors": [
+      "prováděn vždy do antény, aby byl ověřen dosah",
+      "prováděn pouze v noci, kdy je pásmo méně obsazené"
+    ],
+    "explanation": "§ 3 odst. 2 vyhláška č. 156/2005 Sb.: zkušební vysílání se provádí do **umělé zátěže**, která nahrazuje vstupní impedanci antény. Tak se zkouší a nastavuje vysílač, aniž by se rušil provoz na pásmu.\n\n**Výjimkou** je nastavování **antén a anténních (výstupních) obvodů** – tam se bez vyzařování do antény obejít nelze. I pak je vhodné použít co nejmenší výkon a nejdřív poslechem ověřit, že je kmitočet volný.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Při vysílání mimo stanovišť uvedených v oprávnění:",
+    "correct": "doplníme volací značku o „/p“ při provozu z pevného stanoviště",
+    "distractors": [
+      "doplníme volací značku o „/m“ při provozu z pevného stanoviště",
+      "doplníme volací značku o „/mm“ při provozu z pevného stanoviště"
+    ],
+    "explanation": "§ 7 vyhláška č. 156/2005 Sb.: stanici lze trvale provozovat jen na stanovišti uvedeném v oprávnění. Při přechodném provozu z **jiného pevného stanoviště** se za značku přidává **„/p“** (nebo slovo „portable“), z **pohyblivého** stanoviště **„/m“** („mobile“).\n\nDoplňky pro dopravní prostředky: **/mm** = maritime mobile (loď), **/am** = aeronautical mobile (letadlo).\n\nSmysl: protistanice ví, že nejste doma (důležité např. pro diplomy podle lokátoru nebo okresu).\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Při vysílání mimo stanovišť uvedených v oprávnění:",
+    "correct": "doplníme volací značku o „/m“ při mobilním provozu",
+    "distractors": [
+      "doplníme volací značku o „/p“ při mobilním provozu",
+      "doplníme volací značku o „/am“ při mobilním provozu"
+    ],
+    "explanation": "§ 7 odst. 2 vyhláška č. 156/2005 Sb.: z **pohyblivého stanoviště** (auto, chůze) se k volací značce přidává **„/m“** nebo „mobile“. Z jiného **pevného** stanoviště „/p“.\n\n„/am“ je vyhrazeno pro provoz z **letadla** (aeronautical mobile), „/mm“ z **lodi** (maritime mobile).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Použití „/p“ a „/m“ není na přechodném stanovišti povinné:",
+    "correct": "při radioamatérských závodech",
+    "distractors": [
+      "při spojení kratším než 10 minut",
+      "při provozu přes převáděč"
+    ],
+    "explanation": "Podle § 7 odst. 2 vyhláška č. 156/2005 Sb. není doplnění „/p“ ani „/m“ povinné **v radioamatérských závodech**. V závodě se značky vyměňují rychle a protistanice si stanoviště zjistí z předávaného kódu (lokátor, okres).\n\nV běžném provozu – i krátkém nebo přes převáděč – povinnost platí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-008",
+    "classes": [
+      "A"
+    ],
+    "question": "K radioamatérskému provozu na prostředcích lodní a letecké dopravy:",
+    "correct": "je nutný souhlas majitele, respektive provozovatele tohoto prostředku",
+    "distractors": [
+      "je nutné zvláštní povolení ministerstva dopravy",
+      "není potřeba žádný souhlas, stačí oprávnění ČTÚ"
+    ],
+    "explanation": "§ 7 odst. 3 vyhláška č. 156/2005 Sb.: provoz z lodi nebo letadla je možný jen se **souhlasem majitele nebo provozovatele** dopravního prostředku. Ten odpovídá za jeho bezpečnost a za to, že vysílání nebude rušit palubní systémy (navigace, komunikace).\n\nK volací značce se přidává **/mm** (loď) nebo **/am** (letadlo).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Jednotlivé úseky pásem pro různé druhy provozu určuje:",
+    "correct": "doporučení Mezinárodní radioamatérské unie (IARU)",
+    "distractors": [
+      "Český telekomunikační úřad v oprávnění každé stanice",
+      "Radiokomunikační řád ITU"
+    ],
+    "explanation": "§ 4 odst. 3 vyhláška č. 156/2005 Sb.: v povolených pásmech smí operátor pro jednotlivé druhy provozu používat jen úseky podle **doporučení IARU pro Region 1** (tzv. band plan).\n\nVyhláška tedy stanoví **pásma a výkony**, ale **rozdělení uvnitř pásem** (CW, digitální provozy, fonie, majáky, družice) přebírá z doporučení IARU. Díky tomu se v celém Regionu 1 (Evropa, Afrika, Blízký východ) používají stejné úseky. ITU přiděluje jen pásma jako celek.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Vysílání může obsahovat:",
+    "correct": "radioamatérské zkratky a Q kódy",
+    "distractors": [
+      "reklamu a obchodní sdělení",
+      "zprávy pro třetí osoby"
+    ],
+    "explanation": "Amatérská služba je určena pro sebevzdělávání a vzájemná spojení. Běžný obsah vysílání tvoří **radioamatérské zkratky, Q kódy**, reporty a technické informace.\n\nZakázáno je (§ 8 vyhláška č. 156/2005 Sb.): vysílání obchodního charakteru a charakteru rozhlasového či televizního vysílání a předávání **zpráv pro třetí osoby** (s výjimkou ohrožení života, zdraví, majetku nebo životního prostředí).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Za obsluhu klubové stanice odpovídá:",
+    "correct": "dozírající operátor",
+    "distractors": [
+      "vedoucí operátor klubu, i když není na stanici přítomen",
+      "každý člen klubu stejnou měrou"
+    ],
+    "explanation": "U klubové stanice může vysílat i člověk bez průkazu, ale jen pod **dozorem** (§ 5 odst. 1 vyhláška č. 156/2005 Sb.). **Operátor oprávněný provádět dozor** (dozírající operátor) je držitel průkazu HAREC, kterého k tomu určil vedoucí operátor a který je zapsán ve staničním deníku (§ 1 písm. j).\n\nDozírající operátor je u stanice přítomen, a proto **odpovídá za obsluhu** – za to, že provoz probíhá podle oprávnění a předpisů. Vedoucí operátor odpovídá za stanici jako celek.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Během mezinárodního závodu může operátor třídy A obsluhovat stanici o maximálním výkonu:",
+    "correct": "1,5 kW v zastavěném obytném území",
+    "distractors": [
+      "3 kW v zastavěném obytném území",
+      "750 W bez ohledu na místo"
+    ],
+    "explanation": "§ 4 odst. 4 vyhláška č. 156/2005 Sb.: na **mezinárodním radioamatérském závodě** nebo při spojení odrazem od mimozemských objektů (EME) smí operátor třídy A používat výkon až **1500 W v intravilánu** (zastavěném území) a **3000 W mimo něj**.\n\nMimo tyto případy platí základní limit **750 W** (§ 4 odst. 2), případně nižší, stanoví-li ho příloha pro dané pásmo.\n\nNižší limit v zástavbě chrání sousedy před rušením a nadměrným elektromagnetickým polem.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaká radioamatérská stanice automaticky přenáší signály jiné stanice?",
+    "correct": "převáděč",
+    "distractors": [
+      "maják",
+      "paketový uzel"
+    ],
+    "explanation": "**Amatérský převáděč** (§ 1 písm. k vyhláška č. 156/2005 Sb.) přijímá signál na jednom kmitočtu a současně ho **vysílá na jiném**. Automaticky tak přenáší signály ostatních stanic a prodlužuje jejich dosah – typicky ruční stanice na VKV.\n\n- **Maják** vysílá jen svůj vlastní signál (pro sledování šíření).\n- **Paketový uzel** zprostředkovává datovou síť – nepřenáší signál jako takový, ale data.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Který druh radioamatérské stanice zajišťuje pouze jednocestnou komunikaci?",
+    "correct": "maják",
+    "distractors": [
+      "převáděč",
+      "klubová stanice"
+    ],
+    "explanation": "**Maják** (§ 1 písm. l vyhláška č. 156/2005 Sb.) **jen vysílá** – svou značku, případně údaje o výkonu a lokátoru – a nic nepřijímá. Slouží ke **studiu šíření** vln a ke kontrole přijímací části stanice. Komunikace je tedy jednocestná.\n\nPřeváděč i klubová stanice umožňují oboustranná spojení.\n\nPrakticky: když na 10 m slyšíte majáky ze vzdálených zemí (28,2 MHz), je pásmo otevřené.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Kdy se mohou v radioamatérském provozu vysílat kódované zprávy?",
+    "correct": "nikdy",
+    "distractors": [
+      "kdykoli, pokud protistanice zná klíč",
+      "pouze v radioamatérských závodech"
+    ],
+    "explanation": "**Radiokomunikační řád ITU** (čl. 25) zakazuje, aby zprávy mezi amatérskými stanicemi byly kódovány **s cílem zakrýt jejich význam**. Amatérská služba je otevřená – kdokoli má možnost poslouchat a vědět, co se vysílá. Zabraňuje se tím zneužití služby (obchod, kriminalita).\n\nZa kódování se **nepovažují** veřejně známé kódy a protokoly: Q kódy, zkratky, Morseova abeceda, digitální druhy provozu s otevřenou specifikací (FT8, RTTY, packet). Výjimky v ITU: povelové signály pro řízení amatérských družic.\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-016",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký je maximální vysílaný výkon, který může operátor třídy A použít během závodu na kmitočtu 7 105 kHz?",
+    "correct": "750 W PEP",
+    "distractors": [
+      "1500 W PEP",
+      "25 W PEP"
+    ],
+    "explanation": "Pásmo 7 000–7 200 kHz má ve vyhlášce pro třídu A **základní limit 750 W** (§ 4 odst. 2), bez nižšího omezení v příloze.\n\nProč ne víc během závodu? Zvýšení na 1500/3000 W (§ 4 odst. 4) platí jen na **mezinárodních** závodech (a navíc 1500 W jen v zástavbě, 3000 W mimo). Otázka typ závodu ani místo neuvádí, proto platí základní hodnota **750 W PEP**.\n\n25 W je limit pro pásmo 50 MHz (status NIB).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-017",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký je maximální vysílaný výkon, který může operátor třídy A použít na kmitočtu 24 950 kHz?",
+    "correct": "750 W PEP",
+    "distractors": [
+      "100 W PEP",
+      "10 W PEP"
+    ],
+    "explanation": "24 950 kHz leží v pásmu **12 m (24 890–24 990 kHz)**, které má v příloze č. 1 vyhláška č. 156/2005 Sb. pro třídu A základní limit **750 W PEP** – příloha nestanoví nižší výkon.\n\nPásmo 12 m je jedno z pásem **WARC** (spolu s 30 m a 17 m), na kterých se podle doporučení IARU **nekonají závody** – výkon je ale stejný.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 17
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-018",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký je maximální vysílaný výkon, který může operátor třídy A použít během závodu na kmitočtu 50 105 kHz?",
+    "correct": "25 W PEP",
+    "distractors": [
+      "750 W PEP",
+      "1500 W PEP"
+    ],
+    "explanation": "Pásmo **50–52 MHz** (6 m) má v příloze č. 1 vyhláška č. 156/2005 Sb. status **NIB** (na neinterferenční bázi) s poznámkou **„povolený výstupní výkon 25 W“**.\n\nPro konkrétní pásmo platí nižší limit z přílohy (§ 4 odst. 2 písm. a: „pokud status nestanoví výkon nižší“) – a to **i během závodu**. Pásmo je přednostně přiděleno jiným službám, proto je výkon omezen.\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 18
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-019",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký je maximální vysílaný výkon, který může operátor třídy A použít během běžného provozu na kmitočtu 1 820 kHz?",
+    "correct": "750 W PEP",
+    "distractors": [
+      "10 W PEP",
+      "75 W PEP"
+    ],
+    "explanation": "Pásmo 160 m je v příloze č. 1 vyhláška č. 156/2005 Sb. rozděleno na tři úseky:\n\n- **1 810–1 850 kHz: status P (přednostní), 750 W** ← 1 820 kHz leží zde,\n- 1 850–1 890 kHz: NIB, 75 W,\n- 1 890–2 000 kHz: NIB, 10 W.\n\nProto na 1 820 kHz platí základní limit třídy A **750 W PEP**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 19
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-020",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký je maximální vysílaný výkon, který může operátor třídy A použít na kmitočtu 1 900 kHz?",
+    "correct": "10 W PEP",
+    "distractors": [
+      "750 W PEP",
+      "75 W PEP"
+    ],
+    "explanation": "1 900 kHz leží v úseku **1 890–2 000 kHz**, který má v příloze č. 1 vyhláška č. 156/2005 Sb. status **NIB** a poznámku **„povolený výstupní výkon 10 W“**.\n\nCelý přehled pásma 160 m pro třídu A:\n- 1 810–1 850 kHz: P, 750 W,\n- 1 850–1 890 kHz: NIB, 75 W,\n- **1 890–2 000 kHz: NIB, 10 W**.\n\nČím výš v pásmu, tím přísnější omezení – horní část 160 m je přidělena jiným službám.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 20
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-021",
+    "classes": [
+      "A"
+    ],
+    "question": "Oprávnění amatérské radiokomunikační služby má platnost:",
+    "correct": "zpravidla 5 let, pokud není vydáno na dobu kratší",
+    "distractors": [
+      "doživotně",
+      "1 rok s možností automatického prodloužení"
+    ],
+    "explanation": "Oprávnění k využívání rádiových kmitočtů vydává ČTÚ podle zákona o elektronických komunikacích na **dobu určitou**. U amatérské služby je to **zpravidla 5 let**; kratší doba je možná (např. pro zahraniční operátory nebo krátkodobé značky). Před uplynutím je třeba požádat o prodloužení.\n\nPozor na rozdíl: **průkaz odborné způsobilosti** (HAREC, NOVICE) má platnost **neomezenou**, časově omezené je jen **oprávnění** k vysílání.\n\n(Dobu platnosti vyhláška 156/2005 Sb. neupravuje – vychází ze zákona a praxe ČTÚ.)",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 21
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-022",
+    "classes": [
+      "A"
+    ],
+    "question": "Vysílače pro rádiový orientační běh:",
+    "correct": "vysílají pouze mezinárodně používané znaky MO, MOE, MOI, MOS, MOH a MO5",
+    "distractors": [
+      "vysílají libovolné značky podle pořadatele závodu",
+      "vysílají vlastní volací značku každých 10 minut"
+    ],
+    "explanation": "**Rádiový orientační běh (ARDF, „hon na lišku“)** je sport, při kterém závodníci s přijímačem hledají ukryté vysílače (§ 8 odst. 3 a 4 vyhláška č. 156/2005 Sb.). Vysílače smí vysílat jen **mezinárodně používané znaky MO, MOE, MOI, MOS, MOH a MO5** – každý vysílač (liška) má svůj znak, podle kterého ho závodník pozná.\n\nPovolené úseky: 3 520–3 600 kHz (jen A1A), 3 600–3 750 kHz (A1A, A2A), 144,500–144,775 a 145,225–145,575 MHz.\n\nARDF vysílače patří mezi stanice, které mohou být provozovány bez volací značky.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 22
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-023",
+    "classes": [
+      "A"
+    ],
+    "question": "Označení druhů provozu podle Přílohy č. 2 vyhlášky č. 156/2005 Sb., o technických a provozních podmínkách amatérské radiokomunikační služby, určuje:",
+    "correct": "Radiokomunikační řád Mezinárodní telekomunikační unie (ITU)",
+    "distractors": [
+      "Český telekomunikační úřad samostatně pro každou stanici",
+      "doporučení IARU Region 1"
+    ],
+    "explanation": "Označení druhů provozu (např. **A1A, J3E, F3E**) je **mezinárodní** – stanoví ho **Radiokomunikační řád ITU** (dodatek 1). Příloha č. 2 vyhlášky ho jen přebírá, aby bylo stejné na celém světě.\n\nSkladba: šíře pásma (nepovinná pro amatéry, např. 2K70) + **třída vysílání ze tří znaků**:\n1. **druh modulace** (A = AM oboustranná, J = SSB s potlačenou nosnou, F = FM…),\n2. **povaha modulačního signálu** (1 = digitální bez subnosné, 2 = digitální se subnosnou, 3 = analogový),\n3. **druh informace** (A = telegrafie sluchem, D = data, E = telefonie…).\n\nPříklad: **J3E** = SSB fonie, **A1A** = telegrafie klíčováním nosné, **F3E** = FM fonie.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 23
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-024",
+    "classes": [
+      "A"
+    ],
+    "question": "Vysílací zařízení s výkonem nad 6 W musí být opatřeno:",
+    "correct": "nesymetrickým výstupem o impedanci 50 Ω až 100 Ω",
+    "distractors": [
+      "symetrickým výstupem o impedanci 300 Ω",
+      "nesymetrickým výstupem o impedanci 600 Ω"
+    ],
+    "explanation": "§ 9 odst. 4 vyhláška č. 156/2005 Sb.: výstup vysílače musí být **nesymetrický s impedancí 50 až 100 Ω**. Neplatí pro vysílače s výkonem pod 6 W (malé QRP stanice).\n\nSmysl: standardní výstup umožňuje připojit koaxiální kabel, umělou zátěž a **měřicí přístroje** – a tím ověřit parametry vysílače (výkon, nežádoucí vyzařování). Pro kontrolu musí být na stanici konektor N nebo BNC (případně redukce).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 24
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-025",
+    "classes": [
+      "A"
+    ],
+    "question": "Fonický provoz LSB nelze uskutečnit na kmitočtu:",
+    "correct": "10,14 MHz",
+    "distractors": [
+      "3,7 MHz",
+      "7,1 MHz"
+    ],
+    "explanation": "**10,14 MHz** leží v pásmu **30 m (10 100–10 150 kHz)**. Podle přílohy č. 1 vyhláška č. 156/2005 Sb. jsou tam povoleny jen úzkopásmové druhy provozu:\n\n- 10 100–10 140 kHz: jen **A1A, F1A, G1A, J2A** (telegrafie a úzké digitální provozy),\n- 10 140–10 150 kHz: jen **J1D, J2D, F1D, G1D** (data).\n\n**Fonie (J3E)** v pásmu 30 m povolena **není** – pásmo je úzké a sdílené s jinými službami. Na 3,7 MHz i 7,1 MHz je LSB fonie běžná.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 25
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-026",
+    "classes": [
+      "A"
+    ],
+    "question": "Fonický provoz USB nelze uskutečnit na kmitočtu:",
+    "correct": "14,35 MHz",
+    "distractors": [
+      "14,30 MHz",
+      "14,20 MHz"
+    ],
+    "explanation": "Pásmo 20 m končí na **14 350 kHz**. **USB** signál leží **nad** kmitočtem, na kterém je stanice naladěna (nosná): při naladění 14,350 MHz by celé postranní pásmo (asi 14,350–14,353 MHz) bylo **mimo amatérské pásmo**.\n\nPravidlo: celý vysílaný signál musí být uvnitř pásma. U USB je tedy třeba zůstat aspoň ~3 kHz pod horní hranicí, u LSB ~3 kHz nad dolní hranicí fonického úseku.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 26
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-027",
+    "classes": [
+      "A"
+    ],
+    "question": "Při současném použití více koncových stupňů pro napájení různých antén na stejném kmitočtu:",
+    "correct": "nesmí být překročeny povolené výkony v jejich součtu výkonů jednotlivých zařízení",
+    "distractors": [
+      "smí mít každý koncový stupeň plný povolený výkon",
+      "nesmí být překročen povolený výkon kteréhokoli z nich, součet není omezen"
+    ],
+    "explanation": "§ 4 odst. 5 vyhláška č. 156/2005 Sb.: omezení výkonu platí pro **součet výstupních výkonů** všech vysílačů, které současně pracují na **stejném kmitočtu** a jsou modulovány ze stejného zdroje.\n\nBez tohoto pravidla by šlo limit obejít – např. dva 750W zesilovače do dvou antén mířících stejným směrem by dohromady vyzářily 1500 W.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 27
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-028",
+    "classes": [
+      "A"
+    ],
+    "question": "Operátor, který není držitelem průkazu HAREC nebo NOVICE, může klubovou stanici obsluhovat:",
+    "correct": "ve třídě N pod dozorem oprávněného operátora",
+    "distractors": [
+      "ve třídě A pod dozorem oprávněného operátora",
+      "samostatně ve třídě N"
+    ],
+    "explanation": "§ 5 odst. 1 vyhláška č. 156/2005 Sb.: člověk **bez průkazu** HAREC ani NOVICE smí obsluhovat **jen klubovou stanici**, **jen v rozsahu třídy N** (pásma a výkon 10 W) a **jen pod dozorem** operátora oprávněného provádět dozor.\n\nJe to cesta, jak si provoz vyzkoušet před zkouškou (mládež, zájemci v radioklubu).\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 28
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-029",
+    "classes": [
+      "A"
+    ],
+    "question": "Obsahem vysílání může být:",
+    "correct": "vysílání mezinárodních zkratek a kódů a mezinárodně uznávaných protokolů",
+    "distractors": [
+      "reklama a inzerce",
+      "šifrované zprávy, pokud jsou krátké"
+    ],
+    "explanation": "Obsahem amatérského vysílání mohou být **mezinárodní zkratky, Q kódy a mezinárodně uznávané protokoly** (RTTY, PSK31, FT8, packet…) – vše, co je veřejně známé a srozumitelné každému posluchači.\n\nZakázáno je vysílání obchodního charakteru (reklama), charakteru rozhlasového vysílání (§ 8 odst. 1 vyhláška č. 156/2005 Sb.) a kódování za účelem utajení obsahu (Radiokomunikační řád ITU).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 29
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-030",
+    "classes": [
+      "A"
+    ],
+    "question": "K získání průkazu odborné způsobilosti HAREC není nutno skládat zkoušku:",
+    "correct": "z příjmu a vysílání telegrafie",
+    "distractors": [
+      "z radiokomunikačních předpisů",
+      "z elektrotechniky a radiotechniky"
+    ],
+    "explanation": "Dříve byla znalost **telegrafie** (příjem a vysílání Morseovy abecedy) podmínkou pro přístup na KV. **Světová radiokomunikační konference WRC-03** (2003) tento požadavek z Radiokomunikačního řádu ITU odstranila a CEPT zkouškové požadavky HAREC (doporučení T/R 61-02) upravila.\n\nDnes se zkouška skládá jen z **předpisů, provozu a techniky** (písemný test). Telegrafie se nezkouší, ale CW provoz je samozřejmě povolen a stále oblíbený.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 30
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-031",
+    "classes": [
+      "A"
+    ],
+    "question": "Výkon jednotlivých složek nežádoucího vyzařování vysílače provozovaného v pásmu 6 m:",
+    "correct": "musí být potlačen minimálně o 40 dB, smí být však maximálně 25 μW",
+    "distractors": [
+      "musí být potlačen minimálně o 60 dB, smí být však maximálně 1 mW",
+      "musí být potlačen minimálně o 40 dB, smí být však maximálně 50 mW"
+    ],
+    "explanation": "Pásmo 6 m (50 MHz) spadá do rozsahu **30–235 MHz**. § 9 odst. 1 vyhláška č. 156/2005 Sb. tam rozlišuje výkon vysílače:\n\n- **nad 25 W**: −60 dB, max. 1 mW,\n- **do 25 W**: **−40 dB, max. 25 µW**.\n\nNa 6 m smí třída A vysílat nejvýše **25 W** (status NIB) – proto platí řádek „do 25 W“.\n\nHodnota −40 dB / 50 mW platí pro KV (9 kHz – 30 MHz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 31
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-032",
+    "classes": [
+      "A"
+    ],
+    "question": "Výkon jednotlivých složek nežádoucího vyzařování vysílače s výkonem nad 25 W provozovaného v pásmu 2 m:",
+    "correct": "musí být potlačen minimálně o 60 dB, smí být však maximálně 1 mW",
+    "distractors": [
+      "musí být potlačen minimálně o 40 dB, smí být však maximálně 25 µW",
+      "musí být potlačen minimálně o 60 dB, smí být však maximálně 20 mW"
+    ],
+    "explanation": "Pásmo 2 m (144 MHz) leží v rozsahu **30–235 MHz**. Pro vysílač **nad 25 W** stanoví § 9 odst. 1 vyhláška č. 156/2005 Sb.: potlačení **alespoň 60 dB**, a zároveň nejvýše **1 mW**.\n\nPřehled § 9 odst. 1:\n- 9 kHz – 30 MHz: −40 dB, max. 50 mW,\n- 30–235 MHz: nad 25 W −60 dB / 1 mW; do 25 W −40 dB / 25 µW,\n- 235–960 MHz: nad 25 W −60 dB / 20 mW; do 25 W −40 dB / 25 µW,\n- 960 MHz – 17,7 GHz: nad 10 W −50 dB / 100 mW.\n\nObě podmínky platí současně – rozhoduje ta přísnější.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 32
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-033",
+    "classes": [
+      "A"
+    ],
+    "question": "Výkon jednotlivých složek nežádoucího vyzařování vysílače provozovaného na kmitočtech nižších než 29,7 MHz:",
+    "correct": "musí být potlačen minimálně o 40 dB, smí být však maximálně 50 mW",
+    "distractors": [
+      "musí být potlačen minimálně o 60 dB, smí být však maximálně 1 mW",
+      "musí být potlačen minimálně o 20 dB, smí být však maximálně 1 W"
+    ],
+    "explanation": "Pro rozsah **9 kHz – 30 MHz** (všechna KV pásma) stanoví § 9 odst. 1 vyhláška č. 156/2005 Sb.: nežádoucí složky (harmonické apod.) musí být potlačeny **alespoň o 40 dB** proti nosné a zároveň nesmí mít výkon větší než **50 mW**.\n\nPříklad: vysílač 100 W → −40 dB = 10 mW, splňuje. Vysílač 750 W → −40 dB = 75 mW, to je víc než 50 mW – potlačení musí být lepší (asi −42 dB).\n\nDosahuje se toho dolní propustí na výstupu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 33
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-034",
+    "classes": [
+      "A"
+    ],
+    "question": "Výkon jednotlivých složek nežádoucího vyzařování vysílače s výkonem nad 25 W provozovaného v pásmu 430 až 440 MHz:",
+    "correct": "musí být potlačen minimálně o 60 dB, smí být však maximálně 20 mW",
+    "distractors": [
+      "musí být potlačen minimálně o 60 dB, smí být však maximálně 1 mW",
+      "musí být potlačen minimálně o 40 dB, smí být však maximálně 25 µW"
+    ],
+    "explanation": "Pásmo 70 cm (430–440 MHz) leží v rozsahu **235–960 MHz**. Pro vysílač **nad 25 W** stanoví § 9 odst. 1 vyhláška č. 156/2005 Sb.: potlačení **alespoň 60 dB**, nejvýše **20 mW**.\n\nPorovnání s 2 m (30–235 MHz): tam je pro stejný výkon limit přísnější – 1 mW. Hodnota 25 µW platí pro vysílače **do 25 W**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 34
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-035",
+    "classes": [
+      "A"
+    ],
+    "question": "Na kmitočtu 1840 kHz nelze uskutečnit:",
+    "correct": "SSB spojení",
+    "distractors": [
+      "CW spojení",
+      "spojení digitálním provozem"
+    ],
+    "explanation": "Na 160 m se fonie vysílá v **LSB** – signál leží **pod** naladěným kmitočtem. Při naladění na 1 840 kHz by signál zabíral asi **1 837–1 840 kHz**, tedy úsek **pod začátkem fonické části** (fonie od 1 840 kHz výš, pod ním jsou CW a digitální provozy podle rozvrhu IARU).\n\nProto na 1 840 kHz nelze SSB spojení uskutečnit – fonická stanice musí být naladěna nejméně asi na 1 843 kHz. CW a digitální provoz na 1 840 kHz možný je.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 35
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-036",
+    "classes": [
+      "A"
+    ],
+    "question": "Na kmitočtu 10145 kHz lze provozovat:",
+    "correct": "pouze úzkopásmové datové provozy",
+    "distractors": [
+      "SSB fonický provoz",
+      "telegrafii i fonii"
+    ],
+    "explanation": "Úsek **10 140–10 150 kHz** má v příloze č. 1 vyhláška č. 156/2005 Sb. poznámku III: jen druhy provozu **J1D, J2D, F1D, G1D** – třetí znak **D** = přenos dat. Jde o **úzkopásmové datové provozy** (např. FT8, PSK, RTTY).\n\nSpodní část 30 m (10 100–10 140 kHz) je pro telegrafii (A1A) a úzké provozy. Fonie není povolena v celém pásmu 30 m.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 36
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-037",
+    "classes": [
+      "A"
+    ],
+    "question": "Zápis do staničního deníku klubové stanice během spojení provádí:",
+    "correct": "operátor",
+    "distractors": [
+      "vedoucí operátor po skončení provozu",
+      "dozírající operátor vždy sám"
+    ],
+    "explanation": "§ 5 odst. 2 vyhláška č. 156/2005 Sb.: do staničního deníku klubové stanice se zapisují jména vedoucího operátora, dozírajícího operátora a operátora; **údaje o provozu zapisuje operátor**, který spojení navázal – tedy ten, kdo stanici právě obsluhuje.\n\nTak je u každého spojení jasné, kdo ho uskutečnil.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 37
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-038",
+    "classes": [
+      "A"
+    ],
+    "question": "Vlastní volací značku je nutno uvádět:",
+    "correct": "na začátku a konci spojení, je-li kratší než 10 minut",
+    "distractors": [
+      "jen na začátku spojení",
+      "každou minutu"
+    ],
+    "explanation": "Pravidlo stanoví **vyhláška č. 155/2005 Sb.** (o tvorbě a používání volacích značek): stanice amatérské služby vysílá vlastní volací značku **na začátku a na konci každého spojení**; trvá-li spojení déle než 10 minut, vysílá ji navíc **po každých 10 minutách**.\n\nSmysl: kdokoli, kdo se na kmitočet naladí, musí být schopen stanici v rozumném čase identifikovat (§ 1 písm. d vyhláška č. 156/2005 Sb.: volací značka umožňuje zjistit totožnost stanice během vysílání).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 38
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-039",
+    "classes": [
+      "A"
+    ],
+    "question": "Vlastní volací značku při delším spojení je nutno uvádět:",
+    "correct": "na začátku a konci spojení a při delším spojení každých 10 minut",
+    "distractors": [
+      "jen na začátku spojení, bez ohledu na délku",
+      "každých 30 minut"
+    ],
+    "explanation": "**Vyhláška č. 155/2005 Sb.**: vlastní volací značka se vysílá **na začátku a na konci** spojení a při spojení delším než **10 minut** ještě **po každých 10 minutách**. Neobsluhované stanice (převáděč, maják) vysílají značku v intervalu 10 minut.\n\nPři dlouhém kroužku nebo rozhovoru tedy nezapomínat značku průběžně opakovat.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 39
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-040",
+    "classes": [
+      "A"
+    ],
+    "question": "Při ohrožení života, zdraví a majetku lze stanici použít k tísňové komunikaci:",
+    "correct": "v libovolných pásmech amatérské radiokomunikační služby",
+    "distractors": [
+      "jen v pásmech se statusem P",
+      "jen v pásmu 80 m"
+    ],
+    "explanation": "§ 8 odst. 2 vyhláška č. 156/2005 Sb.: při **ohrožení života, zdraví, majetku nebo životního prostředí** smí stanice předávat i zprávy pro třetí osoby. Amatérská služba se pak považuje za **tísňovou komunikaci** a **každý operátor** smí využít **všechna amatérská pásma** (třída N tedy i pásma třídy A).\n\nRadioamatéři tak mohou pomoci při katastrofách, kdy ostatní sítě nefungují.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 40
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-041",
+    "classes": [
+      "A"
+    ],
+    "question": "Pro účely státní kontroly musí být na stanici:",
+    "correct": "výstupní konektor zařízení typu N nebo BNC, případně redukce z výstupu vysílače na jeden z těchto konektorů",
+    "distractors": [
+      "výstupní konektor typu PL (UHF)",
+      "výstupní konektor typu F"
+    ],
+    "explanation": "§ 9 odst. 4 vyhláška č. 156/2005 Sb.: pro účely **státní kontroly** musí být na stanici výstupní konektor typu **N nebo BNC**, případně redukce z výstupu vysílače na jeden z nich. Kontrolor tak může připojit své měřicí přístroje (wattmetr, spektrální analyzátor) bez improvizace.\n\nKonektor PL-259/SO-239 (UHF) je sice na radioamatérských zařízeních nejběžnější, ale nemá definovanou impedanci a pro měření se nepoužívá. Konektor F je televizní (75 Ω).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 41
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-042",
+    "classes": [
+      "A"
+    ],
+    "question": "Označení druhu provozu podle Přílohy č. 2 vyhlášky o technických a provozních podmínkách amatérské radiokomunikační služby neurčuje:",
+    "correct": "druh radioamatérského provozu",
+    "distractors": [
+      "druh modulace hlavní nosné",
+      "druh přenášené informace"
+    ],
+    "explanation": "Označení druhu provozu podle přílohy č. 2 vyhláška č. 156/2005 Sb. (např. J3E) popisuje **technickou podobu signálu**: šíři pásma, **druh modulace** (1. znak), povahu modulačního signálu (2. znak) a **druh přenášené informace** (3. znak).\n\nNeurčuje ale, o jaký **druh radioamatérského provozu** jde v provozním smyslu – zda je to spojení přes převáděč, závod, DX, EME nebo QRP. To z označení vyčíst nelze.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 42
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-043",
+    "classes": [
+      "A"
+    ],
+    "question": "Mezi neobsluhované stanice nepatří:",
+    "correct": "pozemní stanice amatérské družicové radioamatérské služby",
+    "distractors": [
+      "amatérský převáděč",
+      "amatérský maják"
+    ],
+    "explanation": "§ 6 vyhláška č. 156/2005 Sb.: **neobsluhovanou stanicí** se rozumí **amatérský převáděč, amatérský maják a paketový uzel** – zařízení, která pracují automaticky bez přítomnosti operátora. Mají vlastní oprávnění a odpovědného „systémového operátora“.\n\n**Pozemní stanice družicové služby** mezi ně nepatří – je to běžná obsluhovaná stanice, ze které operátor navazuje spojení přes družici.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 43
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-044",
+    "classes": [
+      "A"
+    ],
+    "question": "Maximální výstupní výkon neobsluhované stanice může být:",
+    "correct": "50 W",
+    "distractors": [
+      "750 W",
+      "10 W"
+    ],
+    "explanation": "§ 4 odst. 6 vyhláška č. 156/2005 Sb.: maximální výstupní výkon **neobsluhované stanice** (převáděč, maják, paketový uzel) je **50 W**.\n\nNeobsluhovaná stanice vysílá dlouhodobě a bez dozoru – omezení výkonu snižuje riziko rušení. Dosah převáděče stejně určuje hlavně výška antény (kopec, vysílač), ne výkon.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 44
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-045",
+    "classes": [
+      "A"
+    ],
+    "question": "Neobsluhované stanice používají volací značku, která sestává:",
+    "correct": "z prefixu OK0 a sufixu, který obsahuje jedno, dvě nebo tři písmena",
+    "distractors": [
+      "z prefixu OK1 a sufixu, který obsahuje tři písmena začínající K",
+      "z prefixu OL0 a sufixu, který obsahuje jedno písmeno"
+    ],
+    "explanation": "Tvorbu volacích značek upravuje **vyhláška č. 155/2005 Sb.** Neobsluhované stanice (převáděče, majáky, paketové uzly) dostávají značky **OK0 + jedno až tři písmena**.\n\nČíslice 0 hned za OK tak na první pohled prozradí, že jde o automatickou stanici, ne o operátora.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 45
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-046",
+    "classes": [
+      "A"
+    ],
+    "question": "Volací značka klubové stanice sestává:",
+    "correct": "z prefixu OK1 nebo OK2 a sufixu, který má tři písmena, z nichž prvé je K, O nebo R",
+    "distractors": [
+      "z prefixu OK0 a sufixu, který má jedno nebo dvě písmena",
+      "z prefixu OL a sufixu, který má čtyři písmena"
+    ],
+    "explanation": "Podle **vyhlášky č. 155/2005 Sb.** mají klubové stanice značku **OK1 nebo OK2 + tři písmena, z nichž první je K, O nebo R** (tedy OK1K.., OK2O.., OK1R.. apod.).\n\nPodle prvního písmena sufixu se tak klubová stanice pozná na první pohled. (OK1 = historicky Čechy, OK2 = Morava a Slezsko.)",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 46
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-047",
+    "classes": [
+      "A"
+    ],
+    "question": "Mezi přednostní pásma přidělená amatérské radiokomunikační službě nepatří pásmo:",
+    "correct": "1850 až 2000 kHz",
+    "distractors": [
+      "1810 až 1850 kHz",
+      "14 000 až 14 350 kHz"
+    ],
+    "explanation": "Status pásem v příloze č. 1 vyhláška č. 156/2005 Sb.:\n\n- **P** (přednostní/primární): např. **1 810–1 850 kHz**, 3 500–3 800 kHz, **14 000–14 350 kHz**, 144–146 MHz,\n- **S** (podružné): např. 10 MHz, 1 240–1 300 MHz,\n- **NIB** (neinterferenční báze): **1 850–2 000 kHz**, 50–52 MHz, 3 400–3 410 MHz.\n\nÚsek **1 850–2 000 kHz** má status **NIB** – mezi přednostní tedy nepatří. NIB znamená: nesmíme rušit přednostní služby a nemůžeme od nich požadovat ochranu před rušením.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 47
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cr-048",
+    "classes": [
+      "A"
+    ],
+    "question": "Na neinterferenční bázi má držitel oprávnění třídy A amatérské radiokomunikační služby v České republice povoleno pásmo:",
+    "correct": "50 až 52 MHz",
+    "distractors": [
+      "144 až 146 MHz",
+      "1 240 až 1 300 MHz"
+    ],
+    "explanation": "Status **NIB** (na neinterferenční bázi) má v příloze č. 1 vyhláška č. 156/2005 Sb. pro třídu A pásmo **50–52 MHz** (s limitem 25 W), dále úseky 1 850–2 000 kHz a 3 400–3 410 MHz.\n\n- **144–146 MHz** má status **P** (přednostní),\n- **1 240–1 300 MHz** má status **S** (podružný).\n\nRozdíl S a NIB: podružná služba nesmí rušit přednostní, ale může požadovat ochranu před jinými podružnými službami; NIB nemá nárok na ochranu žádnou.\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cr",
+      "number": 48
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-predpisy-cr-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Stanici amatérské radiokomunikační služby lze provozovat:",
+    "correct": "na základě oprávnění, které vydal Český telekomunikační úřad",
+    "distractors": [
+      "bez oprávnění, pokud má operátor průkaz HAREC",
+      "na základě registrace u Českého radioklubu"
+    ],
+    "explanation": "Využívat rádiové kmitočty (vysílat) lze jen na základě **individuálního oprávnění**, které vydává **Český telekomunikační úřad** podle zákona o elektronických komunikacích (č. 127/2005 Sb.). Druhy oprávnění pro amatérskou službu (stanice jednotlivce, klubová, neobsluhovaná) uvádí § 2 vyhláška č. 156/2005 Sb..\n\nPrůkaz HAREC/NOVICE jen dokládá **odbornou způsobilost** – sám k vysílání neopravňuje. Český radioklub je zájmová organizace, oprávnění nevydává.\n\nVýjimka: zahraniční operátor s licencí CEPT může krátkodobě (méně než 3 měsíce) vysílat bez českého oprávnění (§ 2 odst. 2).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-001",
+    "syncHash": "96e7b0738c9f"
+  },
+  {
+    "id": "N-predpisy-cr-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Staniční deník:",
+    "correct": "je požadován pouze u klubových stanic",
+    "distractors": [
+      "je povinný u všech stanic",
+      "je povinný jen u neobsluhovaných stanic"
+    ],
+    "explanation": "vyhláška č. 156/2005 Sb. ukládá vést staniční deník jen u **klubových stanic** (§ 5 odst. 2 a 3). Zapisují se jména vedoucího operátora, dozírajícího operátora a operátora a údaje o provozu: datum, čas a doba spojení, pásmo, druh provozu, volací značka a stanoviště protistanice.\n\nDůvod: klubovou stanici obsluhuje víc lidí pod jednou značkou – deník ukazuje, kdo a kdy vysílal.\n\nU stanice jednotlivce deník povinný není, ale většina radioamatérů si ho vede (elektronicky) kvůli QSL, diplomům a závodům.\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-002",
+    "syncHash": "00f3af2fb860"
+  },
+  {
+    "id": "N-predpisy-cr-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Během změny vysílacího kmitočtu:",
+    "correct": "nesmí být vyzařována žádná energie s výjimkou provozu přes družice",
+    "distractors": [
+      "smí být vyzařován výkon nejvýše 1 W",
+      "nesmí být vyzařována žádná energie bez výjimky"
+    ],
+    "explanation": "§ 9 odst. 3 vyhláška č. 156/2005 Sb.: při změně vysílacího kmitočtu nesmí anténa vyzařovat žádnou elektromagnetickou energii. Přelaďování „za vysílání“ by vytvářelo rušivý signál přes celé přeladěné pásmo.\n\n**Výjimka** platí pro **družicový provoz** – kvůli Dopplerovu jevu se během spojení přes družici kmitočet průběžně dolaďuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-003",
+    "syncHash": "4133e37bdb7d"
+  },
+  {
+    "id": "N-predpisy-cr-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Zkušební provoz vysílače musí být:",
+    "correct": "prováděn pouze do umělé zátěže s výjimkou nastavení antén a výstupních obvodů vysílače",
+    "distractors": [
+      "prováděn vždy do antény, aby byl ověřen dosah",
+      "prováděn pouze v noci, kdy je pásmo méně obsazené"
+    ],
+    "explanation": "§ 3 odst. 2 vyhláška č. 156/2005 Sb.: zkušební vysílání se provádí do **umělé zátěže**, která nahrazuje vstupní impedanci antény. Tak se zkouší a nastavuje vysílač, aniž by se rušil provoz na pásmu.\n\n**Výjimkou** je nastavování **antén a anténních (výstupních) obvodů** – tam se bez vyzařování do antény obejít nelze. I pak je vhodné použít co nejmenší výkon a nejdřív poslechem ověřit, že je kmitočet volný.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-004",
+    "syncHash": "61a016b5f844"
+  },
+  {
+    "id": "N-predpisy-cr-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Při vysílání mimo stanovišť uvedených v oprávnění:",
+    "correct": "doplníme volací značku o „/p“ při provozu z pevného stanoviště",
+    "distractors": [
+      "doplníme volací značku o „/m“ při provozu z pevného stanoviště",
+      "doplníme volací značku o „/mm“ při provozu z pevného stanoviště"
+    ],
+    "explanation": "§ 7 vyhláška č. 156/2005 Sb.: stanici lze trvale provozovat jen na stanovišti uvedeném v oprávnění. Při přechodném provozu z **jiného pevného stanoviště** se za značku přidává **„/p“** (nebo slovo „portable“), z **pohyblivého** stanoviště **„/m“** („mobile“).\n\nDoplňky pro dopravní prostředky: **/mm** = maritime mobile (loď), **/am** = aeronautical mobile (letadlo).\n\nSmysl: protistanice ví, že nejste doma (důležité např. pro diplomy podle lokátoru nebo okresu).\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-005",
+    "syncHash": "9f4915ef1599"
+  },
+  {
+    "id": "N-predpisy-cr-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Při vysílání mimo stanovišť uvedených v oprávnění:",
+    "correct": "doplníme volací značku o „/m“ při mobilním provozu",
+    "distractors": [
+      "doplníme volací značku o „/p“ při mobilním provozu",
+      "doplníme volací značku o „/am“ při mobilním provozu"
+    ],
+    "explanation": "§ 7 odst. 2 vyhláška č. 156/2005 Sb.: z **pohyblivého stanoviště** (auto, chůze) se k volací značce přidává **„/m“** nebo „mobile“. Z jiného **pevného** stanoviště „/p“.\n\n„/am“ je vyhrazeno pro provoz z **letadla** (aeronautical mobile), „/mm“ z **lodi** (maritime mobile).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 6
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-006",
+    "syncHash": "93b1de3a56f4"
+  },
+  {
+    "id": "N-predpisy-cr-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Použití „/p“ a „/m“ není na přechodném stanovišti povinné:",
+    "correct": "při radioamatérských závodech",
+    "distractors": [
+      "při spojení kratším než 10 minut",
+      "při provozu přes převáděč"
+    ],
+    "explanation": "Podle § 7 odst. 2 vyhláška č. 156/2005 Sb. není doplnění „/p“ ani „/m“ povinné **v radioamatérských závodech**. V závodě se značky vyměňují rychle a protistanice si stanoviště zjistí z předávaného kódu (lokátor, okres).\n\nV běžném provozu – i krátkém nebo přes převáděč – povinnost platí.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-007",
+    "syncHash": "706be9396e03"
+  },
+  {
+    "id": "N-predpisy-cr-008",
+    "classes": [
+      "N"
+    ],
+    "question": "K radioamatérskému provozu na prostředcích lodní a letecké dopravy:",
+    "correct": "je nutný souhlas majitele, respektive provozovatele tohoto prostředku",
+    "distractors": [
+      "je nutné zvláštní povolení ministerstva dopravy",
+      "není potřeba žádný souhlas, stačí oprávnění ČTÚ"
+    ],
+    "explanation": "§ 7 odst. 3 vyhláška č. 156/2005 Sb.: provoz z lodi nebo letadla je možný jen se **souhlasem majitele nebo provozovatele** dopravního prostředku. Ten odpovídá za jeho bezpečnost a za to, že vysílání nebude rušit palubní systémy (navigace, komunikace).\n\nK volací značce se přidává **/mm** (loď) nebo **/am** (letadlo).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 8
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-008",
+    "syncHash": "2cead753947a"
+  },
+  {
+    "id": "N-predpisy-cr-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Jednotlivé úseky pásem pro různé druhy provozu určuje:",
+    "correct": "doporučení Mezinárodní radioamatérské unie (IARU)",
+    "distractors": [
+      "Český telekomunikační úřad v oprávnění každé stanice",
+      "Radiokomunikační řád ITU"
+    ],
+    "explanation": "§ 4 odst. 3 vyhláška č. 156/2005 Sb.: v povolených pásmech smí operátor pro jednotlivé druhy provozu používat jen úseky podle **doporučení IARU pro Region 1** (tzv. band plan).\n\nVyhláška tedy stanoví **pásma a výkony**, ale **rozdělení uvnitř pásem** (CW, digitální provozy, fonie, majáky, družice) přebírá z doporučení IARU. Díky tomu se v celém Regionu 1 (Evropa, Afrika, Blízký východ) používají stejné úseky. ITU přiděluje jen pásma jako celek.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 9
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-009",
+    "syncHash": "d8f060e37a67"
+  },
+  {
+    "id": "N-predpisy-cr-010",
+    "classes": [
+      "N"
+    ],
+    "question": "Vysílání může obsahovat:",
+    "correct": "radioamatérské zkratky a Q kódy",
+    "distractors": [
+      "reklamu a obchodní sdělení",
+      "zprávy pro třetí osoby"
+    ],
+    "explanation": "Amatérská služba je určena pro sebevzdělávání a vzájemná spojení. Běžný obsah vysílání tvoří **radioamatérské zkratky, Q kódy**, reporty a technické informace.\n\nZakázáno je (§ 8 vyhláška č. 156/2005 Sb.): vysílání obchodního charakteru a charakteru rozhlasového či televizního vysílání a předávání **zpráv pro třetí osoby** (s výjimkou ohrožení života, zdraví, majetku nebo životního prostředí).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 10
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-010",
+    "syncHash": "c0355b7238a4"
+  },
+  {
+    "id": "N-predpisy-cr-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Za obsluhu klubové stanice odpovídá:",
+    "correct": "dozírající operátor",
+    "distractors": [
+      "vedoucí operátor klubu, i když není na stanici přítomen",
+      "každý člen klubu stejnou měrou"
+    ],
+    "explanation": "U klubové stanice může vysílat i člověk bez průkazu, ale jen pod **dozorem** (§ 5 odst. 1 vyhláška č. 156/2005 Sb.). **Operátor oprávněný provádět dozor** (dozírající operátor) je držitel průkazu HAREC, kterého k tomu určil vedoucí operátor a který je zapsán ve staničním deníku (§ 1 písm. j).\n\nDozírající operátor je u stanice přítomen, a proto **odpovídá za obsluhu** – za to, že provoz probíhá podle oprávnění a předpisů. Vedoucí operátor odpovídá za stanici jako celek.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 11
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-011",
+    "syncHash": "bfe89aae1d73"
+  },
+  {
+    "id": "N-predpisy-cr-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Během mezinárodního závodu může operátor třídy N obsluhovat stanici o výkonu:",
+    "correct": "10 W PEP",
+    "distractors": [
+      "1500 W PEP v zastavěném území",
+      "100 W PEP"
+    ],
+    "explanation": "Zvýšení výkonu na mezinárodních závodech (1 500 / 3 000 W, § 4 odst. 4 vyhláška č. 156/2005 Sb.) platí **jen pro třídu A**. Operátor třídy N má ve všech svých pásmech nejvýše **10 W** (§ 4 odst. 2 písm. b), a to i během závodu.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-predpisy-cr-013",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaká radioamatérská stanice automaticky přenáší signály jiné stanice:",
+    "correct": "převáděč",
+    "distractors": [
+      "maják",
+      "paketový uzel"
+    ],
+    "explanation": "**Amatérský převáděč** (§ 1 písm. k vyhláška č. 156/2005 Sb.) přijímá signál na jednom kmitočtu a současně ho **vysílá na jiném**. Automaticky tak přenáší signály ostatních stanic a prodlužuje jejich dosah – typicky ruční stanice na VKV.\n\n- **Maják** vysílá jen svůj vlastní signál (pro sledování šíření).\n- **Paketový uzel** zprostředkovává datovou síť – nepřenáší signál jako takový, ale data.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 13
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-013",
+    "syncHash": "a34b72166af9"
+  },
+  {
+    "id": "N-predpisy-cr-014",
+    "classes": [
+      "N"
+    ],
+    "question": "Který druh radioamatérské stanice zajišťuje pouze jednocestnou komunikaci?",
+    "correct": "maják",
+    "distractors": [
+      "převáděč",
+      "klubová stanice"
+    ],
+    "explanation": "**Maják** (§ 1 písm. l vyhláška č. 156/2005 Sb.) **jen vysílá** – svou značku, případně údaje o výkonu a lokátoru – a nic nepřijímá. Slouží ke **studiu šíření** vln a ke kontrole přijímací části stanice. Komunikace je tedy jednocestná.\n\nPřeváděč i klubová stanice umožňují oboustranná spojení.\n\nPrakticky: když na 10 m slyšíte majáky ze vzdálených zemí (28,2 MHz), je pásmo otevřené.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 14
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-014",
+    "syncHash": "e9bb19b69e24"
+  },
+  {
+    "id": "N-predpisy-cr-015",
+    "classes": [
+      "N"
+    ],
+    "question": "Kdy se mohou v radioamatérském provozu vysílat kódované zprávy?",
+    "correct": "nikdy",
+    "distractors": [
+      "kdykoli, pokud protistanice zná klíč",
+      "pouze v radioamatérských závodech"
+    ],
+    "explanation": "**Radiokomunikační řád ITU** (čl. 25) zakazuje, aby zprávy mezi amatérskými stanicemi byly kódovány **s cílem zakrýt jejich význam**. Amatérská služba je otevřená – kdokoli má možnost poslouchat a vědět, co se vysílá. Zabraňuje se tím zneužití služby (obchod, kriminalita).\n\nZa kódování se **nepovažují** veřejně známé kódy a protokoly: Q kódy, zkratky, Morseova abeceda, digitální druhy provozu s otevřenou specifikací (FT8, RTTY, packet). Výjimky v ITU: povelové signály pro řízení amatérských družic.\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 15
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-015",
+    "syncHash": "1ef6acb9190b"
+  },
+  {
+    "id": "N-predpisy-cr-016",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaký je maximální vysílaný výkon, který může operátor třídy N použít během závodu na kmitočtu 7 105 kHz?",
+    "correct": "žádný",
+    "distractors": [
+      "10 W PEP",
+      "750 W PEP"
+    ],
+    "explanation": "Kmitočet 7 105 kHz leží v pásmu **40 m**, které třída N **nemá povoleno**. Nesmí na něm tedy vysílat vůbec – maximální výkon je **žádný**, ať jde o závod, nebo běžný provoz.\n\nPásma třídy N (příloha č. 1, tabulka 2 vyhláška č. 156/2005 Sb.), všechna s výkonem nejvýše **10 W**: 1 830–2 000 kHz, 3 550–3 700 kHz, 21 050–21 200 kHz, 28 050–28 400 kHz, 144–146 MHz, 430–440 MHz a mikrovlnná pásma od 1 240 MHz. Třída N **nemá** 40 m, 30 m, 20 m, 17 m, 12 m ani 6 m.\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-predpisy-cr-017",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaký je maximální vysílaný výkon, který může operátor třídy N použít během běžného provozu na kmitočtu 1 840 kHz?",
+    "correct": "10 W PEP",
+    "distractors": [
+      "75 W PEP",
+      "750 W PEP"
+    ],
+    "explanation": "1 840 kHz leží v úseku **1 830–1 850 kHz**, který má třída N povolen se statusem **P**. Výkon třídy N je ve všech pásmech nejvýše **10 W** (§ 4 odst. 2 písm. b vyhláška č. 156/2005 Sb.).\n\n75 W a 750 W jsou limity pro třídu A (75 W v úseku 1 850–1 890 kHz, 750 W v 1 810–1 850 kHz).\n\n⚠️ *Připravovaná novela vyhlášky (2026) pásma i výkon třídy N rozšiřuje – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 17
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-predpisy-cr-018",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaký je maximální vysílaný výkon, který může operátor třídy N použít na kmitočtu 1 900 kHz?",
+    "correct": "10 W PEP",
+    "distractors": [
+      "750 W PEP",
+      "75 W PEP"
+    ],
+    "explanation": "1 900 kHz leží v úseku **1 890–2 000 kHz**, který má v příloze č. 1 vyhláška č. 156/2005 Sb. status **NIB** a poznámku **„povolený výstupní výkon 10 W“**.\n\nCelý přehled pásma 160 m pro třídu A:\n- 1 810–1 850 kHz: P, 750 W,\n- 1 850–1 890 kHz: NIB, 75 W,\n- **1 890–2 000 kHz: NIB, 10 W**.\n\nČím výš v pásmu, tím přísnější omezení – horní část 160 m je přidělena jiným službám.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 18
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-020",
+    "syncHash": "09d604a0c5c8"
+  },
+  {
+    "id": "N-predpisy-cr-019",
+    "classes": [
+      "N"
+    ],
+    "question": "Oprávnění stanice amatérské radiokomunikační služby má platnost:",
+    "correct": "zpravidla 5 let, pokud není uděleno na dobu kratší",
+    "distractors": [
+      "doživotně",
+      "1 rok s možností automatického prodloužení"
+    ],
+    "explanation": "Oprávnění k využívání rádiových kmitočtů vydává ČTÚ podle zákona o elektronických komunikacích na **dobu určitou**. U amatérské služby je to **zpravidla 5 let**; kratší doba je možná (např. pro zahraniční operátory nebo krátkodobé značky). Před uplynutím je třeba požádat o prodloužení.\n\nPozor na rozdíl: **průkaz odborné způsobilosti** (HAREC, NOVICE) má platnost **neomezenou**, časově omezené je jen **oprávnění** k vysílání.\n\n(Dobu platnosti vyhláška 156/2005 Sb. neupravuje – vychází ze zákona a praxe ČTÚ.)",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 19
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-021",
+    "syncHash": "63de02247271"
+  },
+  {
+    "id": "N-predpisy-cr-020",
+    "classes": [
+      "N"
+    ],
+    "question": "Vysílače pro rádiový orientační běh:",
+    "correct": "vysílají pouze mezinárodně používané znaky MO, MOE, MOI, MOS, MOH a MO5",
+    "distractors": [
+      "vysílají libovolné značky podle pořadatele závodu",
+      "vysílají vlastní volací značku každých 10 minut"
+    ],
+    "explanation": "**Rádiový orientační běh (ARDF, „hon na lišku“)** je sport, při kterém závodníci s přijímačem hledají ukryté vysílače (§ 8 odst. 3 a 4 vyhláška č. 156/2005 Sb.). Vysílače smí vysílat jen **mezinárodně používané znaky MO, MOE, MOI, MOS, MOH a MO5** – každý vysílač (liška) má svůj znak, podle kterého ho závodník pozná.\n\nPovolené úseky: 3 520–3 600 kHz (jen A1A), 3 600–3 750 kHz (A1A, A2A), 144,500–144,775 a 145,225–145,575 MHz.\n\nARDF vysílače patří mezi stanice, které mohou být provozovány bez volací značky.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 20
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-022",
+    "syncHash": "12b15f0cb723"
+  },
+  {
+    "id": "N-predpisy-cr-021",
+    "classes": [
+      "N"
+    ],
+    "question": "Operátor, který není držitelem průkazu HAREC nebo NOVICE, může klubovou stanici obsluhovat:",
+    "correct": "ve třídě N pod dozorem oprávněného operátora",
+    "distractors": [
+      "ve třídě A pod dozorem oprávněného operátora",
+      "samostatně ve třídě N"
+    ],
+    "explanation": "§ 5 odst. 1 vyhláška č. 156/2005 Sb.: člověk **bez průkazu** HAREC ani NOVICE smí obsluhovat **jen klubovou stanici**, **jen v rozsahu třídy N** (pásma a výkon 10 W) a **jen pod dozorem** operátora oprávněného provádět dozor.\n\nJe to cesta, jak si provoz vyzkoušet před zkouškou (mládež, zájemci v radioklubu).\n\n⚠️ *Připravovaná novela vyhlášky (2026) tuto oblast mění – sledujte, zda už nabyla účinnosti.*",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 21
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-028",
+    "syncHash": "1c413ea83dfc"
+  },
+  {
+    "id": "N-predpisy-cr-022",
+    "classes": [
+      "N"
+    ],
+    "question": "Vysílací zařízení s výkonem nad 6 W musí být opatřeno:",
+    "correct": "nesymetrickým výstupem o impedanci 50 Ω až 100 Ω",
+    "distractors": [
+      "symetrickým výstupem o impedanci 300 Ω",
+      "nesymetrickým výstupem o impedanci 600 Ω"
+    ],
+    "explanation": "§ 9 odst. 4 vyhláška č. 156/2005 Sb.: výstup vysílače musí být **nesymetrický s impedancí 50 až 100 Ω**. Neplatí pro vysílače s výkonem pod 6 W (malé QRP stanice).\n\nSmysl: standardní výstup umožňuje připojit koaxiální kabel, umělou zátěž a **měřicí přístroje** – a tím ověřit parametry vysílače (výkon, nežádoucí vyzařování). Pro kontrolu musí být na stanici konektor N nebo BNC (případně redukce).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 22
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-024",
+    "syncHash": "c33b100acaa5"
+  },
+  {
+    "id": "N-predpisy-cr-023",
+    "classes": [
+      "N"
+    ],
+    "question": "Obsahem vysílání může být:",
+    "correct": "vysílání mezinárodních zkratek a kódů a mezinárodně uznávaných protokolů",
+    "distractors": [
+      "reklama a inzerce",
+      "šifrované zprávy, pokud jsou krátké"
+    ],
+    "explanation": "Obsahem amatérského vysílání mohou být **mezinárodní zkratky, Q kódy a mezinárodně uznávané protokoly** (RTTY, PSK31, FT8, packet…) – vše, co je veřejně známé a srozumitelné každému posluchači.\n\nZakázáno je vysílání obchodního charakteru (reklama), charakteru rozhlasového vysílání (§ 8 odst. 1 vyhláška č. 156/2005 Sb.) a kódování za účelem utajení obsahu (Radiokomunikační řád ITU).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 23
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-029",
+    "syncHash": "df799d23f176"
+  },
+  {
+    "id": "N-predpisy-cr-024",
+    "classes": [
+      "N"
+    ],
+    "question": "K získání průkazu odborné způsobilosti NOVICE není nutno skládat zkoušku:",
+    "correct": "z příjmu a vysílání telegrafie",
+    "distractors": [
+      "z radiokomunikačních předpisů",
+      "z elektrotechniky a radiotechniky"
+    ],
+    "explanation": "Dříve byla znalost **telegrafie** (příjem a vysílání Morseovy abecedy) podmínkou pro přístup na KV. **Světová radiokomunikační konference WRC-03** (2003) tento požadavek z Radiokomunikačního řádu ITU odstranila a CEPT zkouškové požadavky HAREC (doporučení T/R 61-02) upravila.\n\nDnes se zkouška skládá jen z **předpisů, provozu a techniky** (písemný test). Telegrafie se nezkouší, ale CW provoz je samozřejmě povolen a stále oblíbený.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 24
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-030",
+    "syncHash": "6701c440d6b9"
+  },
+  {
+    "id": "N-predpisy-cr-025",
+    "classes": [
+      "N"
+    ],
+    "question": "Na kmitočtu 1840 kHz nelze uskutečnit:",
+    "correct": "SSB spojení",
+    "distractors": [
+      "CW spojení",
+      "spojení digitálním provozem"
+    ],
+    "explanation": "Na 160 m se fonie vysílá v **LSB** – signál leží **pod** naladěným kmitočtem. Při naladění na 1 840 kHz by signál zabíral asi **1 837–1 840 kHz**, tedy úsek **pod začátkem fonické části** (fonie od 1 840 kHz výš, pod ním jsou CW a digitální provozy podle rozvrhu IARU).\n\nProto na 1 840 kHz nelze SSB spojení uskutečnit – fonická stanice musí být naladěna nejméně asi na 1 843 kHz. CW a digitální provoz na 1 840 kHz možný je.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 25
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-035",
+    "syncHash": "3a3b99d86d80"
+  },
+  {
+    "id": "N-predpisy-cr-026",
+    "classes": [
+      "N"
+    ],
+    "question": "Vlastní volací značku je nutno uvádět:",
+    "correct": "na začátku a konci spojení, je-li kratší než 10 minut",
+    "distractors": [
+      "jen na začátku spojení",
+      "každou minutu"
+    ],
+    "explanation": "Pravidlo stanoví **vyhláška č. 155/2005 Sb.** (o tvorbě a používání volacích značek): stanice amatérské služby vysílá vlastní volací značku **na začátku a na konci každého spojení**; trvá-li spojení déle než 10 minut, vysílá ji navíc **po každých 10 minutách**.\n\nSmysl: kdokoli, kdo se na kmitočet naladí, musí být schopen stanici v rozumném čase identifikovat (§ 1 písm. d vyhláška č. 156/2005 Sb.: volací značka umožňuje zjistit totožnost stanice během vysílání).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 26
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-038",
+    "syncHash": "19797bd003f2"
+  },
+  {
+    "id": "N-predpisy-cr-027",
+    "classes": [
+      "N"
+    ],
+    "question": "Vlastní volací značku při delším spojení je nutno uvádět:",
+    "correct": "na začátku a konci spojení a při delším spojení každých 10 minut",
+    "distractors": [
+      "jen na začátku spojení, bez ohledu na délku",
+      "každých 30 minut"
+    ],
+    "explanation": "**Vyhláška č. 155/2005 Sb.**: vlastní volací značka se vysílá **na začátku a na konci** spojení a při spojení delším než **10 minut** ještě **po každých 10 minutách**. Neobsluhované stanice (převáděč, maják) vysílají značku v intervalu 10 minut.\n\nPři dlouhém kroužku nebo rozhovoru tedy nezapomínat značku průběžně opakovat.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 27
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-039",
+    "syncHash": "cd07b16fa844"
+  },
+  {
+    "id": "N-predpisy-cr-028",
+    "classes": [
+      "N"
+    ],
+    "question": "Při ohrožení života, zdraví a majetku lze stanici použít k tísňové komunikaci:",
+    "correct": "v libovolných pásmech amatérské radiokomunikační služby",
+    "distractors": [
+      "jen v pásmech se statusem P",
+      "jen v pásmu 80 m"
+    ],
+    "explanation": "§ 8 odst. 2 vyhláška č. 156/2005 Sb.: při **ohrožení života, zdraví, majetku nebo životního prostředí** smí stanice předávat i zprávy pro třetí osoby. Amatérská služba se pak považuje za **tísňovou komunikaci** a **každý operátor** smí využít **všechna amatérská pásma** (třída N tedy i pásma třídy A).\n\nRadioamatéři tak mohou pomoci při katastrofách, kdy ostatní sítě nefungují.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 28
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-040",
+    "syncHash": "92837ef2aef8"
+  },
+  {
+    "id": "N-predpisy-cr-029",
+    "classes": [
+      "N"
+    ],
+    "question": "Mezi neobsluhované stanice nepatří:",
+    "correct": "pozemní stanice amatérské družicové radioamatérské služby",
+    "distractors": [
+      "amatérský převáděč",
+      "amatérský maják"
+    ],
+    "explanation": "§ 6 vyhláška č. 156/2005 Sb.: **neobsluhovanou stanicí** se rozumí **amatérský převáděč, amatérský maják a paketový uzel** – zařízení, která pracují automaticky bez přítomnosti operátora. Mají vlastní oprávnění a odpovědného „systémového operátora“.\n\n**Pozemní stanice družicové služby** mezi ně nepatří – je to běžná obsluhovaná stanice, ze které operátor navazuje spojení přes družici.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 29
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-043",
+    "syncHash": "828bba0ff095"
+  },
+  {
+    "id": "N-predpisy-cr-030",
+    "classes": [
+      "N"
+    ],
+    "question": "Neobsluhované stanice používají volací značku, která sestává:",
+    "correct": "z prefixu OK0 a sufixu, který obsahuje jedno, dvě nebo tři písmena",
+    "distractors": [
+      "z prefixu OK1 a sufixu, který obsahuje tři písmena začínající K",
+      "z prefixu OL0 a sufixu, který obsahuje jedno písmeno"
+    ],
+    "explanation": "Tvorbu volacích značek upravuje **vyhláška č. 155/2005 Sb.** Neobsluhované stanice (převáděče, majáky, paketové uzly) dostávají značky **OK0 + jedno až tři písmena**.\n\nČíslice 0 hned za OK tak na první pohled prozradí, že jde o automatickou stanici, ne o operátora.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cr",
+      "number": 30
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cr-045",
+    "syncHash": "6add82b60b3d"
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "A-q-kody-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Jsem rušen interferencí:",
+    "correct": "QRM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Rušení od **jiných stanic a lidí**. Pomůcka: **M** = *Man-made* (způsobené člověkem). Pár s QRN.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 1
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Můžete zvýšit výkon?",
+    "correct": "QRO?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Zvyšte výkon**; „QRO stanice“ = stanice s velkým výkonem. Pár s QRP. Pomůcka: O jako **O**hromný výkon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 2
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Volá vás:",
+    "correct": "QRZ",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Kdo mě volá?** / Volá vás… Pomůcka: Z jako poslední písmeno – „kdo je tam na konci?“. Často po výzvě, když volající nebyl zachycen.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 3
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Počkejte, až vás zavolám:",
+    "correct": "QRX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Počkejte**, zavolám vás. Pomůcka: X jako křížek v kalendáři – „počkej na můj termín“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 4
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Síla vašich signálů kolísá:",
+    "correct": "QSB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Únik** – síla signálu kolísá (fading). Pomůcka: B jako *Bouncing* (signál skáče).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 5
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "A-q-kody-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Vysílejte pomaleji:",
+    "correct": "QRS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Vysílejte pomaleji.** Pomůcka: **S** = *Slow*. Opak je QRQ (*Quick*) – rychleji.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 6
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Přestaňte vysílat:",
+    "correct": "QRT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Přestaňte vysílat** / končím provoz. Pomůcka: **T** = *Terminate* (ukončit).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 7
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Snižte výkon:",
+    "correct": "QRP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Snižte výkon**; „QRP provoz“ = provoz s malým výkonem (do 5 W v CW). Pár s QRO. Pomůcka: P jako **P**idi výkon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 8
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Jste připraven?",
+    "correct": "QRV?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Jsem připraven. „QRV na 2 m“ = jsem k zastižení na 2 m. Pomůcka: V jako *Vigilant* (ve střehu).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 9
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Nemám pro vás nic nového:",
+    "correct": "QRU",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Nemám pro vás nic (nového). Pomůcka: *nothing for yo**U***.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 10
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Potvrzuji příjem:",
+    "correct": "QSL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Potvrzuji příjem.** Odtud **QSL lístek** – písemné potvrzení spojení. Pomůcka: **L** = *lístek*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 11
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "A-q-kody-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Jste zaměstnán? Je kmitočet využíván/obsazen nebo volný?",
+    "correct": "QRL?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Jsem zaměstnán / kmitočet je obsazen. **QRL?** se vysílá **před každou výzvou CQ**. Pomůcka: L jako *Line busy* (linka obsazena).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 12
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Moje poloha je:",
+    "correct": "QTH",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Moje stanoviště** je… Pomůcka: **H** = *Home* (domov). „QTH lokátor“ = čtverec podle polohy.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 13
+    },
+    "status": "imported",
+    "group": "QT"
+  },
+  {
+    "id": "A-q-kody-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Jste rušen atmosférickým rušením?",
+    "correct": "QRN?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Rušení **atmosférické** (bouřky, praskání). Pomůcka: **N** = *Natural* (přírodní). Pár s QRM.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 14
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Mohu pracovat s … přímo (prostřednictvím)?",
+    "correct": "QSO?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Mohu pracovat s… = **spojení**. „Měl jsem QSO s…“ = navázal jsem spojení. Pomůcka: O jako *Obousměrné* spojení.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 15
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "A-q-kody-016",
+    "classes": [
+      "A"
+    ],
+    "question": "Mám přejít k vysílání na jiný kmitočet?",
+    "correct": "QSY?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Přelaďte se** na jiný kmitočet. „QSY 3 UP“ = přejděte o 3 kHz výš. Pomůcka: Y jako vidlička – *rozcestí*, jinam.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 16
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "A-q-kody-017",
+    "classes": [
+      "A"
+    ],
+    "question": "Vysílejte řadu V:",
+    "correct": "QSV",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Vysílejte **řadu písmen V** (···−) – pro ladění nebo zkoušku. Pomůcka: **V** je přímo vysílané písmeno.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 17
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "A-q-kody-018",
+    "classes": [
+      "A"
+    ],
+    "question": "Můžete mě poslouchat mezi svými značkami?",
+    "correct": "QSK?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Slyším vás **mezi svými značkami** – plný break-in (příjem i během klíčování). Pomůcka: **K** = *Key* (poslech mezi klíčováním).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 18
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "A-q-kody-019",
+    "classes": [
+      "A"
+    ],
+    "question": "Nemohu vás přijímat. Vaše signály jsou velmi slabé:",
+    "correct": "QRJ",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Signály jsou příliš slabé, nemohu přijímat. Dnes se používá málo – častěji se dá horší report RST.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 19
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-020",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaká je čitelnost mých značek?",
+    "correct": "QRK?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Čitelnost** – odpovídá písmenu **R** v reportu RST (1–5). Pomůcka: K jako *Klarity*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 20
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "A-q-kody-021",
+    "classes": [
+      "A"
+    ],
+    "question": "slovo dvakrát:",
+    "correct": "QSZ",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Vysílejte **každé slovo dvakrát**. Pomůcka: **Z** připomíná číslici **2**.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/q-kody",
+      "number": 21
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "N-q-kody-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Jsem rušen interferencí:",
+    "correct": "QRM",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Rušení od **jiných stanic a lidí**. Pomůcka: **M** = *Man-made* (způsobené člověkem). Pár s QRN.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 1
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Můžete zvýšit výkon?",
+    "correct": "QRO?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Zvyšte výkon**; „QRO stanice“ = stanice s velkým výkonem. Pár s QRP. Pomůcka: O jako **O**hromný výkon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 2
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Volá vás…:",
+    "correct": "QRZ",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Kdo mě volá?** / Volá vás… Pomůcka: Z jako poslední písmeno – „kdo je tam na konci?“. Často po výzvě, když volající nebyl zachycen.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 3
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Počkejte, až vás zavolám:",
+    "correct": "QRX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Počkejte**, zavolám vás. Pomůcka: X jako křížek v kalendáři – „počkej na můj termín“.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 4
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Síla vašich signálů kolísá:",
+    "correct": "QSB",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Únik** – síla signálu kolísá (fading). Pomůcka: B jako *Bouncing* (signál skáče).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 5
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "N-q-kody-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Vysílejte pomaleji:",
+    "correct": "QRS",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Vysílejte pomaleji.** Pomůcka: **S** = *Slow*. Opak je QRQ (*Quick*) – rychleji.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 6
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Přestaňte vysílat:",
+    "correct": "QRT",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Přestaňte vysílat** / končím provoz. Pomůcka: **T** = *Terminate* (ukončit).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 7
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Snižte výkon:",
+    "correct": "QRP",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Snižte výkon**; „QRP provoz“ = provoz s malým výkonem (do 5 W v CW). Pár s QRO. Pomůcka: P jako **P**idi výkon.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 8
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Jste připraven?",
+    "correct": "QRV?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Jsem připraven. „QRV na 2 m“ = jsem k zastižení na 2 m. Pomůcka: V jako *Vigilant* (ve střehu).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 9
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-010",
+    "classes": [
+      "N"
+    ],
+    "question": "Nemám pro vás nic nového:",
+    "correct": "QRU",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Nemám pro vás nic (nového). Pomůcka: *nothing for yo**U***.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 10
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Potvrzuji příjem:",
+    "correct": "QSL",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Potvrzuji příjem.** Odtud **QSL lístek** – písemné potvrzení spojení. Pomůcka: **L** = *lístek*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 11
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "N-q-kody-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Jste zaměstnán? Je kmitočet využíván/obsazen nebo volný?",
+    "correct": "QRL?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Jsem zaměstnán / kmitočet je obsazen. **QRL?** se vysílá **před každou výzvou CQ**. Pomůcka: L jako *Line busy* (linka obsazena).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 12
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-013",
+    "classes": [
+      "N"
+    ],
+    "question": "Moje poloha je…:",
+    "correct": "QTH",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Moje stanoviště** je… Pomůcka: **H** = *Home* (domov). „QTH lokátor“ = čtverec podle polohy.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 13
+    },
+    "status": "imported",
+    "group": "QT"
+  },
+  {
+    "id": "N-q-kody-014",
+    "classes": [
+      "N"
+    ],
+    "question": "Vaše klíčování je nesrozumitelné:",
+    "correct": "QSD",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Vaše **klíčování je vadné**, nesrozumitelné. Pomůcka: **D** = *Defective*.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 14
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "N-q-kody-015",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaký je můj přesný kmitočet?",
+    "correct": "QRG?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**G** – pomůcka: *Go* na kmitočet / přesný kmitočet. „QRG?“ = Jaký je můj přesný kmitočet?",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 15
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-016",
+    "classes": [
+      "N"
+    ],
+    "question": "Mohu pracovat s … přímo (prostřednictvím):",
+    "correct": "QSO",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Mohu pracovat s… = **spojení**. „Měl jsem QSO s…“ = navázal jsem spojení. Pomůcka: O jako *Obousměrné* spojení.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 16
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "N-q-kody-017",
+    "classes": [
+      "N"
+    ],
+    "question": "Mám přejít k vysílání na jiný kmitočet?",
+    "correct": "QSY?",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Přelaďte se** na jiný kmitočet. „QSY 3 UP“ = přejděte o 3 kHz výš. Pomůcka: Y jako vidlička – *rozcestí*, jinam.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 17
+    },
+    "status": "imported",
+    "group": "QS"
+  },
+  {
+    "id": "N-q-kody-018",
+    "classes": [
+      "N"
+    ],
+    "question": "Jsem rušen atmosférickým rušením:",
+    "correct": "QRN",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Rušení **atmosférické** (bouřky, praskání). Pomůcka: **N** = *Natural* (přírodní). Pár s QRM.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 18
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-019",
+    "classes": [
+      "N"
+    ],
+    "question": "Nemohu vás přijímat. Vaše signály jsou velmi slabé:",
+    "correct": "QRJ",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Signály jsou příliš slabé, nemohu přijímat. Dnes se používá málo – častěji se dá horší report RST.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 19
+    },
+    "status": "imported",
+    "group": "QR"
+  },
+  {
+    "id": "N-q-kody-020",
+    "classes": [
+      "N"
+    ],
+    "question": "Nalaďte svůj vysílač přesně na můj kmitočet:",
+    "correct": "QZF",
+    "distractors": [],
+    "explanation": null,
+    "hint": "Pozor: **QZF není Q kód ITU** (ten má rozsah QRA–QUZ). Význam *zero beat* má v amatérských sítích ARRL kód **QNZ**. Viz ERRATA-CTU.md – u zkoušky ale platí odpověď ČTÚ.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 20
+    },
+    "status": "imported",
+    "group": "QZ"
+  },
+  {
+    "id": "N-q-kody-021",
+    "classes": [
+      "N"
+    ],
+    "question": "Poslouchám na kmitočtu …. kHz:",
+    "correct": "QSX",
+    "distractors": [],
+    "explanation": null,
+    "hint": "**Poslouchám na kmitočtu …** – typické u split provozu DX stanic. Pomůcka: X jako *Cross* (vysílám jinde, než poslouchám).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/q-kody",
+      "number": 21
+    },
+    "status": "imported",
+    "group": "QS"
+  }
+]

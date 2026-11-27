@@ -1,0 +1,649 @@
+{
+  "_info": "Původ a pomůcky ke zkratkám. Klíč = zkratka přesně podle odpovědi ČTÚ. group = skupina v přehledu. Zdroj pro scripts/apply-hints.mjs a přehled ZKRATKY.md.",
+  "title": "Radioamatérské zkratky – přehled s původem",
+  "intro": "Všechny zkratky z oficiální sady otázek ČTÚ (05/2026), rozdělené do skupin. Sloupec **Původ / pomůcka** vysvětluje, z jakého slova zkratka vznikla – kdo zná původní slovo, zkratku si snadno odvodí.",
+  "groups": [
+    {
+      "id": "spojeni",
+      "name": "Průběh spojení a telegrafní znaménka"
+    },
+    {
+      "id": "slova",
+      "name": "Běžná slova a fráze"
+    },
+    {
+      "id": "pozdravy",
+      "name": "Pozdravy, zdvořilosti a lidé"
+    },
+    {
+      "id": "podminky",
+      "name": "Podmínky, počasí a čas"
+    },
+    {
+      "id": "technika",
+      "name": "Technika a zařízení"
+    },
+    {
+      "id": "kmitocty",
+      "name": "Kmitočty, modulace a rušení"
+    },
+    {
+      "id": "organizace",
+      "name": "Organizace a služby"
+    }
+  ],
+  "items": {
+    "CQ": [
+      "spojeni",
+      "Všeobecná výzva „volám kohokoli“. Lidová pomůcka: anglicky vysloveno „seek you“ = hledám tě. Historicky z telegrafní praxe."
+    ],
+    "DE": [
+      "spojeni",
+      "Z francouzštiny/latiny *de* = od, z. „OK1ABC DE OK2XYZ“ = OK1ABC, zde OK2XYZ."
+    ],
+    "K": [
+      "spojeni",
+      "Výzva k vysílání protistanice – „teď ty“. Pomůcka: **K** = klíčuj (teď je klíč tvůj)."
+    ],
+    "KN": [
+      "spojeni",
+      "K + N: vysílej, ale **jen** volaná stanice, Nikdo jiný. Vysílá se jako jeden znak (−·−−·)."
+    ],
+    "AR": [
+      "spojeni",
+      "Konec relace (·−·−·), vysílá se jako jeden znak. Pomůcka: *All Right*, hotovo."
+    ],
+    "AS": [
+      "spojeni",
+      "Čekejte (·−···), vysílá se jako jeden znak. Pomůcka: *A Second*."
+    ],
+    "SK": [
+      "spojeni",
+      "Konec spojení (···−·−), vysílá se jako jeden znak. Pomůcka: *Stop Keying*."
+    ],
+    "KA": [
+      "spojeni",
+      "Začátek relace (−·−·−), vysílá se jako jeden znak."
+    ],
+    "BK": [
+      "spojeni",
+      "Z angl. *break* = přerušit; krátké předání slova bez opakování značek."
+    ],
+    "R": [
+      "spojeni",
+      "Z angl. *received* / *roger* = přijato, rozumím."
+    ],
+    "RPT": [
+      "spojeni",
+      "Z angl. *repeat* = opakovat."
+    ],
+    "AGN": [
+      "spojeni",
+      "Z angl. *again* = znovu, opět."
+    ],
+    "HW?": [
+      "spojeni",
+      "Z angl. *how?* = jak? Často „HW CPY?“ – jak mě přijímáte?"
+    ],
+    "QSLN": [
+      "spojeni",
+      "QSL + N (*no*) = staniční lístek nezašlu."
+    ],
+    "CL": [
+      "spojeni",
+      "Z angl. *closing* = uzavírám (stanici), končím provoz."
+    ],
+    "TEST": [
+      "spojeni",
+      "Angl. *test* = zkouška; v praxi hlavně „CQ TEST“ = výzva v závodě (*contest*)."
+    ],
+    "CALL": [
+      "spojeni",
+      "Angl. *call* = volání, volací značka."
+    ],
+    "SKED": [
+      "spojeni",
+      "Z angl. *schedule* = rozvrh, předem domluvené spojení."
+    ],
+    "UP": [
+      "spojeni",
+      "Angl. *up* = nahoru (výš v kmitočtu), např. „UP 5“."
+    ],
+    "DWN": [
+      "spojeni",
+      "Z angl. *down* = dolů (níž v kmitočtu)."
+    ],
+    "HRD": [
+      "spojeni",
+      "Z angl. *heard* = slyšen, slyšeno."
+    ],
+    "WKD": [
+      "spojeni",
+      "Z angl. *worked* = pracoval (navázal spojení)."
+    ],
+    "RCVD": [
+      "spojeni",
+      "Z angl. *received* = přijato."
+    ],
+    "CPI, CPY": [
+      "spojeni",
+      "Z angl. *copy* = zapsat, přijmout, rozumět."
+    ],
+    "CFM": [
+      "spojeni",
+      "Z angl. *confirm* = potvrdit."
+    ],
+    "NIL": [
+      "spojeni",
+      "Z latiny *nil* = nic (nic jsem nepřijal)."
+    ],
+    "SEND": [
+      "spojeni",
+      "Angl. *send* = poslat, vyslat."
+    ],
+    "LOG": [
+      "spojeni",
+      "Angl. *log* = lodní deník → staniční deník."
+    ],
+    "DIRECT": [
+      "spojeni",
+      "Angl. *direct* = přímo; u QSL lístků poštou přímo, ne přes QSL službu (byro)."
+    ],
+    "VIA": [
+      "spojeni",
+      "Z latiny *via* = cestou, přes. „QSL VIA OK1XYZ“ = lístek přes manažera."
+    ],
+    "GA": [
+      "spojeni",
+      "Dva významy: *go ahead* = pokračujte (ve spojení) a *good afternoon* = dobré odpoledne (pozdrav)."
+    ],
+    "ALL": [
+      "slova",
+      "Angl. *all* = vše, všichni."
+    ],
+    "I": [
+      "slova",
+      "Angl. *I* = já."
+    ],
+    "U": [
+      "slova",
+      "Angl. *you* zvukově = U (vy, ty)."
+    ],
+    "UR": [
+      "slova",
+      "Angl. *your* zvukově „jůr“ = UR (váš, tvůj)."
+    ],
+    "my": [
+      "slova",
+      "Angl. *my* = můj."
+    ],
+    "NO": [
+      "slova",
+      "Angl. *no* = ne."
+    ],
+    "OK": [
+      "slova",
+      "Mezinárodní *OK* = v pořádku. (OK je zároveň prefix ČR.)"
+    ],
+    "SURE": [
+      "slova",
+      "Angl. *sure* = jistě."
+    ],
+    "ONLY": [
+      "slova",
+      "Angl. *only* = jen, pouze."
+    ],
+    "TO": [
+      "slova",
+      "Angl. *to* = k, ke."
+    ],
+    "FER": [
+      "slova",
+      "Z angl. *for* (hovorově „fer“) = za, pro."
+    ],
+    "ES": [
+      "slova",
+      "= a (angl. *and*). V americké Morseově abecedě zněl znak „&“ podobně jako E S."
+    ],
+    "HR": [
+      "slova",
+      "Z angl. *here* = zde, tady."
+    ],
+    "NR, NEAR": [
+      "slova",
+      "Z angl. *near* = blízko, u."
+    ],
+    "NW": [
+      "slova",
+      "Z angl. *now* = nyní."
+    ],
+    "SN": [
+      "slova",
+      "Z angl. *soon* = brzy."
+    ],
+    "ABT": [
+      "slova",
+      "Z angl. *about* = asi, přibližně."
+    ],
+    "HPE": [
+      "slova",
+      "Z angl. *hope* = doufat."
+    ],
+    "HPY": [
+      "slova",
+      "Z angl. *happy* = šťastný."
+    ],
+    "GLD": [
+      "slova",
+      "Z angl. *glad* = rád, potěšen."
+    ],
+    "VY": [
+      "slova",
+      "Z angl. *very* = velmi."
+    ],
+    "SRI, SRY": [
+      "slova",
+      "Z angl. *sorry* = lituji, promiňte."
+    ],
+    "EXCUS": [
+      "slova",
+      "Z angl. *excuse* = promiňte."
+    ],
+    "PSE": [
+      "slova",
+      "Z angl. *please* = prosím."
+    ],
+    "INFO": [
+      "slova",
+      "Z angl. *information* = informace."
+    ],
+    "NAME": [
+      "slova",
+      "Angl. *name* = jméno."
+    ],
+    "IF": [
+      "slova",
+      "Dva významy: angl. *if* = kdyby, a *intermediate frequency* = mezifrekvence."
+    ],
+    "BD": [
+      "slova",
+      "Z angl. *bad* = špatný, špatně."
+    ],
+    "HI": [
+      "slova",
+      "Smích – v Morseově abecedě (···· ··) zní jako „hihi“."
+    ],
+    "XMAS": [
+      "slova",
+      "Angl. *Christmas* = Vánoce; X je řecké písmeno chí, první písmeno slova Kristus."
+    ],
+    "AWARD": [
+      "slova",
+      "Angl. *award* = ocenění, diplom (za spojení se zeměmi, okresy…)."
+    ],
+    "SASE": [
+      "slova",
+      "Z angl. *self-addressed stamped envelope* = obálka se zpáteční adresou a známkou (pro QSL)."
+    ],
+    "GM": [
+      "pozdravy",
+      "*Good morning* = dobré ráno."
+    ],
+    "GD": [
+      "pozdravy",
+      "*Good day* = dobrý den."
+    ],
+    "GE": [
+      "pozdravy",
+      "*Good evening* = dobrý večer."
+    ],
+    "GN": [
+      "pozdravy",
+      "*Good night* = dobrou noc."
+    ],
+    "GB": [
+      "pozdravy",
+      "*Good bye* = sbohem, na shledanou."
+    ],
+    "CUL": [
+      "pozdravy",
+      "*See you later*: C = see, U = you, L = later – na shledanou později."
+    ],
+    "CUAGN": [
+      "pozdravy",
+      "*See you again*: C = see, U = you, AGN = again – znovu na shledanou."
+    ],
+    "73": [
+      "pozdravy",
+      "Srdečný pozdrav. Číselný kód z telegrafní praxe 19. století; píše se „73“, ne „73s“."
+    ],
+    "88": [
+      "pozdravy",
+      "Polibek (*love and kisses*), číselný kód z telegrafní praxe – pro YL."
+    ],
+    "99": [
+      "pozdravy",
+      "Zmiz! Hrubý číselný kód z telegrafní praxe – znát, ale nepoužívat."
+    ],
+    "TNX, TKS": [
+      "pozdravy",
+      "Z angl. *thanks* = děkuji."
+    ],
+    "DP": [
+      "pozdravy",
+      "Česká zkratka: **D**ěkuji **P**ěkně."
+    ],
+    "GL": [
+      "pozdravy",
+      "*Good luck* = hodně štěstí."
+    ],
+    "FB": [
+      "pozdravy",
+      "*Fine business* = pěkné, výborné (původně obchodní telegrafní žargon)."
+    ],
+    "UFB": [
+      "pozdravy",
+      "*Ultra fine business* = velmi pěkné."
+    ],
+    "DR": [
+      "pozdravy",
+      "Z angl. *dear* = milý, drahý („DR OM“)."
+    ],
+    "OM": [
+      "pozdravy",
+      "*Old man* = „starý brachu“, přítel – oslovení radioamatéra bez ohledu na věk."
+    ],
+    "YL": [
+      "pozdravy",
+      "*Young lady* = slečna, radioamatérka."
+    ],
+    "XYL": [
+      "pozdravy",
+      "*Ex-young lady* = manželka (bývalá slečna)."
+    ],
+    "OP": [
+      "pozdravy",
+      "Z angl. *operator* = operátor."
+    ],
+    "HAM": [
+      "pozdravy",
+      "Anglický slangový výraz pro radioamatéra; původ nejistý."
+    ],
+    "LID": [
+      "pozdravy",
+      "Slangové označení špatného operátora (porušuje provozní zvyklosti)."
+    ],
+    "SWL": [
+      "pozdravy",
+      "*Short wave listener* = krátkovlnný posluchač."
+    ],
+    "LIS": [
+      "pozdravy",
+      "Z angl. *licensed* = koncesovaný (s oprávněním)."
+    ],
+    "UNLIS": [
+      "pozdravy",
+      "Z angl. *unlicensed* = nekoncesovaný (bez oprávnění)."
+    ],
+    "WX": [
+      "podminky",
+      "Z angl. *weather* = počasí."
+    ],
+    "SUNNY": [
+      "podminky",
+      "Angl. *sunny* = slunečno."
+    ],
+    "CLOUDY": [
+      "podminky",
+      "Angl. *cloudy* = oblačno."
+    ],
+    "OVERCAST": [
+      "podminky",
+      "Angl. *overcast* = zataženo."
+    ],
+    "TEMP": [
+      "podminky",
+      "Z angl. *temperature* = teplota."
+    ],
+    "CONDS": [
+      "podminky",
+      "Z angl. *conditions* = podmínky (šíření)."
+    ],
+    "CONDX": [
+      "podminky",
+      "*Conditions* + DX = podmínky pro dálková spojení."
+    ],
+    "DX": [
+      "podminky",
+      "Dálkové spojení; D = *distance* (vzdálenost), X = neznámá – „velká vzdálenost“."
+    ],
+    "SIGS": [
+      "podminky",
+      "Z angl. *signals* = signály."
+    ],
+    "RPRT, RST": [
+      "podminky",
+      "RPRT z angl. *report*; RST = *Readability, Strength, Tone* (čitelnost, síla, tón)."
+    ],
+    "UTC": [
+      "podminky",
+      "*Coordinated Universal Time* – koordinovaný světový čas (zkratka je kompromis angl. CUT a franc. TUC). ČR: SEČ = UTC + 1 h."
+    ],
+    "GMT": [
+      "podminky",
+      "*Greenwich Mean Time* – greenwichský čas; v praxi totožný s UTC."
+    ],
+    "RX": [
+      "technika",
+      "*Receiver* = přijímač (X = zkratková koncovka)."
+    ],
+    "TX": [
+      "technika",
+      "*Transmitter* = vysílač."
+    ],
+    "TRX": [
+      "technika",
+      "*Transceiver* = vysílač + přijímač v jednom."
+    ],
+    "RIG": [
+      "technika",
+      "Angl. *rig* = výstroj, souprava → radioamatérské zařízení."
+    ],
+    "STN": [
+      "technika",
+      "Z angl. *station* = stanice."
+    ],
+    "AER, ANT": [
+      "technika",
+      "AER z britského *aerial*, ANT z *antenna* = anténa."
+    ],
+    "EL": [
+      "technika",
+      "Z angl. *element* = prvek (antény), např. „5 EL YAGI“."
+    ],
+    "KY": [
+      "technika",
+      "Z angl. *key* = (telegrafní) klíč."
+    ],
+    "BUG": [
+      "technika",
+      "Angl. *bug* = brouk – přezdívka mechanického poloautomatického klíče."
+    ],
+    "ELBUG": [
+      "technika",
+      "*Electronic bug* = elektronický klíč."
+    ],
+    "TBS": [
+      "technika",
+      "Z angl. *tubes* = elektronky."
+    ],
+    "PA": [
+      "technika",
+      "*Power amplifier* = koncový (výkonový) zesilovač."
+    ],
+    "PEP": [
+      "technika",
+      "*Peak Envelope Power* = špičkový výkon (ve špičce modulační obálky)."
+    ],
+    "PWR": [
+      "technika",
+      "Z angl. *power* = výkon."
+    ],
+    "INPT": [
+      "technika",
+      "Z angl. *input* = vstup, příkon."
+    ],
+    "OUTPUT": [
+      "technika",
+      "Angl. *output* = výstup, výstupní výkon."
+    ],
+    "WTTS": [
+      "technika",
+      "Z angl. *watts* = watty."
+    ],
+    "MIKE": [
+      "technika",
+      "Angl. hovorově *mike* = mikrofon."
+    ],
+    "GND": [
+      "technika",
+      "Z angl. *ground* = země, uzemnění."
+    ],
+    "MTR": [
+      "technika",
+      "Z angl. *meter* = metr (i měřidlo)."
+    ],
+    "dB": [
+      "technika",
+      "Decibel – desetina jednotky bel (podle A. G. Bella)."
+    ],
+    "PSV, SWR": [
+      "technika",
+      "PSV česky *poměr stojatých vln*; SWR angl. *Standing Wave Ratio*."
+    ],
+    "HV, VN": [
+      "technika",
+      "HV angl. *High Voltage*; VN česky *vysoké napětí*."
+    ],
+    "AC": [
+      "technika",
+      "*Alternating Current* = střídavý proud."
+    ],
+    "DC": [
+      "technika",
+      "*Direct Current* = stejnosměrný proud."
+    ],
+    "ALC": [
+      "technika",
+      "*Automatic Level Control* = automatické řízení úrovně (budění) vysílače."
+    ],
+    "AGC": [
+      "technika",
+      "*Automatic Gain Control* = automatické řízení zisku přijímače."
+    ],
+    "AVC": [
+      "technika",
+      "*Automatic Volume Control* = automatické řízení hlasitosti."
+    ],
+    "BFO": [
+      "technika",
+      "*Beat Frequency Oscillator* = záznějový oscilátor (pro CW a SSB)."
+    ],
+    "VFO": [
+      "technika",
+      "*Variable Frequency Oscillator* = proměnný (laditelný) oscilátor."
+    ],
+    "RF": [
+      "kmitocty",
+      "*Radio Frequency* = rádiový (vysoký) kmitočet."
+    ],
+    "AF": [
+      "kmitocty",
+      "*Audio Frequency* = zvukový (nízký) kmitočet."
+    ],
+    "LF": [
+      "kmitocty",
+      "*Low Frequency* = nízký kmitočet (pásmo 30–300 kHz)."
+    ],
+    "HF": [
+      "kmitocty",
+      "*High Frequency* = vysoký kmitočet, krátké vlny 3–30 MHz."
+    ],
+    "VHF": [
+      "kmitocty",
+      "*Very High Frequency* = velmi vysoký kmitočet 30–300 MHz (např. 2 m)."
+    ],
+    "UHF": [
+      "kmitocty",
+      "*Ultra High Frequency* = ultravysoký kmitočet 300 MHz – 3 GHz (např. 70 cm)."
+    ],
+    "SHF": [
+      "kmitocty",
+      "*Super High Frequency* = super vysoký kmitočet 3–30 GHz."
+    ],
+    "SW": [
+      "kmitocty",
+      "*Short Wave* = krátké vlny."
+    ],
+    "LW": [
+      "kmitocty",
+      "Dva významy: *Long Wave* = dlouhé vlny, a *Long Wire* = anténa „dlouhý drát“."
+    ],
+    "AM": [
+      "kmitocty",
+      "*Amplitude Modulation* = amplitudová modulace."
+    ],
+    "FM": [
+      "kmitocty",
+      "*Frequency Modulation* = kmitočtová modulace."
+    ],
+    "SSB": [
+      "kmitocty",
+      "*Single Side Band* = jedno postranní pásmo."
+    ],
+    "LSB": [
+      "kmitocty",
+      "*Lower Side Band* = spodní postranní pásmo (KV pod 10 MHz)."
+    ],
+    "USB": [
+      "kmitocty",
+      "*Upper Side Band* = horní postranní pásmo (KV nad 10 MHz, VKV)."
+    ],
+    "CW": [
+      "kmitocty",
+      "*Continuous Wave* = netlumená (nepřerušovaná) vlna → telegrafie."
+    ],
+    "FONE": [
+      "kmitocty",
+      "Z angl. *phone* (telephony) = fonie, hlasový provoz."
+    ],
+    "BCI": [
+      "kmitocty",
+      "*Broadcast Interference* = rušení rozhlasu."
+    ],
+    "TVI": [
+      "kmitocty",
+      "*Television Interference* = rušení televize."
+    ],
+    "RFI": [
+      "kmitocty",
+      "*Radio Frequency Interference* = rušení rádiovým kmitočtem."
+    ],
+    "ITU, UIT": [
+      "organizace",
+      "ITU angl. *International Telecommunication Union*, UIT franc. *Union internationale des télécommunications*."
+    ],
+    "IARU": [
+      "organizace",
+      "*International Amateur Radio Union* = Mezinárodní radioamatérská unie."
+    ],
+    "OSCAR": [
+      "organizace",
+      "*Orbiting Satellite Carrying Amateur Radio* – označení radioamatérských družic."
+    ],
+    "NET": [
+      "organizace",
+      "Angl. *net* = síť – pravidelné setkání stanic na kmitočtu v daný čas."
+    ]
+  }
+}

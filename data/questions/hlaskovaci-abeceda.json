@@ -1,0 +1,886 @@
+[
+  {
+    "id": "A-hlaskovaci-abeceda-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno A se hláskuje (česky / mezinárodně):",
+    "correct": "Adam / Alpha",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 1
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno B se hláskuje (česky / mezinárodně):",
+    "correct": "Božena / Bravo",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 2
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno C se hláskuje (česky / mezinárodně):",
+    "correct": "Cyril / Charlie",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 3
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno D se hláskuje (česky / mezinárodně):",
+    "correct": "David / Delta",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 4
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno E se hláskuje (česky / mezinárodně):",
+    "correct": "Emil / Echo",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 5
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno F se hláskuje (česky / mezinárodně):",
+    "correct": "František / Foxtrot",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 6
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno G se hláskuje (česky / mezinárodně):",
+    "correct": "Gustav / Golf",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 7
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno H se hláskuje (česky / mezinárodně):",
+    "correct": "Helena / Hotel",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 8
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno I se hláskuje (česky / mezinárodně):",
+    "correct": "Ivan / India",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 9
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno J se hláskuje (česky / mezinárodně):",
+    "correct": "Josef / Juliett",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 10
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno K se hláskuje (česky / mezinárodně):",
+    "correct": "Karel / Kilo",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 11
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno L se hláskuje (česky / mezinárodně):",
+    "correct": "Ludvík / Lima",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 12
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno M se hláskuje (česky / mezinárodně):",
+    "correct": "Marie / Mike",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 13
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno N se hláskuje (česky / mezinárodně):",
+    "correct": "Norbert / November",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 14
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno O se hláskuje (česky / mezinárodně):",
+    "correct": "Otakar / Oscar",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 15
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-016",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno P se hláskuje (česky / mezinárodně):",
+    "correct": "Petr / Papa",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 16
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-017",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno Q se hláskuje (česky / mezinárodně):",
+    "correct": "Quido / Quebec",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 17
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-018",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno R se hláskuje (česky / mezinárodně):",
+    "correct": "Rudolf / Romeo",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 18
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-019",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno S se hláskuje (česky / mezinárodně):",
+    "correct": "Svatopluk / Sierra",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 19
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-020",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno T se hláskuje (česky / mezinárodně):",
+    "correct": "Tomáš / Tango",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 20
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-021",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno U se hláskuje (česky / mezinárodně):",
+    "correct": "Urban / Uniform",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 21
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-022",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno V se hláskuje (česky / mezinárodně):",
+    "correct": "Václav / Victor",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 22
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-023",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno W se hláskuje (česky / mezinárodně):",
+    "correct": "dvojité V / Whisky",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 23
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-024",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno X se hláskuje (česky / mezinárodně):",
+    "correct": "Xaver / X-ray",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 24
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-025",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno Y se hláskuje (česky / mezinárodně):",
+    "correct": "Ypsilon / Yankee",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 25
+    },
+    "status": "imported"
+  },
+  {
+    "id": "A-hlaskovaci-abeceda-026",
+    "classes": [
+      "A"
+    ],
+    "question": "Písmeno Z se hláskuje (česky / mezinárodně):",
+    "correct": "Zuzana / Zulu",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/hlaskovaci-abeceda",
+      "number": 26
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno A se hláskuje (česky / mezinárodně):",
+    "correct": "Adam / Alpha",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 1
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno B se hláskuje (česky / mezinárodně):",
+    "correct": "Božena / Bravo",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 2
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno C se hláskuje (česky / mezinárodně):",
+    "correct": "Cyril / Charlie",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 3
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno D se hláskuje (česky / mezinárodně):",
+    "correct": "David / Delta",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 4
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno E se hláskuje (česky / mezinárodně):",
+    "correct": "Emil / Echo",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 5
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno F se hláskuje (česky / mezinárodně):",
+    "correct": "František / Foxtrot",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 6
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno G se hláskuje (česky / mezinárodně):",
+    "correct": "Gustav / Golf",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 7
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno H se hláskuje (česky / mezinárodně):",
+    "correct": "Helena / Hotel",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 8
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno I se hláskuje (česky / mezinárodně):",
+    "correct": "Ivan / India",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 9
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-010",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno J se hláskuje (česky / mezinárodně):",
+    "correct": "Josef / Juliett",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 10
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno K se hláskuje (česky / mezinárodně):",
+    "correct": "Karel / Kilo",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 11
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno L se hláskuje (česky / mezinárodně):",
+    "correct": "Ludvík / Lima",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 12
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-013",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno M se hláskuje (česky / mezinárodně):",
+    "correct": "Marie / Mike",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 13
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-014",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno N se hláskuje (česky / mezinárodně):",
+    "correct": "Norbert / November",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 14
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-015",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno O se hláskuje (česky / mezinárodně):",
+    "correct": "Otakar / Oscar",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 15
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-016",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno P se hláskuje (česky / mezinárodně):",
+    "correct": "Petr / Papa",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 16
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-017",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno Q se hláskuje (česky / mezinárodně):",
+    "correct": "Quido / Quebec",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 17
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-018",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno R se hláskuje (česky / mezinárodně):",
+    "correct": "Rudolf / Romeo",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 18
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-019",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno S se hláskuje (česky / mezinárodně):",
+    "correct": "Svatopluk / Sierra",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 19
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-020",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno T se hláskuje (česky / mezinárodně):",
+    "correct": "Tomáš / Tango",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 20
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-021",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno U se hláskuje (česky / mezinárodně):",
+    "correct": "Urban / Uniform",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 21
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-022",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno V se hláskuje (česky / mezinárodně):",
+    "correct": "Václav / Victor",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 22
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-023",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno W se hláskuje (česky / mezinárodně):",
+    "correct": "dvojité V / Whisky",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 23
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-024",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno X se hláskuje (česky / mezinárodně):",
+    "correct": "Xaver / X-ray",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 24
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-025",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno Y se hláskuje (česky / mezinárodně):",
+    "correct": "Ypsilon / Yankee",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 25
+    },
+    "status": "imported"
+  },
+  {
+    "id": "N-hlaskovaci-abeceda-026",
+    "classes": [
+      "N"
+    ],
+    "question": "Písmeno Z se hláskuje (česky / mezinárodně):",
+    "correct": "Zuzana / Zulu",
+    "distractors": [],
+    "explanation": null,
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/hlaskovaci-abeceda",
+      "number": 26
+    },
+    "status": "imported"
+  }
+]

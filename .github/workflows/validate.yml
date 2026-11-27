@@ -1,0 +1,21 @@
+name: Kontrola dat
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build.mjs
+      - name: Data jsou aktuální (byl spuštěn build?)
+        run: |
+          if ! git diff --exit-code; then
+            echo "::error::Po úpravě dat nebyl spuštěn 'node scripts/build.mjs' (nebo build.cmd). Spusťte ho a změny přidejte do commitu."
+            exit 1
+          fi
+      - run: node scripts/validate.mjs --report

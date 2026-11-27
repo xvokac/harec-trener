@@ -1,0 +1,408 @@
+[
+  {
+    "id": "A-predpisy-cept-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Doporučení CEPT T/R 61-02 stanoví:",
+    "correct": "požadavky na zkoušky pro získání průkazu odborné způsobilosti k obsluze stanice amatérské radiokomunikační služby",
+    "distractors": [
+      "podmínky pro krátkodobé vysílání ze zahraničí",
+      "rozvrh kmitočtů a druhů provozu v amatérských pásmech"
+    ],
+    "explanation": "Doporučení CEPT se dělí:\n\n- **T/R 61-01** – **licence CEPT**: krátkodobé vysílání (do 3 měsíců) v jiné zemi bez další žádosti,\n- **T/R 61-02** – **HAREC** (Harmonised Amateur Radio Examination Certificate): **jednotné požadavky na zkoušku** (sylabus). Průkaz HAREC uznávají všechny země, které k doporučení přistoupily.\n\nPomůcka: **61-0⁠1 = jedu na návštěvu**, **61-0⁠2 = zkouška (HAREC)**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-002",
+    "classes": [
+      "A"
+    ],
+    "question": "V navštívené zemi se používá volací značka, sestávající z:",
+    "correct": "prefixu navštívené země podle Doporučení T/R 61-01, odděleného znakem „/“ od vlastní volací značky",
+    "distractors": [
+      "vlastní volací značky bez jakéhokoli doplnění",
+      "prefixu domovské země, odděleného znakem „/“ od značky navštívené země"
+    ],
+    "explanation": "Podle T/R 61-01 používá držitel v navštívené zemi **vlastní (národní) volací značku**, před kterou předřadí **prefix navštívené země** podle přílohy doporučení. Prefix a značka se oddělí znakem **„/“** (telegrafie) nebo slovem **„stroke“** (telefonie).\n\nPříklad: OK1ABC na návštěvě v Rakousku vysílá jako **OE/OK1ABC**, v Chorvatsku jako 9A/OK1ABC. Za značku se případně přidává /p nebo /m.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Držitel oprávnění podle předpisů Evropské konference poštovních a telekomunikačních správ (CEPT) může ze zahraničí vysílat nepřetržitě:",
+    "correct": "3 měsíce",
+    "distractors": [
+      "1 měsíc",
+      "6 měsíců"
+    ],
+    "explanation": "Licence CEPT podle T/R 61-01 je určena pro **krátkodobé** vysílání – návštěvy, dovolené, expedice. Bez místní licence lze v navštívené zemi vysílat nepřetržitě nejvýše **3 měsíce**.\n\nPři delším pobytu (práce, studium) je nutné požádat místní úřad o národní licenci. V ČR to obdobně stanoví § 2 odst. 2 vyhlášky č. 156/2005 Sb. pro cizince.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-004",
+    "classes": [
+      "A"
+    ],
+    "question": "V navštívené zemi je nutno dodržovat:",
+    "correct": "předpisy a nařízení navštívené země",
+    "distractors": [
+      "předpisy a nařízení domovské země",
+      "pouze doporučení IARU"
+    ],
+    "explanation": "Při vysílání v cizině platí **předpisy navštívené země**: povolená pásma, výkony, druhy provozu. Domovská licence jen umožňuje vysílat, podmínky ale určuje hostitelská země.\n\nPozor zejména na rozdíly mezi regiony ITU a na národní omezení (např. některá pásma nebo výkony nemusí být v jiné zemi povoleny).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-005",
+    "classes": [
+      "A"
+    ],
+    "question": "V souladu s Doporučením CEPT T/R 61-01 je možno krátkodobě vysílat:",
+    "correct": "i z nečlenských zemí CEPT které k Doporučení CEPT T/R 61-01 přistoupily",
+    "distractors": [
+      "pouze z členských zemí CEPT",
+      "pouze ze zemí Evropské unie"
+    ],
+    "explanation": "Doporučení T/R 61-01 vzniklo pro členské země CEPT, ale umožňuje přistoupení i **nečlenským zemím**. Řada mimoevropských zemí toho využila – licencí CEPT se tam lze řídit stejně. Seznam zúčastněných zemí a jejich prefixů je v přílohách doporučení.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Volací znak pro navštívenou zemi je složen z národního volacího znaku držitele povolení, kterému je předřazen prefix navštívené země, jak je stanoveno:",
+    "correct": "Doporučením CEPT T/R 61-01",
+    "distractors": [
+      "Radiokomunikačním řádem ITU",
+      "vyhláškou č. 156/2005 Sb."
+    ],
+    "explanation": "Způsob tvorby volacího znaku v navštívené zemi (prefix navštívené země + „/“ + vlastní značka) a seznam prefixů pro jednotlivé země stanoví přímo **doporučení CEPT T/R 61-01** a jeho přílohy.\n\nNěkteré země používají pro hosty zvláštní prefix (např. Spojené království M/… pro Anglii, MM/… pro Skotsko).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Třídy oprávnění podle předpisů Evropské konference poštovních a telekomunikačních správ (CEPT) jsou:",
+    "correct": "pouze jedna třída",
+    "distractors": [
+      "dvě třídy podle znalosti telegrafie",
+      "tři třídy podle výkonu"
+    ],
+    "explanation": "Původně měla licence CEPT **dvě třídy** (s telegrafií a bez ní). Po zrušení povinné zkoušky z telegrafie v Radiokomunikačním řádu (WRC-03) byla v T/R 61-01 **sloučena do jediné třídy**.\n\nPro začátečníky existuje samostatná **licence CEPT Novice** podle doporučení ECC/REC/(05)06 – to ale není třída T/R 61-01.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Ačkoliv sylabus podle doporučení CEPT nepožaduje zkoušku pro ověření znalosti telegrafie, některé země tuto znalost vyžadují. Aktuální přehled požadavků na znalost telegrafie je uveden v::",
+    "correct": "doporučení CEPT T/R 61-02",
+    "distractors": [
+      "Radiokomunikačním řádu ITU",
+      "vyhlášce č. 156/2005 Sb."
+    ],
+    "explanation": "Sylabus HAREC (T/R 61-02) telegrafii nepožaduje. Protože si některé země zkoušku z telegrafie ponechaly, je **přehled jejich požadavků** uveden v příloze doporučení CEPT **T/R 61-02** – podle oficiální odpovědi ČTÚ.\n\nPro praxi: před cestou ověřit podmínky navštívené země.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Na základě průkazu odborné způsobilosti HAREC je možno bez zkoušky získat radioamatérské oprávnění v zemích:",
+    "correct": "které přistoupily k Doporučení CEPT T/R 61-02",
+    "distractors": [
+      "které přistoupily k Doporučení CEPT T/R 61-01",
+      "všech členských zemí ITU"
+    ],
+    "explanation": "**Průkaz HAREC** (T/R 61-02) je mezinárodně uznávaný doklad o složení zkoušky. V zemích, které k **T/R 61-02** přistoupily, lze na jeho základě požádat o **národní oprávnění bez další zkoušky** – např. při dlouhodobém pobytu v zahraničí.\n\nT/R 61-01 se týká krátkodobého vysílání s licencí CEPT, nikoli získání národního oprávnění.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Na oprávnění podle předpisů Evropské konference poštovních a telekomunikačních správ (CEPT) nemusí být uvedeno:",
+    "correct": "rodné číslo držitele oprávnění",
+    "distractors": [
+      "jméno a adresa držitele",
+      "volací značka"
+    ],
+    "explanation": "Licence (oprávnění) CEPT podle T/R 61-01 musí obsahovat: prohlášení, že držitel smí vysílat podle tohoto doporučení, **jméno a adresu** držitele, **volací značku** a **platnost** (a třídu).\n\n**Rodné číslo** je český národní identifikátor – licence je mezinárodní dokument, takový údaj na ní být nemusí (a z hlediska ochrany osobních údajů ani nemá).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Doporučení T/R 61-01 se vztahuje na:",
+    "correct": "oprávnění podle předpisů Evropské konference poštovních a telekomunikačních správ (CEPT)",
+    "distractors": [
+      "průkazy odborné způsobilosti HAREC",
+      "oprávnění třídy N (NOVICE)"
+    ],
+    "explanation": "**T/R 61-01** upravuje **licenci (oprávnění) CEPT** – tedy právo krátkodobě vysílat v jiných zúčastněných zemích. Národní oprávnění třídy A je v ČR s licencí CEPT rovnocenné.\n\nPrůkazy **HAREC** upravuje T/R 61-02; začátečnické licence CEPT Novice doporučení ECC/REC/(05)06.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Na základě Doporučení T/R 61-01 držitel oprávnění podle předpisů Evropské konference poštovních a telekomunikačních správ (CEPT):",
+    "correct": "může vysílat ze země, která k tomuto doporučení přistoupila",
+    "distractors": [
+      "může vysílat z kterékoli země světa",
+      "může vysílat jen ze zemí Evropské unie"
+    ],
+    "explanation": "Licence CEPT platí **jen v zemích, které k T/R 61-01 přistoupily** (členské země CEPT i některé další). Seznam je v příloze doporučení. Jinde je nutné požádat místní úřad o povolení.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Průkaz odborné způsobilosti HAREC opravňuje:",
+    "correct": "k žádosti o vydání oprávnění k provozu stanice amatérské radiokomunikační služby v zemích, které přistoupily k Doporučení CEPT T/R 61-02",
+    "distractors": [
+      "k vysílání z kterékoli země bez dalšího povolení",
+      "k vysílání pouze na území České republiky"
+    ],
+    "explanation": "**HAREC** je doklad o odborné způsobilosti, ne povolení k vysílání. Opravňuje **požádat o vydání oprávnění** v zemích, které přistoupily k **T/R 61-02**, aniž by bylo nutné tam znovu skládat zkoušku.\n\nK samotnému vysílání je vždy potřeba **oprávnění** (licence) – v ČR od ČTÚ, v cizině od místního úřadu, nebo licence CEPT podle T/R 61-01.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Průkaz odborné způsobilosti HAREC vystaví:",
+    "correct": "povolovací orgán na základě úspěšně vykonané zkoušky",
+    "distractors": [
+      "Mezinárodní radioamatérská unie (IARU) po přihlášení",
+      "Český radioklub na základě členství"
+    ],
+    "explanation": "Průkaz HAREC vydává **národní povolovací orgán** (v ČR **ČTÚ**) po **úspěšně vykonané zkoušce** podle sylabu T/R 61-02. Jen tak může být průkaz mezinárodně uznáván – vydávající úřad ručí, že zkouška odpovídala jednotným požadavkům.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Země, ze kterých je možno vysílat v souladu s Doporučením CEPT T/R 61-01 jsou uvedeny:",
+    "correct": "v Doporučení CEPT T/R 61-01",
+    "distractors": [
+      "v Radiokomunikačním řádu ITU",
+      "na webu Mezinárodní radioamatérské unie (IARU)"
+    ],
+    "explanation": "Seznam zemí, které k **T/R 61-01** přistoupily, a prefixy, které v nich hosté používají, jsou uvedeny přímo v **přílohách doporučení T/R 61-01**. CEPT je průběžně aktualizuje (dokument je ke stažení na webu CEPT/ECC).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-predpisy-cept-016",
+    "classes": [
+      "A"
+    ],
+    "question": "Doporučení CEPT T/R 61-01 se nevztahuje na:",
+    "correct": "klubové stanice",
+    "distractors": [
+      "držitele oprávnění třídy A",
+      "krátkodobý pobyt v navštívené zemi"
+    ],
+    "explanation": "Licence CEPT je **osobní** – je vystavena na **jméno konkrétního držitele** a jeho volací značku. **Klubová stanice** má jednu značku, kterou používá více operátorů, a doporučení T/R 61-01 se na ni **nevztahuje**. Klubové stanice proto v zahraničí vysílat podle T/R 61-01 nemohou; jednotliví operátoři používají své vlastní licence.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/predpisy-cept",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-predpisy-cept-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Doporučení CEPT T/R 61-02 stanoví:",
+    "correct": "požadavky na zkoušky pro získání průkazu odborné způsobilosti k obsluze stanice amatérské radiokomunikační služby",
+    "distractors": [
+      "podmínky pro krátkodobé vysílání ze zahraničí",
+      "rozvrh kmitočtů a druhů provozu v amatérských pásmech"
+    ],
+    "explanation": "Doporučení CEPT se dělí:\n\n- **T/R 61-01** – **licence CEPT**: krátkodobé vysílání (do 3 měsíců) v jiné zemi bez další žádosti,\n- **T/R 61-02** – **HAREC** (Harmonised Amateur Radio Examination Certificate): **jednotné požadavky na zkoušku** (sylabus). Průkaz HAREC uznávají všechny země, které k doporučení přistoupily.\n\nPomůcka: **61-0⁠1 = jedu na návštěvu**, **61-0⁠2 = zkouška (HAREC)**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cept",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cept-001",
+    "syncHash": "78eb0171a5b7"
+  },
+  {
+    "id": "N-predpisy-cept-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Doporučení T/R 61-01 se vztahuje na:",
+    "correct": "oprávnění podle předpisů Evropské konference poštovních a telekomunikačních správ (CEPT)",
+    "distractors": [
+      "průkazy odborné způsobilosti HAREC",
+      "oprávnění třídy N (NOVICE)"
+    ],
+    "explanation": "**T/R 61-01** upravuje **licenci (oprávnění) CEPT** – tedy právo krátkodobě vysílat v jiných zúčastněných zemích. Národní oprávnění třídy A je v ČR s licencí CEPT rovnocenné.\n\nPrůkazy **HAREC** upravuje T/R 61-02; začátečnické licence CEPT Novice doporučení ECC/REC/(05)06.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cept",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cept-011",
+    "syncHash": "8cb86136726a"
+  },
+  {
+    "id": "N-predpisy-cept-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Země, ze kterých je možno vysílat v souladu s Doporučením CEPT T/R 61-01, jsou uvedeny:",
+    "correct": "v Doporučení CEPT T/R 61-01",
+    "distractors": [
+      "v Radiokomunikačním řádu ITU",
+      "na webu Mezinárodní radioamatérské unie (IARU)"
+    ],
+    "explanation": "Seznam zemí, které k **T/R 61-01** přistoupily, a prefixy, které v nich hosté používají, jsou uvedeny přímo v **přílohách doporučení T/R 61-01**. CEPT je průběžně aktualizuje (dokument je ke stažení na webu CEPT/ECC).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cept",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-predpisy-cept-015",
+    "syncHash": "39672d501bc4"
+  },
+  {
+    "id": "N-predpisy-cept-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Doporučení CEPT T/R 61-01 se nevztahuje na:",
+    "correct": "držitele individuálního oprávnění třídy N",
+    "distractors": [
+      "držitele oprávnění třídy A",
+      "krátkodobý pobyt v navštívené zemi"
+    ],
+    "explanation": "Doporučení **T/R 61-01** se týká jen plnohodnotné licence CEPT (v ČR **třída A**). Začátečnické (novice) licence do něj zahrnuty nejsou.\n\nPro ně existuje samostatné doporučení **ECC/REC/(05)06 – CEPT Novice Radio Amateur Licence**. Zda a za jakých podmínek může držitel třídy N vysílat v zahraničí, závisí na tom, zda jeho třída je uvedena jako rovnocenná s licencí CEPT Novice a zda navštívená země doporučení uplatňuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/predpisy-cept",
+      "number": 4
+    },
+    "status": "draft"
+  }
+]

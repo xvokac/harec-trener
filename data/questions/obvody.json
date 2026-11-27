@@ -1,0 +1,812 @@
+[
+  {
+    "id": "A-obvody-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Rezonanční kmitočet daného paralelního LC obvodu lze snížit např.:",
+    "correct": "paralelním připojením dalšího kondenzátoru ke stávajícímu",
+    "distractors": [
+      "sériovým připojením dalšího kondenzátoru ke stávajícímu",
+      "odebráním několika závitů cívky"
+    ],
+    "explanation": "Rezonanční kmitočet LC obvodu (Thomsonův vztah): **f = 1 / (2π · √(L · C))**. L i C jsou ve jmenovateli – kmitočet **klesne**, když se L nebo C **zvětší**.\n\n- Kondenzátory **paralelně** se sčítají (C = C₁ + C₂) → kapacita roste → kmitočet klesá. ✔\n- Kondenzátory **sériově** dají menší výslednou kapacitu → kmitočet by stoupl.\n- Ubráním závitů se zmenší indukčnost → kmitočet by také stoupl.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Graetzovo zapojení diod je:",
+    "correct": "dvoucestný usměrňovač",
+    "distractors": [
+      "jednocestný usměrňovač",
+      "zdvojovač napětí"
+    ],
+    "explanation": "**Graetzovo zapojení** (můstkový usměrňovač) tvoří čtyři diody zapojené do můstku. V každé půlperiodě vedou dvě protilehlé diody, takže zátěží teče proud stále stejným směrem – využijí se **obě půlvlny**, jde tedy o **dvoucestný** usměrňovač.\n\n- Jednocestný usměrňovač má jednu diodu a využije jen jednu půlvlnu.\n- Zdvojovač napětí používá diody a kondenzátory tak, aby na výstupu bylo zhruba dvojnásobné napětí – to je jiné zapojení.\n\nVýhoda Graetzova můstku: nepotřebuje transformátor s vyvedeným středem a výstup se snáz vyhlazuje (zvlnění má dvojnásobný kmitočet, 100 Hz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 2,
+      "printed": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Výsledný odpor R dvou paralelně zapojených odporů R₁ a R₂ je roven:",
+    "correct": "R = R₁·R₂ / (R₁ + R₂)",
+    "distractors": [
+      "R = R₁ + R₂",
+      "R = (R₁ + R₂) / (R₁·R₂)"
+    ],
+    "explanation": "Při **paralelním** zapojení se sčítají **vodivosti** (převrácené hodnoty odporů):\n\n1/R = 1/R₁ + 1/R₂ → po úpravě **R = R₁·R₂ / (R₁ + R₂)** („součin lomeno součtem“).\n\n- R₁ + R₂ platí pro **sériové** zapojení.\n- (R₁ + R₂) / (R₁·R₂) je převrácená hodnota – vyšla by vodivost, ne odpor (a ještě v jiných jednotkách).\n\nKontrola: výsledný paralelní odpor je vždy **menší než nejmenší** z odporů. Dva stejné odpory paralelně = polovina.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 3,
+      "printed": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Tři paralelně zapojené kondenzátory 10 nF lze nahradit jedním o kapacitě",
+    "correct": "30 nF",
+    "distractors": [
+      "3,3 nF",
+      "10 nF"
+    ],
+    "explanation": "Kondenzátory zapojené **paralelně** se chovají jako jeden kondenzátor s větší plochou desek – kapacity se **sčítají**:\n\nC = 10 + 10 + 10 = **30 nF**.\n\nPozor, u kondenzátorů je to obráceně než u odporů:\n- **paralelně** – kapacity se sčítají (jako odpory v sérii),\n- **sériově** – výsledná kapacita je menší (počítá se jako odpory paralelně); tři 10 nF v sérii by daly 3,3 nF.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 4,
+      "printed": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Výsledný odpor dvou paralelně zapojených rezistorů 2 kΩ a 3 kΩ bude:",
+    "correct": "1,2 kΩ",
+    "distractors": [
+      "5 kΩ",
+      "2,5 kΩ"
+    ],
+    "explanation": "Paralelní zapojení: **R = R₁·R₂ / (R₁ + R₂)** = (2 · 3) / (2 + 3) = 6 / 5 = **1,2 kΩ**.\n\nKontrola: výsledek musí být menší než nejmenší z odporů (2 kΩ) – to splňuje jen 1,2 kΩ.\n\n- 5 kΩ je sériové zapojení (součet).\n- 2,5 kΩ je aritmetický průměr – ten se tu neuplatní.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 5,
+      "printed": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-006",
+    "classes": [
+      "A"
+    ],
+    "question": "π filtr, působící jako dolnofrekvenční propust, sestává:",
+    "correct": "z kondenzátorů paralelně ke vstupu a výstupu filtru, propojených cívkou mezi vstupem a výstupem",
+    "distractors": [
+      "z cívek paralelně ke vstupu a výstupu filtru, propojených kondenzátorem mezi vstupem a výstupem",
+      "z jediného kondenzátoru zapojeného do série se vstupem a výstupem"
+    ],
+    "explanation": "Zapojení připomíná písmeno **π**: dvě „nožičky“ jsou **kondenzátory proti zemi** (na vstupu a výstupu), vodorovná čára nahoře je **cívka** v podélné větvi.\n\nProč to propouští nízké kmitočty:\n- cívka v cestě signálu klade s rostoucím kmitočtem větší odpor (X_L = 2π·f·L),\n- kondenzátory proti zemi s rostoucím kmitočtem odvádějí víc signálu do země (X_C klesá).\n\nVysoké kmitočty (harmonické) jsou tedy potlačeny. Proto se π-článek používá na výstupu vysílačů. Obrácené zapojení (cívky proti zemi, kondenzátor v cestě) by byla horní propust.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 6,
+      "printed": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Co se děje při přemodulování SSB signálu?",
+    "correct": "je zkreslený a zabírá větší šířku pásma",
+    "distractors": [
+      "je čistší a zabírá menší šířku pásma",
+      "je slabší, ale šířka pásma se nemění"
+    ],
+    "explanation": "**Přemodulování** = moc velký modulační signál (vysoký mikrofonní zisk, komprese). Zesilovače se dostanou do **limitace** a signál se ořízne. Ořezání je nelineární zkreslení – vznikají nové kmitočtové složky (harmonické a intermodulační produkty).\n\nVýsledek:\n- protistanice slyší **zkreslený** hlas,\n- signál se **rozšíří** do okolí („splatter“) a ruší stanice na sousedních kmitočtech.\n\nProto se mikrofonní zisk nastavuje podle ukazatele ALC – mírná výchylka je v pořádku, trvale v plné výchylce je přemodulováno.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 7,
+      "printed": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaké součástky jsou použity v jednoduchém filtračním obvodu zdroje?",
+    "correct": "kondenzátory a tlumivky",
+    "distractors": [
+      "rezistory a diody",
+      "tranzistory a transformátory"
+    ],
+    "explanation": "Za usměrňovačem je napětí **pulzující**. Filtrační obvod ho vyhladí:\n\n- **kondenzátor** (paralelně k výstupu) se v špičkách nabije a v poklesech dodává proud – vyrovnává napětí,\n- **tlumivka** (v sérii) se brání změnám proudu – tlumí zvlnění.\n\nKombinace C–L–C (π-filtr) dá velmi hladké napětí. Diody jsou součástí usměrňovače, ne filtru; tranzistory se používají ve stabilizátorech.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 8,
+      "printed": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Co způsobí kmitání oscilátoru?",
+    "correct": "kladná zpětná vazba",
+    "distractors": [
+      "záporná zpětná vazba",
+      "velký odpor v napájení"
+    ],
+    "explanation": "Oscilátor je **zesilovač**, jehož výstup je přiveden zpět na vstup **ve fázi** – to je **kladná zpětná vazba**. Pokud zesílení pokryje ztráty ve zpětné vazbě, obvod se sám rozkmitá. Kmitočet určuje rezonanční obvod (LC nebo krystal) ve zpětnovazební smyčce.\n\n**Záporná** zpětná vazba (signál vrácen v protifázi) naopak zesilovač **stabilizuje** a kmitání brání.\n\nNechtěná kladná zpětná vazba je i příčinou, proč se někdy rozkmitá zesilovač, který kmitat nemá (např. vazbou přes napájení).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 9,
+      "printed": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Záznějový oscilátor (BFO) slouží:",
+    "correct": "k detekci SSB a CW signálů pomocí poměrového detektoru",
+    "distractors": [
+      "k ladění vstupního obvodu přijímače",
+      "k potlačení zrcadlového kmitočtu"
+    ],
+    "explanation": "**BFO** (Beat Frequency Oscillator) dodá do detektoru chybějící nosnou:\n\n- **CW** signál je jen nemodulovaná nosná – bez BFO by byl neslyšitelný. Smíšením s BFO vznikne slyšitelný **zázněj** (tón např. 700 Hz).\n- **SSB** nemá nosnou – BFO ji „vrátí“ a z postranního pásma se znovu stane srozumitelná řeč.\n\nPoznámka: ČTÚ v odpovědi uvádí *poměrový detektor*. V praxi se BFO používá se **směšovacím (produktovým) detektorem**; poměrový detektor je obvod pro demodulaci FM. U zkoušky ale vyberte oficiální odpověď.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 10,
+      "printed": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Proč se usměrňovací diody u zdrojů překlenují paralelně zapojeným kondenzátorem a odporem?",
+    "correct": "k vyhlazení poklesů napětí a ochraně před náhlými špičkami napětí",
+    "distractors": [
+      "ke zvýšení výstupního napětí zdroje",
+      "k potlačení rušení z antény vysílače"
+    ],
+    "explanation": "Při vypínání a přepínání diod vznikají rychlé **napěťové špičky** (diody se nezavírají okamžitě, transformátor má indukčnost). Tyto špičky mohou diodu prorazit a navíc ruší (vf rušení „bručí“ v přijímači).\n\n- **Kondenzátor** paralelně k diodě špičky pohltí a zpomalí strmé hrany.\n- **Odpor** omezí proud a u diod zapojených v sérii zajistí rovnoměrné rozdělení závěrného napětí.\n\nVýstupní napětí tím nezvětšíme – určuje ho transformátor a typ usměrňovače.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 11,
+      "printed": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Ke stabilizaci napětí nízkonapěťových zdrojů slouží:",
+    "correct": "Zenerovy diody",
+    "distractors": [
+      "germaniové diody",
+      "elektrolytické kondenzátory"
+    ],
+    "explanation": "**Zenerova dioda** v závěrném směru drží na sobě téměř stálé napětí (Zenerovo napětí), i když se mění proud. S předřadným odporem tak tvoří nejjednodušší **stabilizátor napětí**.\n\nDnes se častěji používají integrované stabilizátory (např. řada 78xx), ale i ty mají uvnitř jako referenci Zenerovu diodu.\n\n- Germaniové diody se používají jako detektory (nízké prahové napětí), ne ke stabilizaci.\n- Elektrolytické kondenzátory napětí **vyhlazují** (filtrují), ale nestabilizují – při změně zátěže nebo sítě napětí kolísá.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 12,
+      "printed": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Impedance ideálního sériového laděného obvodu na rezonančním kmitočtu je:",
+    "correct": "0 Ω",
+    "distractors": [
+      "∞",
+      "50 Ω"
+    ],
+    "explanation": "V **sériovém** LC obvodu se na rezonančním kmitočtu reaktance cívky a kondenzátoru **navzájem vyruší** (X_L = X_C, opačná znaménka). Ideální obvod (bez ztrát) má tedy impedanci **0 Ω** – chová se jako zkrat a propouští právě ten jeden kmitočet.\n\nReálný obvod má impedanci rovnou ztrátovému odporu (odpor drátu cívky apod.), tedy malou, ale nenulovou.\n\nOpačně se chová **paralelní** obvod – na rezonanci má impedanci nekonečnou (ideální případ). Pomůcka: **sériový = zkrat, paralelní = rozpojeno**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 13,
+      "printed": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Impedance paralelního laděného obvodu na rezonančním kmitočtu je:",
+    "correct": "∞",
+    "distractors": [
+      "0 Ω",
+      "50 Ω"
+    ],
+    "explanation": "V **paralelním** LC obvodu si na rezonanci cívka a kondenzátor předávají energii mezi sebou a ze zdroje teče (ideálně) nulový proud. Obvod se tedy chová jako **nekonečně velká impedance** – jako rozpojený obvod.\n\nReálně je impedance velká, ale konečná (dána ztrátami, tedy jakostí Q).\n\nVyužití: paralelní obvod v laděném zesilovači nebo v oscilátoru – na rezonanci je na něm největší napětí. Sériový obvod je naopak na rezonanci zkrat (0 Ω). Pomůcka: **sériový = zkrat, paralelní = rozpojeno**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 14,
+      "printed": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-obvody-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Princip PLL syntetizátoru je založen na:",
+    "correct": "neustálém porovnávání fáze oscilátoru s fází referenčního oscilátoru řízeného krystalem",
+    "distractors": [
+      "přímém zesílení signálu krystalového oscilátoru",
+      "násobení kmitočtu krystalu stálým koeficientem bez zpětné vazby"
+    ],
+    "explanation": "**PLL** (Phase Locked Loop, fázový závěs) je smyčka zpětné vazby:\n\n1. **VCO** (napětím řízený oscilátor) kmitá na požadovaném kmitočtu,\n2. jeho kmitočet se vydělí děličem,\n3. **fázový detektor** ho porovná s referenčním kmitočtem **z krystalu**,\n4. chybové napětí přeladí VCO tak, aby rozdíl zmizel.\n\nVýsledkem je kmitočet stabilní jako krystal, ale laditelný v krocích – změnou dělicího poměru. Takto se ladí většina moderních transceiverů a ručních stanic.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/obvody",
+      "number": 15,
+      "printed": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-obvody-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Jaké součástky jsou použity v jednoduchém filtračním obvodu zdroje?",
+    "correct": "kondenzátory a tlumivky",
+    "distractors": [
+      "rezistory a diody",
+      "tranzistory a transformátory"
+    ],
+    "explanation": "Za usměrňovačem je napětí **pulzující**. Filtrační obvod ho vyhladí:\n\n- **kondenzátor** (paralelně k výstupu) se v špičkách nabije a v poklesech dodává proud – vyrovnává napětí,\n- **tlumivka** (v sérii) se brání změnám proudu – tlumí zvlnění.\n\nKombinace C–L–C (π-filtr) dá velmi hladké napětí. Diody jsou součástí usměrňovače, ne filtru; tranzistory se používají ve stabilizátorech.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-obvody-008",
+    "syncHash": "99d72d08eb65"
+  },
+  {
+    "id": "N-obvody-002",
+    "classes": [
+      "N"
+    ],
+    "question": "K stabilizaci napětí nízkonapěťových zdrojů slouží:",
+    "correct": "Zenerovy diody",
+    "distractors": [
+      "germaniové diody",
+      "elektrolytické kondenzátory"
+    ],
+    "explanation": "**Zenerova dioda** v závěrném směru drží na sobě téměř stálé napětí (Zenerovo napětí), i když se mění proud. S předřadným odporem tak tvoří nejjednodušší **stabilizátor napětí**.\n\nDnes se častěji používají integrované stabilizátory (např. řada 78xx), ale i ty mají uvnitř jako referenci Zenerovu diodu.\n\n- Germaniové diody se používají jako detektory (nízké prahové napětí), ne ke stabilizaci.\n- Elektrolytické kondenzátory napětí **vyhlazují** (filtrují), ale nestabilizují – při změně zátěže nebo sítě napětí kolísá.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-obvody-012",
+    "syncHash": "822990e8f279"
+  },
+  {
+    "id": "N-obvody-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Záznějový oscilátor slouží:",
+    "correct": "k detekci SSB a CW signálů pomocí poměrového detektoru",
+    "distractors": [
+      "k ladění vstupního obvodu přijímače",
+      "k potlačení zrcadlového kmitočtu"
+    ],
+    "explanation": "**BFO** (Beat Frequency Oscillator) dodá do detektoru chybějící nosnou:\n\n- **CW** signál je jen nemodulovaná nosná – bez BFO by byl neslyšitelný. Smíšením s BFO vznikne slyšitelný **zázněj** (tón např. 700 Hz).\n- **SSB** nemá nosnou – BFO ji „vrátí“ a z postranního pásma se znovu stane srozumitelná řeč.\n\nPoznámka: ČTÚ v odpovědi uvádí *poměrový detektor*. V praxi se BFO používá se **směšovacím (produktovým) detektorem**; poměrový detektor je obvod pro demodulaci FM. U zkoušky ale vyberte oficiální odpověď.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-obvody-010",
+    "syncHash": "e06dc9ca13e2"
+  },
+  {
+    "id": "N-obvody-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Impedance ideálního paralelního laděného obvodu na rezonančním kmitočtu je:",
+    "correct": "∞",
+    "distractors": [
+      "0 Ω",
+      "50 Ω"
+    ],
+    "explanation": "V **paralelním** LC obvodu si na rezonanci cívka a kondenzátor předávají energii mezi sebou a ze zdroje teče (ideálně) nulový proud. Obvod se tedy chová jako **nekonečně velká impedance** – jako rozpojený obvod.\n\nReálně je impedance velká, ale konečná (dána ztrátami, tedy jakostí Q).\n\nVyužití: paralelní obvod v laděném zesilovači nebo v oscilátoru – na rezonanci je na něm největší napětí. Sériový obvod je naopak na rezonanci zkrat (0 Ω). Pomůcka: **sériový = zkrat, paralelní = rozpojeno**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-obvody-014",
+    "syncHash": "5a94ed5113f6"
+  },
+  {
+    "id": "N-obvody-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Impedance ideálního sériového laděného obvodu na rezonančním kmitočtu je:",
+    "correct": "0 Ω",
+    "distractors": [
+      "∞",
+      "50 Ω"
+    ],
+    "explanation": "V **sériovém** LC obvodu se na rezonančním kmitočtu reaktance cívky a kondenzátoru **navzájem vyruší** (X_L = X_C, opačná znaménka). Ideální obvod (bez ztrát) má tedy impedanci **0 Ω** – chová se jako zkrat a propouští právě ten jeden kmitočet.\n\nReálný obvod má impedanci rovnou ztrátovému odporu (odpor drátu cívky apod.), tedy malou, ale nenulovou.\n\nOpačně se chová **paralelní** obvod – na rezonanci má impedanci nekonečnou (ideální případ). Pomůcka: **sériový = zkrat, paralelní = rozpojeno**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-obvody-013",
+    "syncHash": "b25d10878078"
+  },
+  {
+    "id": "N-obvody-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Ovládací prvek transceiveru označený „RIT“ umožňuje:",
+    "correct": "jemné rozladění kmitočtu přijímače od kmitočtu vysílače",
+    "distractors": [
+      "jemné doladění kmitočtu vysílače při stálém kmitočtu přijímače",
+      "zapnutí útlumového článku na vstupu přijímače"
+    ],
+    "explanation": "**RIT** = Receiver Incremental Tuning. Posune jen **přijímací** kmitočet o malou hodnotu (typicky ±1 až ±10 kHz), vysílací kmitočet zůstává.\n\nPoužití: protistanice vysílá kousek vedle vašeho kmitočtu nebo „ujíždí“ – doladíte si ji pomocí RIT, aniž byste sami změnili kmitočet, na kterém vysíláte (a na kterém vás volají ostatní).\n\nOpačnou funkci – posun jen vysílače – má **XIT**. Útlumový článek se označuje **ATT**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 6
+    },
+    "status": "draft",
+    "sameAs": "A-prijimace-001",
+    "syncHash": "50b7ebc41013"
+  },
+  {
+    "id": "N-obvody-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Lineární výkonový zesilovač nepracuje ve třídě:",
+    "correct": "C",
+    "distractors": [
+      "A",
+      "AB"
+    ],
+    "explanation": "Třídy zesilovačů se liší tím, jakou část periody vstupního signálu tranzistor (elektronka) vede:\n\n- **A** – vede po celou periodu: nejlineárnější, ale nejmenší účinnost (do ~25–50 %),\n- **AB** – vede o něco déle než půl periody: dobrý kompromis, nejčastější u SSB koncových stupňů,\n- **B** – vede přesně půl periody (v dvojčinném zapojení),\n- **C** – vede **méně než půl periody**: vysoká účinnost (~70 %+), ale silně **zkresluje** – výstup je jen sled impulzů.\n\n**Lineární** zesilovač (potřebný pro SSB a AM, kde se zachovává obálka) proto ve třídě C pracovat nemůže. Třída C se hodí jen pro CW a FM, kde na amplitudě nezáleží.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-obvody-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Který stupeň přijímače vytváří nízkofrekvenční signál?",
+    "correct": "detektor",
+    "distractors": [
+      "směšovač",
+      "mezifrekvenční zesilovač"
+    ],
+    "explanation": "Nízkofrekvenční (zvukový) signál získáme z modulovaného vf/mf signálu **demodulací** – a to je úkol **detektoru** (demodulátoru).\n\nPořadí stupňů superhetu: vstupní obvody → vf zesilovač → **směšovač** (vytvoří mezifrekvenci) → **mf zesilovač** (zesílí mezifrekvenci) → **detektor** (vytvoří nf signál) → nf zesilovač → reproduktor.\n\nTypy detektorů: diodový (AM), směšovací/produktový s BFO (SSB, CW), kmitočtový/poměrový (FM).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-obvody-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Pro příjem SSB a CW signálů lze použít:",
+    "correct": "přímosměšující přijímač",
+    "distractors": [
+      "superhet bez záznějového oscilátoru",
+      "jednoduchý diodový (krystalkový) přijímač"
+    ],
+    "explanation": "SSB i CW potřebují k demodulaci **pomocný oscilátor**, který dodá chybějící nosnou (u CW vytvoří slyšitelný zázněj).\n\n**Přímosměšující přijímač** (direct conversion) směšuje signál s místním oscilátorem naladěným těsně vedle přijímaného kmitočtu a výsledkem je rovnou nízkofrekvenční signál. Místní oscilátor tu plní funkci BFO – proto SSB i CW přijímá.\n\nSuperhet **bez BFO** ani jednoduchý diodový přijímač to neumí – zvládnou jen AM.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-obvody-010",
+    "classes": [
+      "N"
+    ],
+    "question": "S-metr slouží:",
+    "correct": "k určování síly přijímaných signálů",
+    "distractors": [
+      "k měření stojatých vln na anténním napáječi",
+      "k měření kmitočtu přijímaného signálu"
+    ],
+    "explanation": "**S-metr** ukazuje sílu přijímaného signálu ve stupních **S1 až S9**, nad tím v dB (např. S9 + 20 dB). Je to údaj, který se předává v reportu RST (písmeno S = strength).\n\nPodle doporučení IARU odpovídá na KV **S9 = 50 µV** na vstupu 50 Ω a jeden stupeň S = **6 dB** (dvojnásobek napětí). U většiny přístrojů je ale cejchování jen přibližné.\n\nStojaté vlny měří **PSV-metr (SWR-metr)**, kmitočet čítač nebo stupnice.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 10
+    },
+    "status": "draft",
+    "sameAs": "A-prijimace-007",
+    "syncHash": "89e4f06bb97d"
+  },
+  {
+    "id": "N-obvody-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Pro příjem SSB a CW signálů nelze použít:",
+    "correct": "superhet bez záznějového oscilátoru",
+    "distractors": [
+      "superhet se záznějovým oscilátorem",
+      "přijímač s přímým směšováním"
+    ],
+    "explanation": "**SSB** nemá nosnou a **CW** je nemodulovaná nosná. K demodulaci obou je potřeba přidat v přijímači pomocný kmitočet – **záznějový oscilátor (BFO)** – a signál s ním smíchat.\n\nSuperhet **bez BFO** (např. obyčejný AM rozhlasový přijímač s diodovým detektorem) dá u CW jen šum a u SSB nesrozumitelné „kačení“.\n\nPřijímač s **přímým směšováním** naopak SSB i CW přijímat umí – místní oscilátor tam přímo plní funkci BFO.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 11
+    },
+    "status": "draft",
+    "sameAs": "A-prijimace-003",
+    "syncHash": "e2e1d4fc7421"
+  },
+  {
+    "id": "N-obvody-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Umlčovač šumu (squelch) slouží:",
+    "correct": "k uzavření výstupu nf zesilovače, pokud přijímač nepřijímá užitečný signál",
+    "distractors": [
+      "k potlačení atmosférických poruch v přijímaném signálu",
+      "k automatickému řízení zesílení podle síly signálu"
+    ],
+    "explanation": "**Squelch** (umlčovač) hlídá, zda je na kmitočtu signál. Když není, **vypne nf výstup**, takže z reproduktoru nešumí. Jakmile přijde signál silnější než nastavená úroveň, nf se otevře.\n\nPoužívá se hlavně u **FM** (převáděče, ruční stanice), kde je šum bez signálu velmi hlasitý a nepříjemný.\n\n- Automatické řízení zesílení je **AGC/AVC**.\n- Impulzní rušení (jiskření, atmosférické poruchy) tlumí **noise blanker** (NB) nebo potlačovač šumu (NR).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 12
+    },
+    "status": "draft",
+    "sameAs": "A-prijimace-013",
+    "syncHash": "68bd5730863c"
+  },
+  {
+    "id": "N-obvody-013",
+    "classes": [
+      "N"
+    ],
+    "question": "Který stupeň u superhetu z přijímaného signálu a místního oscilátoru vytváří mezifrekvenční signál?",
+    "correct": "směšovač",
+    "distractors": [
+      "detektor",
+      "mezifrekvenční zesilovač"
+    ],
+    "explanation": "**Směšovač** je nelineární obvod. Když do něj přivedeme přijímaný signál (f_s) a signál místního oscilátoru (f_o), na výstupu vzniknou mimo jiné jejich **součet a rozdíl**. Filtr za směšovačem vybere rozdíl – **mezifrekvenci**, která je pro každý přijímaný kmitočet stejná.\n\nPořadí stupňů superhetu: vstupní obvody → vf zesilovač → **směšovač** (+ oscilátor) → mf filtr a **mf zesilovač** → **detektor** → nf zesilovač.\n\nDetektor až z mezifrekvence získá nízkofrekvenční (zvukový) signál.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 13
+    },
+    "status": "draft",
+    "sameAs": "A-prijimace-005",
+    "syncHash": "101afc011d9d"
+  },
+  {
+    "id": "N-obvody-014",
+    "classes": [
+      "N"
+    ],
+    "question": "Mezifrekvenční zesilovač zesiluje:",
+    "correct": "signály převedené na pevný mezifrekvenční kmitočet",
+    "distractors": [
+      "signály na přijímaném kmitočtu před směšovačem",
+      "nízkofrekvenční signály za detektorem"
+    ],
+    "explanation": "V superhetu se každý přijímaný kmitočet směšovačem převede na **jeden pevný kmitočet – mezifrekvenci** (např. 455 kHz, 9 MHz). Mf zesilovač proto může být naladěn natrvalo a mít kvalitní filtry a velké zesílení – to je hlavní výhoda superhetu.\n\nPořadí: vf zesilovač (přijímaný kmitočet) → směšovač → **mf zesilovač** (pevný kmitočet) → detektor → nf zesilovač (zvuk).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 14
+    },
+    "status": "draft",
+    "sameAs": "A-prijimace-014",
+    "syncHash": "fe82c174c82c"
+  },
+  {
+    "id": "N-obvody-015",
+    "classes": [
+      "N"
+    ],
+    "question": "Selektivita přijímače je:",
+    "correct": "schopnost vzájemně rozlišit různé signály",
+    "distractors": [
+      "schopnost zachytit co nejslabší signál",
+      "schopnost potlačit šum vlastních obvodů"
+    ],
+    "explanation": "**Selektivita** = schopnost vybrat žádaný signál a potlačit signály na **sousedních kmitočtech**. Určují ji hlavně **mezifrekvenční filtry** (krystalové, digitální v SDR).\n\nVolba šíře filtru podle provozu: CW kolem 500 Hz, SSB asi 2,4–2,7 kHz, AM 6 kHz. Užší filtr = lepší oddělení stanic, ale příliš úzký zhorší srozumitelnost.\n\n- Schopnost zachytit slabý signál je **citlivost**.\n- Vlastní šum popisuje **šumové číslo**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 15
+    },
+    "status": "draft",
+    "sameAs": "A-prijimace-012",
+    "syncHash": "0c1bcc3ec134"
+  },
+  {
+    "id": "N-obvody-016",
+    "classes": [
+      "N"
+    ],
+    "question": "Oscilátor vysílače by měl:",
+    "correct": "mít pokud možno maximální stabilitu kmitočtu",
+    "distractors": [
+      "mít co největší výstupní výkon",
+      "co nejrychleji měnit kmitočet podle modulace"
+    ],
+    "explanation": "Oscilátor určuje kmitočet, na kterém vysíláte. Pokud „ujíždí“ (teplotou, změnou napětí, zatížením), protistanice vás ztrácí, SSB signál zní nepřirozeně a můžete se dostat i **mimo pásmo**. Proto je hlavním požadavkem **stabilita kmitočtu**.\n\nDosahuje se jí krystalem (TCXO, OCXO), syntezátorem PLL/DDS řízeným krystalem, stabilizovaným napájením a oddělovacím stupněm za oscilátorem.\n\nVýkon oscilátor nemusí mít velký – zesilují ho další stupně. Kmitočet podle modulace se mění jen u FM, a to záměrně v modulátoru.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 16
+    },
+    "status": "draft",
+    "sameAs": "A-vysilace-001",
+    "syncHash": "cdd04b34fb1a"
+  },
+  {
+    "id": "N-obvody-017",
+    "classes": [
+      "N"
+    ],
+    "question": "Modulace SSB je odvozena z amplitudové modulace, ve které je:",
+    "correct": "potlačen nosný kmitočet a jedno z postranních pásem",
+    "distractors": [
+      "potlačena obě postranní pásma a ponechán nosný kmitočet",
+      "ponechána obě postranní pásma a zvýšen nosný kmitočet"
+    ],
+    "explanation": "AM signál = **nosná + horní postranní pásmo + dolní postranní pásmo**. Informaci nesou postranní pásma (obě stejnou), nosná žádnou.\n\nSSB odstraní všechno nadbytečné: **potlačí nosnou** a **jedno z postranních pásem**. Výhody:\n- poloviční šíře pásma (asi 2,7 kHz místo 6 kHz),\n- veškerý výkon jde do užitečného signálu – SSB je při stejném výkonu výrazně „silnější“ než AM.\n\nNa KV se pod 10 MHz používá dolní postranní pásmo (**LSB**), nad 10 MHz horní (**USB**).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 17
+    },
+    "status": "draft",
+    "sameAs": "A-vysilace-003",
+    "syncHash": "03f80fb3ee01"
+  },
+  {
+    "id": "N-obvody-018",
+    "classes": [
+      "N"
+    ],
+    "question": "Modulace SSB je odvozena od:",
+    "correct": "amplitudové modulace",
+    "distractors": [
+      "kmitočtové modulace",
+      "fázové modulace"
+    ],
+    "explanation": "**SSB** (Single Side Band, jednopásmová modulace) vzniká z **AM**: AM signál obsahuje nosnou a dvě shodná postranní pásma. Nosná se potlačí a jedno postranní pásmo odfiltruje – zůstane jen jedno postranní pásmo (USB nebo LSB).\n\nProto je SSB amplitudový druh modulace: síla vysílaného signálu sleduje hlasitost řeči a v pauzách vysílač nevysílá téměř nic.\n\nFM a PM mění kmitočet/fázi nosné – z nich se SSB neodvozuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 18
+    },
+    "status": "draft",
+    "sameAs": "A-vysilace-002",
+    "syncHash": "c2f393b10dd0"
+  },
+  {
+    "id": "N-obvody-019",
+    "classes": [
+      "N"
+    ],
+    "question": "Nejčastějšími příčinami obsahu síťového brumu ve vysílaném signálu jsou:",
+    "correct": "nedostatečně vyhlazené napájecí napětí, nebo poškozená mikrofonní šňůra",
+    "distractors": [
+      "příliš velký výstupní výkon vysílače",
+      "špatně nastavený kmitočet oscilátoru"
+    ],
+    "explanation": "**Brum** je hluboký tón 50 Hz (nebo 100 Hz po dvoucestném usměrnění) ze sítě, který se přimíchá do modulace.\n\nNejčastější příčiny:\n- **nedostatečně vyhlazené napájení** – vysloužilé filtrační kondenzátory ve zdroji, zdroj přetížený při špičkách vysílání,\n- **mikrofonní šňůra** – přerušené stínění nebo zemní vodič; mikrofonní vstup je velmi citlivý a nastydne na něj brum ze sítě,\n- zemní smyčky mezi zařízeními (počítač, zdroj, transceiver).\n\nVýkon ani kmitočet oscilátoru brum nezpůsobují.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 19
+    },
+    "status": "draft",
+    "sameAs": "A-vysilace-005",
+    "syncHash": "abbdcfb815c5"
+  },
+  {
+    "id": "N-obvody-020",
+    "classes": [
+      "N"
+    ],
+    "question": "Pokud mi protistanice sdělí, že můj signál má malý zdvih, znamená to že:",
+    "correct": "výkon je dostatečný ale modulace slabá",
+    "distractors": [
+      "výkon vysílače je příliš malý",
+      "vysílám mimo nastavený kmitočet"
+    ],
+    "explanation": "**Zdvih** (deviace) je pojem z kmitočtové modulace (**FM**): o kolik se okamžitý kmitočet nosné odchyluje podle modulačního signálu. Velikost zdvihu je úměrná **hlasitosti (amplitudě) modulace** – tedy jak silně mluvím do mikrofonu a jak je nastaven mikrofonní zisk.\n\nS výkonem vysílače zdvih nesouvisí: slabý signál se projeví šumem, ne „tichou“ modulací. Malý zdvih = protistanice mě slyší čistě, ale potichu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 20
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-012",
+    "syncHash": "61c38393a060"
+  },
+  {
+    "id": "N-obvody-021",
+    "classes": [
+      "N"
+    ],
+    "question": "Potlačení nosné vlny u SSB vysílače uskutečňujeme pomocí:",
+    "correct": "vyváženého modulátoru",
+    "distractors": [
+      "pásmové propusti za koncovým stupněm",
+      "zvýšení mikrofonního zisku"
+    ],
+    "explanation": "**Vyvážený (balanční) modulátor** je směšovač zapojený tak, aby se nosná na jeho výstupu **sama vyrušila** – dvě poloviny obvodu ji dodávají v protifázi. Na výstupu zůstanou jen obě postranní pásma (DSB signál).\n\nNásleduje krystalový filtr, který odřízne nežádoucí postranní pásmo – a vznikne SSB.\n\nNosnou nelze potlačit pásmovou propustí za koncovým stupněm – leží jen asi 1,5 kHz od užitečného signálu, mnohem blíž, než takový filtr dokáže rozlišit.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 21
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-obvody-022",
+    "classes": [
+      "N"
+    ],
+    "question": "Nezbytnou částí telegrafního vysílače je obvod:",
+    "correct": "oscilátoru",
+    "distractors": [
+      "balančního modulátoru",
+      "kmitočtového demodulátoru"
+    ],
+    "explanation": "Telegrafní (CW) signál je **nemodulovaná nosná**, kterou klíčujeme – zapínáme a vypínáme v rytmu značek Morseovy abecedy. Nosnou vytváří **oscilátor**, takže bez něj vysílač nemůže fungovat. Nejjednodušší CW vysílač tvoří oscilátor, klíč a případně zesilovač.\n\n- Balanční modulátor je potřeba pro **SSB** (potlačení nosné).\n- Demodulátor patří do přijímače, ne do vysílače.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 22
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-obvody-023",
+    "classes": [
+      "N"
+    ],
+    "question": "Kdy dodá vysílač nejvíce energie do zátěže (antény)?",
+    "correct": "je-li výstupní impedance vysílače rovna impedanci zátěže",
+    "distractors": [
+      "je-li impedance zátěže co největší",
+      "je-li impedance zátěže co nejmenší"
+    ],
+    "explanation": "Platí **věta o přizpůsobení**: zdroj předá do zátěže největší výkon, když se impedance zátěže **rovná** výstupní impedanci zdroje (u vysílačů typicky **50 Ω**).\n\n- Při příliš velké zátěži teče malý proud – výkon je malý.\n- Při příliš malé zátěži je malé napětí – výkon je také malý, a koncový stupeň se přetěžuje proudem.\n\nNepřizpůsobení se projeví **stojatými vlnami** (PSV > 1). Řeší se anténním tunerem nebo úpravou antény. Moderní transceivery při vysokém PSV samy snižují výkon, aby se ochránily.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/obvody",
+      "number": 23
+    },
+    "status": "draft",
+    "sameAs": "A-vysilace-010",
+    "syncHash": "a96b8f7e1e4f"
+  }
+]

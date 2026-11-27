@@ -1,0 +1,954 @@
+[
+  {
+    "id": "A-provozni-dovednosti-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na USA?",
+    "correct": "cca 315°",
+    "distractors": [
+      "cca 225°",
+      "cca 45°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do středu USA (Kansas) vychází asi 312°, na Los Angeles 322°, na New York 298°**.\n\nOrtodroma do USA vede přes Atlantik, jižní Grónsko a Kanadu – proto **severozápad**, ne přímo na západ, jak by se zdálo na běžné mapě.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na Austrálii?",
+    "correct": "cca 85°",
+    "distractors": [
+      "cca 175°",
+      "cca 265°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do středu Austrálie vychází asi 85° (Sydney 79°, Perth 104°)**.\n\nKrátká cesta vede **na východ** přes Asii. Dlouhá cesta (long path) je opačným směrem, cca 265°.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na Japonsko?",
+    "correct": "cca 45°",
+    "distractors": [
+      "cca 90°",
+      "cca 135°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do Tokia vychází asi 42°**.\n\nKrátká cesta vede **na severovýchod** přes Rusko a Sibiř.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na Karibskou oblast?",
+    "correct": "cca 280°",
+    "distractors": [
+      "cca 315°",
+      "cca 225°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do Karibiku vychází asi 275° (Portoriko) až 283° (Jamajka)**.\n\nKaribik je tedy prakticky **na západ**.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-005",
+    "classes": [
+      "A"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na Jihoafrickou republiku?",
+    "correct": "cca 175°",
+    "distractors": [
+      "cca 135°",
+      "cca 225°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do Johannesburgu vychází asi 168°, do Kapského Města 177°**.\n\nJižní Afrika leží téměř přesně **na jih** – Afrika je s Evropou „pod sebou“.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-006",
+    "classes": [
+      "A"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na Havaj?",
+    "correct": "cca 355°",
+    "distractors": [
+      "cca 270°",
+      "cca 85°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do Honolulu vychází asi 352°**.\n\nHavaj je z Prahy téměř **na sever** – ortodroma vede přes severní pól a Aljašku. Tuhle otázku si zapamatujte jako příklad, kde běžná mapa zcela klame (na ní je Havaj „na západě“).\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na Argentinu?",
+    "correct": "cca 240°",
+    "distractors": [
+      "cca 315°",
+      "cca 175°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do Buenos Aires vychází asi 235°**.\n\nArgentina je **na jihozápad** přes Atlantik.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Tísňové volání pro CW provoz je:",
+    "correct": "SOS",
+    "distractors": [
+      "MAYDAY",
+      "CQD"
+    ],
+    "explanation": "Mezinárodní tísňový signál v telegrafii je **SOS** (· · · – – – · · ·), vysílaný jako jeden znak bez mezer. Neznamená „save our souls“ – byl zvolen, protože je snadno rozpoznatelný.\n\nV telefonii (fonii) se používá **MAYDAY** (z francouzského *m'aidez* – pomozte mi), třikrát opakované. CQD je historický tísňový signál, který SOS nahradil v roce 1908.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Tísňové volání pro FONE provoz je:",
+    "correct": "MAYDAY",
+    "distractors": [
+      "SOS",
+      "PAN PAN"
+    ],
+    "explanation": "Tísňové volání ve **fonii** je **MAYDAY** (třikrát: „MAYDAY MAYDAY MAYDAY“), z francouzského *m'aidez* – pomozte mi. Používá se při bezprostředním ohrožení života.\n\n- **SOS** je tísňový signál v **telegrafii**.\n- **PAN PAN** je pilnostní signál – naléhavá situace, ale bez bezprostředního ohrožení života.\n\nTísňové volání má přednost před veškerým provozem – je třeba okamžitě přestat vysílat a poslouchat.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Volací značka FK/DL1YD/p znamená:",
+    "correct": "DL1YD vysílá v rámci oprávnění podle předpisů Evropské konference poštovních a telekomunikačních správ (CEPT) z Nové Kaledonie",
+    "distractors": [
+      "FK vysílá v rámci oprávnění CEPT z Německa",
+      "DL1YD vysílá z Francie jako přechodné stanoviště"
+    ],
+    "explanation": "Volací značka v cizině podle T/R 61-01: **prefix navštívené země / vlastní značka / případně doplněk**.\n\n- **FK** = prefix **Nové Kaledonie** (francouzské zámořské území v Tichomoří),\n- **DL1YD** = značka německého radioamatéra (DL = Německo),\n- **/p** = přechodné pevné stanoviště.\n\nTedy: německý operátor DL1YD vysílá s licencí CEPT z Nové Kaledonie.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-011",
+    "classes": [
+      "A"
+    ],
+    "question": "„10 DWN“ znamená",
+    "correct": "přeladit se o 10 kHz dolů",
+    "distractors": [
+      "přeladit se o 10 kHz nahoru",
+      "snížit výkon o 10 dB"
+    ],
+    "explanation": "**DWN** = *down* (dolů). „10 DWN“ znamená, že se spojení přesune (nebo stanice poslouchá) o **10 kHz níže**. Opak je **UP** (nahoru).\n\nPoužívá se ke uvolnění volacího kmitočtu nebo při split provozu DX stanic.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-012",
+    "classes": [
+      "A"
+    ],
+    "question": "stanicemi předávaný report (RST) znamená:",
+    "correct": "čitelnost, sílu signálu a tón",
+    "distractors": [
+      "rychlost, sílu signálu a typ antény",
+      "čitelnost, směr a vzdálenost"
+    ],
+    "explanation": "**RST** je systém reportů:\n\n- **R** (readability) – **čitelnost**, 1–5 (5 = dokonale čitelné),\n- **S** (strength) – **síla signálu**, 1–9 (9 = velmi silný),\n- **T** (tone) – **tón**, 1–9, jen v telegrafii (9 = čistý tón).\n\nVe fonii se předávají jen dvě číslice (např. „59“), v telegrafii tři („599“).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Při ladění po pásmu zaslechnu „QRL“. Znamená to:",
+    "correct": "před voláním všeobecné výzvy se stanice dotazuje, je-li tento kmitočet volný",
+    "distractors": [
+      "stanice ukončuje vysílání a vypíná zařízení",
+      "stanice žádá o snížení výkonu"
+    ],
+    "explanation": "**QRL?** = „Je tento kmitočet obsazen?“ Před voláním výzvy (CQ) by se mělo vždy ověřit, že kmitočet není používán – i když na něm nic neslyšíme, může tam probíhat spojení, ze kterého slyšíme jen jednu stranu.\n\nPostup: poslouchat, pak vyslat „QRL?“ (fonie: „Is this frequency in use?“) a chvíli počkat. Pokud nikdo neodpoví, lze volat CQ. Odpověď „QRL“ (nebo „YES“) znamená, že kmitočet je obsazen.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Při ladění po pásmu zaslechnu volání „CQ DX“. Znamená to:",
+    "correct": "stanice chce navázat spojení se vzdálenou stanicí (na KV mimo vlastní kontinent)",
+    "distractors": [
+      "stanice volá pouze stanice ze stejné země",
+      "stanice žádá o pomoc v tísni"
+    ],
+    "explanation": "**CQ** = všeobecná výzva (volám kohokoli), **DX** = dálkové spojení. „CQ DX“ znamená, že stanice chce navázat spojení se **vzdálenou stanicí** – na KV obvykle **mimo vlastní kontinent**, na VKV se za DX považují stovky km.\n\nEvropské stanice by na „CQ DX“ evropské stanice neměly odpovídat.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Při ladění po pásmu zaslechnu volání „CQ SA“. Znamená to:",
+    "correct": "stanice chce navázat spojení se stanicí z jižní Ameriky",
+    "distractors": [
+      "stanice chce navázat spojení se stanicí z Jihoafrické republiky",
+      "stanice chce navázat spojení se stanicí z Asie"
+    ],
+    "explanation": "Za CQ se může přidat **zkratka kontinentu**, se kterým chce stanice pracovat:\n\n- **EU** Evropa, **AF** Afrika, **AS** Asie, **NA** Severní Amerika, **SA** **Jižní Amerika**, **OC** Oceánie, **AN** Antarktida.\n\n„CQ SA“ tedy volá stanice z Jižní Ameriky. Jihoafrická republika by byla AF (Afrika).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-016",
+    "classes": [
+      "A"
+    ],
+    "question": "Při ladění po pásmu zaslechnu volání „CQ CQ DE TU5BB PSE UP 5 K“. Znamená to:",
+    "correct": "stanice z Pobřeží Slonoviny volá všeobecnou výzvu a chce být volána o 5 kHz výše",
+    "distractors": [
+      "stanice z Tuniska volá všeobecnou výzvu a chce být volána o 5 kHz níže",
+      "stanice z Pobřeží Slonoviny ukončuje spojení a ladí se o 5 kHz výše"
+    ],
+    "explanation": "Rozbor:\n\n- **CQ CQ** – všeobecná výzva,\n- **DE TU5BB** – „zde je TU5BB“; prefix **TU** = **Pobřeží Slonoviny** (Côte d'Ivoire),\n- **PSE UP 5** – prosím (please) volejte **o 5 kHz výše** (split provoz),\n- **K** – výzva k vysílání (konec mé relace).\n\nDX stanice tak oddělí svůj vysílací kmitočet od kmitočtu, na kterém ji volají ostatní – jinak by jejich volání překryla.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-017",
+    "classes": [
+      "A"
+    ],
+    "question": "Když stanice pracující na KV dostane report „588“ znamená to:",
+    "correct": "dokonale čitelné, 25 µV na 50Ω vstupu RX, čistý tón s nádechem střídavé složky",
+    "distractors": [
+      "dokonale čitelné, 5 µV na 50 Ω vstupu RX, zcela čistý tón",
+      "čitelné s obtížemi, 25 µV na 50 Ω vstupu RX, čistý tón"
+    ],
+    "explanation": "Rozbor reportu **588** podle doporučení IARU Region 1:\n\n- **R5** – dokonale čitelné,\n- **S8** – na KV je **S9 = 50 µV** na vstupu 50 Ω a jeden stupeň S = **6 dB** (poloviční napětí) → **S8 = 25 µV**,\n- **T8** – téměř čistý tón, jen **s nádechem střídavé složky** (lehký brum v napájení vysílače). T9 = zcela čistý tón.\n\nNa VKV je S9 o 20 dB níž (5 µV) – proto se reporty na KV a VKV při stejném napětí liší.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 17
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-018",
+    "classes": [
+      "A"
+    ],
+    "question": "Když stanice pracující na VKV dostane report „599“ znamená to:",
+    "correct": "dokonale čitelné, 5 µV na 50 Ω vstupu RX, zcela čistý tón",
+    "distractors": [
+      "dokonale čitelné, 50 µV na 50 Ω vstupu RX, zcela čistý tón",
+      "dokonale čitelné, 5 µV na 50 Ω vstupu RX, tón s nádechem střídavé složky"
+    ],
+    "explanation": "Rozbor reportu **599** na VKV:\n\n- **R5** – dokonale čitelné,\n- **S9** – podle doporučení IARU Region 1 je na **VKV S9 = 5 µV** (−93 dBm) na vstupu 50 Ω. Na KV je S9 = 50 µV (o 20 dB víc),\n- **T9** – **zcela čistý tón**.\n\nRozdíl KV/VKV vychází z toho, že na VKV je mnohem nižší šum pozadí, takže už slabší signály jsou „silné“.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 18
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-019",
+    "classes": [
+      "A"
+    ],
+    "question": "„I will not operate with OK stations for one hour“ znamená:",
+    "correct": "stanice nebude pracovat s OK stanicemi 1 hodinu",
+    "distractors": [
+      "stanice nebude 1 hodinu vysílat vůbec",
+      "stanice bude pracovat pouze s OK stanicemi 1 hodinu"
+    ],
+    "explanation": "Doslovný překlad: „**Nebudu** pracovat s **OK** stanicemi **jednu hodinu**.“ DX stanice tím řídí pile-up – např. po spojení s mnoha OK stanicemi dá přednost jiným zemím, aby se dostaly na řadu i ony.\n\nProvozní angličtina na KV je běžná – stojí za to znát základní fráze: *QRX* (čekejte), *by call areas* (podle číslic ve značce), *only* (jen), *not* (ne).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 19
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-020",
+    "classes": [
+      "A"
+    ],
+    "question": "„Short path“ znamená:",
+    "correct": "spojení krátkou cestou šíření",
+    "distractors": [
+      "spojení dlouhou cestou šíření",
+      "krátké spojení, jen výměna reportů"
+    ],
+    "explanation": "Mezi dvěma místy na Zemi vedou po ortodromě **dvě cesty**: **krátká (short path)** – kratší oblouk, a **dlouhá (long path)** – opačným směrem kolem Země (azimut + 180°).\n\nObvykle se pracuje krátkou cestou. Dlouhá cesta bývá otevřená v určitých hodinách, kdy celá trasa vede neosvětlenou nebo jinak výhodnou ionosférou – např. z Evropy do Austrálie nebo Nového Zélandu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 20
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-021",
+    "classes": [
+      "A"
+    ],
+    "question": "„Is this frequency in use?“ znamená:",
+    "correct": "před voláním všeobecné výzvy se stanice dotazuje, je-li tento kmitočet volný",
+    "distractors": [
+      "stanice žádá protistanici o zopakování posledního sdělení",
+      "stanice oznamuje, že kmitočet opouští"
+    ],
+    "explanation": "„Is this frequency in use?“ = „**Je tento kmitočet používán?**“ – fonický ekvivalent telegrafního **QRL?**. Ptáme se tak **před voláním výzvy**, abychom nevstoupili do probíhajícího spojení.\n\nPokud někdo odpoví „yes“, kmitočet je obsazen a musíme hledat jiný.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 21
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-022",
+    "classes": [
+      "A"
+    ],
+    "question": "Když stanice pracuje z listu, tak to znamená:",
+    "correct": "pracuje podle předem sestaveného pořadí",
+    "distractors": [
+      "pracuje z pevného stanoviště uvedeného v oprávnění",
+      "pracuje podle seznamu kmitočtů převáděčů"
+    ],
+    "explanation": "Při **práci z listu** (*list operation*) sbírá pomocník (často jiná stanice, „list manager“) volací značky zájemců a sestaví z nich **seznam**. DX stanice pak volá stanice postupně **podle seznamu**.\n\nPomáhá to u velmi žádaných stanic, ale bývá kritizováno – spojení není „vybojované“ samostatně a někteří organizátoři diplomů (např. DXCC) takto navázaná spojení neuznávají.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 22
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-023",
+    "classes": [
+      "A"
+    ],
+    "question": "Split provoz znamená:",
+    "correct": "příjem a vysílání na různých kmitočtech",
+    "distractors": [
+      "provoz dvou operátorů na jedné stanici současně",
+      "rozdělení pásma na úseky pro CW a fonii"
+    ],
+    "explanation": "**Split** = stanice **vysílá na jednom kmitočtu a přijímá na jiném**. DX stanice tak oddělí svůj kmitočet od kmitočtu, na kterém ji volá pile-up (např. „UP 5“ – volejte o 5 kHz výše). Všichni pak slyší DX stanici čistě.\n\nTransceivery mají pro split dva VFO (A/B) a tlačítko SPLIT. Převáděče pracují také s rozdílnými kmitočty, ale tam se tomu říká **odstup (shift)**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 23
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-024",
+    "classes": [
+      "A"
+    ],
+    "question": "Pro radioamatérské závody by neměla být používána:",
+    "correct": "pásma WARC.",
+    "distractors": [
+      "pásma 80 m a 40 m",
+      "pásmo 2 m"
+    ],
+    "explanation": "Pásma **WARC** (30 m, 17 m, 12 m) jsou úzká a často sdílená s jinými službami. Podle doporučení **IARU** se na nich **nekonají závody** – zůstávají volná pro běžný a DX provoz i o víkendech, kdy jsou ostatní pásma zaplněna závodníky.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 24
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-025",
+    "classes": [
+      "A"
+    ],
+    "question": "Radioamatérské majáky jsou určeny pro:",
+    "correct": "rychlé určení stavu podmínek šíření",
+    "distractors": [
+      "navazování spojení s jinými stanicemi",
+      "předávání zpráv pro třetí osoby"
+    ],
+    "explanation": "Majáky nepřetržitě vysílají svou značku (často s údaji o výkonu a lokátoru). Podle toho, které majáky jsou slyšet, operátor **rychle zjistí stav podmínek šíření** – např. zda je otevřené pásmo 10 m do Ameriky.\n\nZnámá je síť **IBP** (International Beacon Project) – 18 majáků po celém světě vysílá ve 3minutovém cyklu postupně na 14,100, 18,110, 21,150, 24,930 a 28,200 MHz.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 25
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-026",
+    "classes": [
+      "A"
+    ],
+    "question": "Při vysílání SSTV signálů se zpravidla používá:",
+    "correct": "počítač s odpovídajícím softwarem",
+    "distractors": [
+      "dálnopisný stroj",
+      "osciloskop"
+    ],
+    "explanation": "**SSTV** (Slow Scan Television) přenáší **statické obrázky** zvukovým signálem v šíři pásma SSB (asi 3 kHz); jeden obrázek trvá desítky sekund až minuty.\n\nDnes se používá **počítač se zvukovou kartou a programem** (např. MMSSTV), který obrázek převede na zvuk a zpět. Dříve se používaly speciální převodníky a obrazovky s dlouhým dosvitem.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 26
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-027",
+    "classes": [
+      "A"
+    ],
+    "question": "Co označuje termín pile-up:",
+    "correct": "současné volání populární stanice mnoha stanicemi najednou",
+    "distractors": [
+      "spojení s více stanicemi najednou v kroužku",
+      "postupné navyšování výkonu během spojení"
+    ],
+    "explanation": "**Pile-up** („hromada“) vznikne, když **vzácnou nebo žádanou stanici** (DX expedice, vzácná země) **volá mnoho stanic současně**. Na kmitočtu je pak změť signálů.\n\nJak se v pile-upu chovat: poslouchat, zjistit, kde DX stanice poslouchá (split), volat jen svou značkou krátce, nevolat, když DX stanice volá někoho jiného, a dodržovat pokyny („only Europe“, „by numbers“).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 27
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-028",
+    "classes": [
+      "A"
+    ],
+    "question": "Mezi digitální komunikační módy patří:",
+    "correct": "RTTY",
+    "distractors": [
+      "SSB",
+      "AM"
+    ],
+    "explanation": "**Digitální druhy provozu** přenášejí informaci jako **čísla (bity)**: **RTTY** (dálnopis), **PSK31**, **FT8/FT4**, **packet**, **DMR**, **D-STAR** atd.\n\n**SSB** a **AM** jsou **analogové** druhy provozu (fonie) – informace je v plynulé změně amplitudy.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 28
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-029",
+    "classes": [
+      "A"
+    ],
+    "question": "Některé komunikační módy potřebují pro správnou funkci přesný čas. Jaký je jeden z možných způsobů, jak ho získat?",
+    "correct": "pomocí GPS přijímače",
+    "distractors": [
+      "pomocí S-metru přijímače",
+      "podle kmitočtu převáděče"
+    ],
+    "explanation": "Druhy provozu jako **FT8, FT4, JT65** vysílají v pevných časových oknech (FT8 15 s) – počítače obou stanic musí mít čas sesynchronizovaný přibližně na **±1 s**, jinak se dekódování nezdaří.\n\nZdroje přesného času:\n- **GPS přijímač** – nezávislý na internetu, vhodný pro expedice,\n- **internet (NTP)** – nejběžnější doma,\n- časové signály (DCF77) nebo služby jako JTSync.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 29
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-provozni-dovednosti-030",
+    "classes": [
+      "A"
+    ],
+    "question": "Kdy označujeme rádiový provoz jako „remote“?",
+    "correct": "operátor pracuje s vysílacím pracovištěm vzdáleně",
+    "distractors": [
+      "operátor pracuje z přechodného stanoviště /p",
+      "operátor pracuje přes převáděč"
+    ],
+    "explanation": "**Remote** (vzdálený) provoz = operátor ovládá stanici (transceiver, rotátor, zesilovač) **na dálku**, typicky **přes internet**, a stanice je umístěna jinde (např. na chalupě nebo kopci s lepšími podmínkami a menším rušením).\n\nPlatí stejná pravidla: odpovědnost má držitel oprávnění, stanoviště je tam, kde je vysílač, a musí být zajištěno, že stanici lze kdykoli vypnout.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/provozni-dovednosti",
+      "number": 30
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-provozni-dovednosti-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na USA?",
+    "correct": "cca 315°",
+    "distractors": [
+      "cca 225°",
+      "cca 45°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do středu USA (Kansas) vychází asi 312°, na Los Angeles 322°, na New York 298°**.\n\nOrtodroma do USA vede přes Atlantik, jižní Grónsko a Kanadu – proto **severozápad**, ne přímo na západ, jak by se zdálo na běžné mapě.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-001",
+    "syncHash": "0991e9d820e3"
+  },
+  {
+    "id": "N-provozni-dovednosti-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na Austrálii?",
+    "correct": "cca 85°",
+    "distractors": [
+      "cca 175°",
+      "cca 265°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do středu Austrálie vychází asi 85° (Sydney 79°, Perth 104°)**.\n\nKrátká cesta vede **na východ** přes Asii. Dlouhá cesta (long path) je opačným směrem, cca 265°.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-002",
+    "syncHash": "cb901b34dcad"
+  },
+  {
+    "id": "N-provozni-dovednosti-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Pod jakým azimutem se za normálních podmínek šíření směruje z Prahy nejkratším směrem na Japonsko?",
+    "correct": "cca 45°",
+    "distractors": [
+      "cca 90°",
+      "cca 135°"
+    ],
+    "explanation": "Azimut = směr ke stanici měřený od severu po směru hodinových ručiček (0° sever, 90° východ, 180° jih, 270° západ). Rádiové vlny se šíří po **ortodromě** (nejkratší dráze po povrchu koule, „velký kruh“), proto azimut na mapě v běžném zobrazení často „nesedí“ s intuicí.\n\nVýpočet z Prahy: **do Tokia vychází asi 42°**.\n\nKrátká cesta vede **na severovýchod** přes Rusko a Sibiř.\n\nPomůcka: azimutální mapa se středem v Praze (generují ji např. programy pro DX provoz).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-003",
+    "syncHash": "3e17b4c95e34"
+  },
+  {
+    "id": "N-provozni-dovednosti-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Split provoz znamená:",
+    "correct": "příjem a vysílání na různých kmitočtech",
+    "distractors": [
+      "provoz dvou operátorů na jedné stanici současně",
+      "rozdělení pásma na úseky pro CW a fonii"
+    ],
+    "explanation": "**Split** = stanice **vysílá na jednom kmitočtu a přijímá na jiném**. DX stanice tak oddělí svůj kmitočet od kmitočtu, na kterém ji volá pile-up (např. „UP 5“ – volejte o 5 kHz výše). Všichni pak slyší DX stanici čistě.\n\nTransceivery mají pro split dva VFO (A/B) a tlačítko SPLIT. Převáděče pracují také s rozdílnými kmitočty, ale tam se tomu říká **odstup (shift)**.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-023",
+    "syncHash": "75e4187bbfba"
+  },
+  {
+    "id": "N-provozni-dovednosti-005",
+    "classes": [
+      "N"
+    ],
+    "question": "Tísňové volání pro CW provoz je:",
+    "correct": "SOS",
+    "distractors": [
+      "MAYDAY",
+      "CQD"
+    ],
+    "explanation": "Mezinárodní tísňový signál v telegrafii je **SOS** (· · · – – – · · ·), vysílaný jako jeden znak bez mezer. Neznamená „save our souls“ – byl zvolen, protože je snadno rozpoznatelný.\n\nV telefonii (fonii) se používá **MAYDAY** (z francouzského *m'aidez* – pomozte mi), třikrát opakované. CQD je historický tísňový signál, který SOS nahradil v roce 1908.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 5
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-008",
+    "syncHash": "10a54ccaef91"
+  },
+  {
+    "id": "N-provozni-dovednosti-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Tísňové volání pro FONE provoz je:",
+    "correct": "MAYDAY",
+    "distractors": [
+      "SOS",
+      "PAN PAN"
+    ],
+    "explanation": "Tísňové volání ve **fonii** je **MAYDAY** (třikrát: „MAYDAY MAYDAY MAYDAY“), z francouzského *m'aidez* – pomozte mi. Používá se při bezprostředním ohrožení života.\n\n- **SOS** je tísňový signál v **telegrafii**.\n- **PAN PAN** je pilnostní signál – naléhavá situace, ale bez bezprostředního ohrožení života.\n\nTísňové volání má přednost před veškerým provozem – je třeba okamžitě přestat vysílat a poslouchat.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 6
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-009",
+    "syncHash": "9a7c377c6f1e"
+  },
+  {
+    "id": "N-provozni-dovednosti-007",
+    "classes": [
+      "N"
+    ],
+    "question": "stanicemi předávaný report (RST) znamená:",
+    "correct": "čitelnost, sílu signálu a tón",
+    "distractors": [
+      "rychlost, sílu signálu a typ antény",
+      "čitelnost, směr a vzdálenost"
+    ],
+    "explanation": "**RST** je systém reportů:\n\n- **R** (readability) – **čitelnost**, 1–5 (5 = dokonale čitelné),\n- **S** (strength) – **síla signálu**, 1–9 (9 = velmi silný),\n- **T** (tone) – **tón**, 1–9, jen v telegrafii (9 = čistý tón).\n\nVe fonii se předávají jen dvě číslice (např. „59“), v telegrafii tři („599“).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-012",
+    "syncHash": "a34f7eb5398b"
+  },
+  {
+    "id": "N-provozni-dovednosti-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Při ladění po pásmu zaslechnu „QRL“. Znamená to:",
+    "correct": "před voláním všeobecné výzvy se stanice dotazuje, je-li tento kmitočet volný",
+    "distractors": [
+      "stanice ukončuje vysílání a vypíná zařízení",
+      "stanice žádá o snížení výkonu"
+    ],
+    "explanation": "**QRL?** = „Je tento kmitočet obsazen?“ Před voláním výzvy (CQ) by se mělo vždy ověřit, že kmitočet není používán – i když na něm nic neslyšíme, může tam probíhat spojení, ze kterého slyšíme jen jednu stranu.\n\nPostup: poslouchat, pak vyslat „QRL?“ (fonie: „Is this frequency in use?“) a chvíli počkat. Pokud nikdo neodpoví, lze volat CQ. Odpověď „QRL“ (nebo „YES“) znamená, že kmitočet je obsazen.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 8
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-013",
+    "syncHash": "fd53f29822dd"
+  },
+  {
+    "id": "N-provozni-dovednosti-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Při ladění po pásmu zaslechnu volání „CQDX“. Znamená to:",
+    "correct": "stanice chce navázat spojení se vzdálenou stanicí (na KV mimo vlastní kontinent)",
+    "distractors": [
+      "stanice volá pouze stanice ze stejné země",
+      "stanice žádá o pomoc v tísni"
+    ],
+    "explanation": "**CQ** = všeobecná výzva (volám kohokoli), **DX** = dálkové spojení. „CQ DX“ znamená, že stanice chce navázat spojení se **vzdálenou stanicí** – na KV obvykle **mimo vlastní kontinent**, na VKV se za DX považují stovky km.\n\nEvropské stanice by na „CQ DX“ evropské stanice neměly odpovídat.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 9
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-014",
+    "syncHash": "85dd5a6bf37e"
+  },
+  {
+    "id": "N-provozni-dovednosti-010",
+    "classes": [
+      "N"
+    ],
+    "question": "Když stanice pracující na VKV dostane report „599“ znamená to:",
+    "correct": "dokonale čitelné, 5 µV na 50 Ω vstupu RX, zcela čistý tón",
+    "distractors": [
+      "dokonale čitelné, 50 µV na 50 Ω vstupu RX, zcela čistý tón",
+      "dokonale čitelné, 5 µV na 50 Ω vstupu RX, tón s nádechem střídavé složky"
+    ],
+    "explanation": "Rozbor reportu **599** na VKV:\n\n- **R5** – dokonale čitelné,\n- **S9** – podle doporučení IARU Region 1 je na **VKV S9 = 5 µV** (−93 dBm) na vstupu 50 Ω. Na KV je S9 = 50 µV (o 20 dB víc),\n- **T9** – **zcela čistý tón**.\n\nRozdíl KV/VKV vychází z toho, že na VKV je mnohem nižší šum pozadí, takže už slabší signály jsou „silné“.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 10
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-018",
+    "syncHash": "0f0ff22212b8"
+  },
+  {
+    "id": "N-provozni-dovednosti-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Pro radioamatérské závody by neměla být používána:",
+    "correct": "pásma WARC",
+    "distractors": [
+      "pásma 80 m a 40 m",
+      "pásmo 2 m"
+    ],
+    "explanation": "Pásma **WARC** (30 m, 17 m, 12 m) jsou úzká a často sdílená s jinými službami. Podle doporučení **IARU** se na nich **nekonají závody** – zůstávají volná pro běžný a DX provoz i o víkendech, kdy jsou ostatní pásma zaplněna závodníky.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 11
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-024",
+    "syncHash": "88c6fb7fb1db"
+  },
+  {
+    "id": "N-provozni-dovednosti-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Při vysílání SSTV signálů se zpravidla používá:",
+    "correct": "Počítač s odpovídajícím softwarem",
+    "distractors": [
+      "dálnopisný stroj",
+      "osciloskop"
+    ],
+    "explanation": "**SSTV** (Slow Scan Television) přenáší **statické obrázky** zvukovým signálem v šíři pásma SSB (asi 3 kHz); jeden obrázek trvá desítky sekund až minuty.\n\nDnes se používá **počítač se zvukovou kartou a programem** (např. MMSSTV), který obrázek převede na zvuk a zpět. Dříve se používaly speciální převodníky a obrazovky s dlouhým dosvitem.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 12
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-026",
+    "syncHash": "40c579ec7951"
+  },
+  {
+    "id": "N-provozni-dovednosti-013",
+    "classes": [
+      "N"
+    ],
+    "question": "Co označuje termín pile-up:",
+    "correct": "současné volání populární stanice mnoha stanicemi najednou",
+    "distractors": [
+      "spojení s více stanicemi najednou v kroužku",
+      "postupné navyšování výkonu během spojení"
+    ],
+    "explanation": "**Pile-up** („hromada“) vznikne, když **vzácnou nebo žádanou stanici** (DX expedice, vzácná země) **volá mnoho stanic současně**. Na kmitočtu je pak změť signálů.\n\nJak se v pile-upu chovat: poslouchat, zjistit, kde DX stanice poslouchá (split), volat jen svou značkou krátce, nevolat, když DX stanice volá někoho jiného, a dodržovat pokyny („only Europe“, „by numbers“).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 13
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-027",
+    "syncHash": "067abb96043e"
+  },
+  {
+    "id": "N-provozni-dovednosti-014",
+    "classes": [
+      "N"
+    ],
+    "question": "Mezi digitální komunikační módy patří:",
+    "correct": "RTTY",
+    "distractors": [
+      "SSB",
+      "AM"
+    ],
+    "explanation": "**Digitální druhy provozu** přenášejí informaci jako **čísla (bity)**: **RTTY** (dálnopis), **PSK31**, **FT8/FT4**, **packet**, **DMR**, **D-STAR** atd.\n\n**SSB** a **AM** jsou **analogové** druhy provozu (fonie) – informace je v plynulé změně amplitudy.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 14
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-028",
+    "syncHash": "9bb8119fd5ef"
+  },
+  {
+    "id": "N-provozni-dovednosti-015",
+    "classes": [
+      "N"
+    ],
+    "question": "Některé komunikační módy potřebují pro správnou funkci přesný čas. Jaký je jeden z možných způsobů, jak ho získat?",
+    "correct": "Pomocí GPS přijímače",
+    "distractors": [
+      "pomocí S-metru přijímače",
+      "podle kmitočtu převáděče"
+    ],
+    "explanation": "Druhy provozu jako **FT8, FT4, JT65** vysílají v pevných časových oknech (FT8 15 s) – počítače obou stanic musí mít čas sesynchronizovaný přibližně na **±1 s**, jinak se dekódování nezdaří.\n\nZdroje přesného času:\n- **GPS přijímač** – nezávislý na internetu, vhodný pro expedice,\n- **internet (NTP)** – nejběžnější doma,\n- časové signály (DCF77) nebo služby jako JTSync.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 15
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-029",
+    "syncHash": "ca4e275cb904"
+  },
+  {
+    "id": "N-provozni-dovednosti-016",
+    "classes": [
+      "N"
+    ],
+    "question": "Kdy označujeme rádiový provoz jako „remote“?",
+    "correct": "operátor pracuje s vysílacím pracovištěm vzdáleně",
+    "distractors": [
+      "operátor pracuje z přechodného stanoviště /p",
+      "operátor pracuje přes převáděč"
+    ],
+    "explanation": "**Remote** (vzdálený) provoz = operátor ovládá stanici (transceiver, rotátor, zesilovač) **na dálku**, typicky **přes internet**, a stanice je umístěna jinde (např. na chalupě nebo kopci s lepšími podmínkami a menším rušením).\n\nPlatí stejná pravidla: odpovědnost má držitel oprávnění, stanoviště je tam, kde je vysílač, a musí být zajištěno, že stanici lze kdykoli vypnout.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/provozni-dovednosti",
+      "number": 16
+    },
+    "status": "draft",
+    "sameAs": "A-provozni-dovednosti-030",
+    "syncHash": "eadfa3690100"
+  }
+]

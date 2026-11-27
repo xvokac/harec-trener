@@ -1,0 +1,858 @@
+[
+  {
+    "id": "A-teorie-001",
+    "classes": [
+      "A"
+    ],
+    "question": "Jednotkou elektrického proudu je:",
+    "correct": "ampér",
+    "distractors": [
+      "volt",
+      "watt"
+    ],
+    "explanation": "Elektrický proud (značka **I**) se měří v **ampérech [A]**. Ampér je jedna ze sedmi základních jednotek soustavy SI.\n\n- **volt [V]** je jednotka napětí (U),\n- **watt [W]** je jednotka výkonu (P).\n\nPomůcka: *Proud teče* (ampér), *napětí tlačí* (volt), *výkon pracuje* (watt).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 1
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-002",
+    "classes": [
+      "A"
+    ],
+    "question": "Jednotkou elektrického odporu je:",
+    "correct": "ohm",
+    "distractors": [
+      "siemens",
+      "farad"
+    ],
+    "explanation": "Odpor (značka **R**) se měří v **ohmech [Ω]**. Podle Ohmova zákona 1 Ω = 1 V / 1 A.\n\n- **siemens [S]** je jednotka *vodivosti* – převrácené hodnoty odporu (G = 1/R). Proto je to záludná, ale chybná odpověď.\n- **farad [F]** je jednotka kapacity kondenzátoru.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 2
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-003",
+    "classes": [
+      "A"
+    ],
+    "question": "Elektrický výkon měříme v jednotkách:",
+    "correct": "W",
+    "distractors": [
+      "Wh",
+      "A"
+    ],
+    "explanation": "Výkon (**P**) je energie dodaná za jednotku času, jednotkou je **watt [W]** = joule za sekundu.\n\n- **Wh** (watthodina) je jednotka *energie* (práce) – výkon násobený časem. Elektroměr doma měří kWh, ne kW.\n- **A** je jednotka proudu.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 3
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-004",
+    "classes": [
+      "A"
+    ],
+    "question": "Kmitočet měříme v jednotkách:",
+    "correct": "Hz",
+    "distractors": [
+      "s",
+      "m"
+    ],
+    "explanation": "Kmitočet (frekvence, **f**) udává počet kmitů za sekundu; jednotkou je **hertz [Hz]** = 1/s.\n\n- **s** (sekunda) je jednotka času – v sekundách se měří *perioda* T = 1/f.\n- **m** (metr) je jednotka délky – v metrech se udává *vlnová délka* λ.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 4
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-005",
+    "classes": [
+      "A"
+    ],
+    "question": "M (mega) je předpona vyjadřující násobitel základní jednotky:",
+    "correct": "10⁶",
+    "distractors": [
+      "10³",
+      "10⁹"
+    ],
+    "explanation": "Předpony SI, které se v radiotechnice používají nejčastěji:\n\n- p (piko) = 10⁻¹², n (nano) = 10⁻⁹, µ (mikro) = 10⁻⁶, m (mili) = 10⁻³\n- k (kilo) = 10³, **M (mega) = 10⁶**, G (giga) = 10⁹\n\nPozor na velké a malé písmeno: **M** = mega (milion), **m** = mili (tisícina).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-006",
+    "classes": [
+      "A"
+    ],
+    "question": "1833 kHz lze též vyjádřit jako:",
+    "correct": "1,833 MHz",
+    "distractors": [
+      "18,33 MHz",
+      "0,1833 MHz"
+    ],
+    "explanation": "1 MHz = 1000 kHz, takže kHz → MHz znamená **dělit tisícem** (posunout desetinnou čárku o 3 místa doleva):\n\n1833 kHz / 1000 = **1,833 MHz**.\n\nTento kmitočet leží v pásmu 160 m (1,810–2,000 MHz).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-007",
+    "classes": [
+      "A"
+    ],
+    "question": "Vlnová délka λ, kmitočet f a rychlost šíření světla c spolu souvisí dle vztahu:",
+    "correct": "c = f · λ",
+    "distractors": [
+      "λ = c · f",
+      "f = c · λ"
+    ],
+    "explanation": "Za jednu periodu urazí vlna vzdálenost jedné vlnové délky λ. Za sekundu proběhne f period, takže vlna urazí **f · λ** metrů – to je její rychlost **c**.\n\nV praxi: **λ [m] ≈ 300 / f [MHz]**. Např. 7 MHz → λ ≈ 43 m (pásmo „40 m“), 145 MHz → λ ≈ 2 m.\n\nKontrola chybných možností jednotkami: c · f by mělo jednotku m/s · 1/s = m/s², to není délka.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 7
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-008",
+    "classes": [
+      "A"
+    ],
+    "question": "Výkon P, proud I a odpor R spolu souvisí dle vztahu:",
+    "correct": "P = I²·R",
+    "distractors": [
+      "P = I · R²",
+      "P = I / R"
+    ],
+    "explanation": "Vyjdeme ze dvou základních vztahů:\n\n- výkon **P = U · I**\n- Ohmův zákon **U = I · R**\n\nDosazením: P = (I · R) · I = **I² · R**.\n\nObdobně platí P = U² / R. Tyto tři tvary je dobré umět – v testu se objevují často.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-009",
+    "classes": [
+      "A"
+    ],
+    "question": "Nabitý akumulátor má kapacitu 4 Ah. Dodávat proud 400 mA vydrží:",
+    "correct": "10 hodin",
+    "distractors": [
+      "1 hodinu",
+      "100 hodin"
+    ],
+    "explanation": "Kapacita v ampérhodinách = proud × doba. Takže **doba = kapacita / proud**.\n\nNejdřív převést na stejné jednotky: 400 mA = 0,4 A.\n\n4 Ah / 0,4 A = **10 h**.\n\nTypická chyba je zapomenout převést mA na A – pak vyjde nesmysl (0,01 h).",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 9
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-010",
+    "classes": [
+      "A"
+    ],
+    "question": "Odporem protéká stejnosměrný proud 2 A a je na něm napětí 10 V. Velikost odporu je:",
+    "correct": "5 Ω",
+    "distractors": [
+      "20 Ω",
+      "0,2 Ω"
+    ],
+    "explanation": "Ohmův zákon: **R = U / I** = 10 V / 2 A = **5 Ω**.\n\n- 20 Ω vyjde, když se napětí a proud omylem vynásobí (to je výkon ve wattech: 10 · 2 = 20 W, ne odpor).\n- 0,2 Ω vyjde při obráceném dělení I / U.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 10
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-011",
+    "classes": [
+      "A"
+    ],
+    "question": "Odebírá-li zařízení z 12 V akumulátoru proud 12 A, je jeho příkon:",
+    "correct": "144 W",
+    "distractors": [
+      "1 W",
+      "24 W"
+    ],
+    "explanation": "Příkon = napětí × proud: **P = U · I** = 12 V · 12 A = **144 W**.\n\n- 1 W vyjde dělením (12 / 12) – to by byl odpor 1 Ω, ne výkon.\n- 24 W vyjde sčítáním, které tu nedává smysl.\n\n*Příkon* je výkon odebíraný ze zdroje; *výkon* zařízení (např. vf výkon vysílače) je kvůli ztrátám vždy menší.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 11
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-012",
+    "classes": [
+      "A"
+    ],
+    "question": "Pokud mi protistanice sdělí, že můj signál má malý zdvih, znamená to, že:",
+    "correct": "výkon je dostatečný, ale modulace slabá",
+    "distractors": [
+      "výkon vysílače je příliš malý",
+      "vysílám mimo nastavený kmitočet"
+    ],
+    "explanation": "**Zdvih** (deviace) je pojem z kmitočtové modulace (**FM**): o kolik se okamžitý kmitočet nosné odchyluje podle modulačního signálu. Velikost zdvihu je úměrná **hlasitosti (amplitudě) modulace** – tedy jak silně mluvím do mikrofonu a jak je nastaven mikrofonní zisk.\n\nS výkonem vysílače zdvih nesouvisí: slabý signál se projeví šumem, ne „tichou“ modulací. Malý zdvih = protistanice mě slyší čistě, ale potichu.",
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 12
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-013",
+    "classes": [
+      "A"
+    ],
+    "question": "Jaký výkon bude dopraven ze 100 W vysílače do antény, 25 m dlouhým koaxiálním kabelem, který má útlum 12 dB / 100 m?",
+    "correct": "50 W",
+    "distractors": [
+      "25 W",
+      "75 W"
+    ],
+    "explanation": "Útlum kabelu je zadán na 100 m, náš kabel má 25 m, tedy čtvrtinu: 12 dB / 4 = **3 dB**.\n\nÚtlum **3 dB** znamená pokles výkonu přibližně **na polovinu** (10·log 0,5 ≈ −3 dB). Do antény tedy dojde 100 W / 2 = **50 W**, zbytek se v kabelu změní na teplo.\n\nUžitečné hodnoty: 3 dB ≈ 2×, 6 dB ≈ 4×, 10 dB = 10×. Výsledek 25 W by odpovídal útlumu 6 dB (kabel dlouhý 50 m).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 13
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-014",
+    "classes": [
+      "A"
+    ],
+    "question": "Informace u amplitudově modulovaného signálu je obsažena:",
+    "correct": "v libovolném postranním pásmu",
+    "distractors": [
+      "v nosné vlně",
+      "pouze v horním postranním pásmu"
+    ],
+    "explanation": "Spektrum AM signálu tvoří **nosná** a dvě **postranní pásma** (horní a dolní), která jsou zrcadlovým obrazem modulačního signálu. Obě postranní pásma nesou **stejnou informaci**, stačí tedy kterékoli z nich.\n\nNosná sama žádnou informaci nenese – má stále stejnou amplitudu i kmitočet, a přitom spotřebuje většinu výkonu. Právě proto vznikla **SSB**: nosná i jedno postranní pásmo se potlačí a vysílá se jen to, co je potřeba.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 14
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-015",
+    "classes": [
+      "A"
+    ],
+    "question": "Který typ modulace mění amplitudu vysokofrekvenčního signálu v závislosti na přiváděné informaci?",
+    "correct": "amplitudová modulace",
+    "distractors": [
+      "kmitočtová modulace",
+      "fázová modulace"
+    ],
+    "explanation": "Název modulace říká, který parametr nosné se mění podle modulačního signálu:\n\n- **amplitudová (AM)** – mění se **amplituda** (velikost) nosné,\n- **kmitočtová (FM)** – mění se kmitočet,\n- **fázová (PM)** – mění se fáze.\n\nU AM tedy kmitočet zůstává stejný a „kolísá“ jen síla signálu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 15
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-016",
+    "classes": [
+      "A"
+    ],
+    "question": "Který typ modulace mění kmitočet vysokofrekvenčního signálu v závislosti na přiváděném modulačním napětí?",
+    "correct": "kmitočtová modulace",
+    "distractors": [
+      "amplitudová modulace",
+      "jednopásmová modulace (SSB)"
+    ],
+    "explanation": "U **kmitočtové modulace (FM)** se okamžitý kmitočet nosné odchyluje nahoru a dolů v rytmu modulačního napětí; amplituda zůstává stálá. Velikost odchylky je **zdvih** (deviace) – roste s hlasitostí modulace.\n\nProtože informace není v amplitudě, je FM odolnější proti rušení, které mění hlavně amplitudu (jiskření, atmosférické poruchy). Na VKV se proto pro fonii a převáděče používá FM.\n\nAM i SSB jsou amplitudové druhy modulace – kmitočet nosné nemění.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-017",
+    "classes": [
+      "A"
+    ],
+    "question": "Který fonický druh běžného radioamatérského provozu vyžaduje nejmenší šíři pásma?",
+    "correct": "SSB",
+    "distractors": [
+      "FM",
+      "AM"
+    ],
+    "explanation": "Přibližné šíře pásma fonického provozu:\n\n- **SSB: asi 2,7 kHz** – vysílá se jen jedno postranní pásmo, bez nosné,\n- AM: asi 6 kHz – obě postranní pásma (2 × šíře audia),\n- FM: asi 12 kHz (úzkopásmová FM na převáděčích) – zdvih navíc rozšiřuje spektrum.\n\nProto se na KV, kde je v pásmech málo místa, používá pro fonii téměř výhradně SSB.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 17
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-018",
+    "classes": [
+      "A"
+    ],
+    "question": "K čemu slouží převodníky AD?",
+    "correct": "k převodu analogových signálů na digitální",
+    "distractors": [
+      "k převodu digitálních signálů na analogové",
+      "k převodu střídavého napětí na stejnosměrné"
+    ],
+    "explanation": "**AD převodník** (analog → digital) měří spojitý (analogový) signál v pravidelných okamžicích a každý vzorek vyjádří číslem. Opačnou cestu – z čísel zpět na napětí – dělá **DA převodník**.\n\nV radioamatérské technice je najdeme v SDR transceiverech, zvukových kartách pro digitální provozy (FT8, RTTY) i v měřicích přístrojích.\n\nPřevod střídavého napětí na stejnosměrné je práce **usměrňovače**, ne AD převodníku.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 18
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-019",
+    "classes": [
+      "A"
+    ],
+    "question": "Jak je volen vzorkovací kmitočet při digitálním zpracování signálu?",
+    "correct": "kmitočet je minimálně dvojnásobný, než je nejvyšší kmitočet analogové složky",
+    "distractors": [
+      "kmitočet je roven nejvyššímu kmitočtu analogové složky",
+      "kmitočet je poloviční než nejvyšší kmitočet analogové složky"
+    ],
+    "explanation": "Platí **vzorkovací (Nyquistův–Shannonův) teorém**: aby šel signál z vzorků věrně obnovit, musí být vzorkovací kmitočet **alespoň dvojnásobkem** nejvyššího kmitočtu v signálu.\n\nPříklad: řeč do 3 kHz → vzorkovat aspoň 6 kHz (v praxi 8 kHz). Hudba do 20 kHz → CD používá 44,1 kHz.\n\nPři nižším vzorkovacím kmitočtu vzniká **aliasing** – vyšší kmitočty se „přeloží“ na nižší a signál se zkreslí. Proto se před AD převodník zařazuje dolní propust.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 19
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-020",
+    "classes": [
+      "A"
+    ],
+    "question": "Mám-li zařízení s příkonem 24 W, jehož napájecí napětí je 12 V, jaký je minimální požadovaný proud napájecího zdroje?",
+    "correct": "2 A",
+    "distractors": [
+      "0,5 A",
+      "288 A"
+    ],
+    "explanation": "Z příkonu a napětí určíme proud: **I = P / U** = 24 W / 12 V = **2 A**.\n\n- 0,5 A vyjde obráceným dělením (U / P),\n- 288 A vyjde vynásobením (P · U), což nedává fyzikální smysl.\n\nV praxi se volí zdroj s rezervou – na krátkodobé proudové špičky (např. vysílač při modulaci) by zdroj na přesně 2 A nestačil.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 20
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-021",
+    "classes": [
+      "A"
+    ],
+    "question": "Ohmův zákon určuje vztah mezi:",
+    "correct": "napětím, proudem a odporem",
+    "distractors": [
+      "napětím, proudem a kmitočtem",
+      "výkonem, energií a časem"
+    ],
+    "explanation": "Ohmův zákon: **U = R · I** – napětí na vodiči je úměrné proudu, konstantou úměrnosti je odpor. Další tvary: **I = U / R**, **R = U / I**.\n\nPomůcka – trojúhelník: nahoře U, dole R a I. Zakryjete hledanou veličinu a zbytek ukáže vzorec (U = R·I, I = U/R, R = U/I).\n\nVztah výkonu, energie a času (E = P · t) Ohmův zákon nepopisuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 21
+    },
+    "status": "draft"
+  },
+  {
+    "id": "A-teorie-022",
+    "classes": [
+      "A"
+    ],
+    "question": "Decibel (dB) je jednotka vyjadřující poměr mezi dvěma fyzikálními veličinami na:",
+    "correct": "logaritmické škále",
+    "distractors": [
+      "lineární škále",
+      "kvadratické škále"
+    ],
+    "explanation": "Decibel vyjadřuje poměr dvou veličin **logaritmicky**:\n\n- pro výkony: **dB = 10 · log (P₂ / P₁)**\n- pro napětí: **dB = 20 · log (U₂ / U₁)**\n\nVýhoda: obrovské rozsahy (zisk antén, útlum kabelů, citlivost přijímačů) se vyjádří malými čísly a zisky a útlumy v řetězci se jen **sčítají**. Např. vysílač + 10 dB zesilovač − 3 dB kabel = celkem +7 dB.\n\nZapamatovat: +3 dB ≈ 2× výkon, +10 dB = 10× výkon, −3 dB ≈ polovina.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "A/teorie",
+      "number": 22
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-teorie-001",
+    "classes": [
+      "N"
+    ],
+    "question": "Jednotkou elektrického proudu je:",
+    "correct": "ampér",
+    "distractors": [
+      "volt",
+      "watt"
+    ],
+    "explanation": "Elektrický proud (značka **I**) se měří v **ampérech [A]**. Ampér je jedna ze sedmi základních jednotek soustavy SI.\n\n- **volt [V]** je jednotka napětí (U),\n- **watt [W]** je jednotka výkonu (P).\n\nPomůcka: *Proud teče* (ampér), *napětí tlačí* (volt), *výkon pracuje* (watt).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 1
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-001",
+    "syncHash": "b024e1660368"
+  },
+  {
+    "id": "N-teorie-002",
+    "classes": [
+      "N"
+    ],
+    "question": "Jednotkou elektrického odporu je:",
+    "correct": "ohm",
+    "distractors": [
+      "siemens",
+      "farad"
+    ],
+    "explanation": "Odpor (značka **R**) se měří v **ohmech [Ω]**. Podle Ohmova zákona 1 Ω = 1 V / 1 A.\n\n- **siemens [S]** je jednotka *vodivosti* – převrácené hodnoty odporu (G = 1/R). Proto je to záludná, ale chybná odpověď.\n- **farad [F]** je jednotka kapacity kondenzátoru.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 2
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-002",
+    "syncHash": "4c911dfa3219"
+  },
+  {
+    "id": "N-teorie-003",
+    "classes": [
+      "N"
+    ],
+    "question": "Elektrický výkon měříme v jednotkách:",
+    "correct": "W",
+    "distractors": [
+      "Wh",
+      "A"
+    ],
+    "explanation": "Výkon (**P**) je energie dodaná za jednotku času, jednotkou je **watt [W]** = joule za sekundu.\n\n- **Wh** (watthodina) je jednotka *energie* (práce) – výkon násobený časem. Elektroměr doma měří kWh, ne kW.\n- **A** je jednotka proudu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 3
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-003",
+    "syncHash": "224954f18194"
+  },
+  {
+    "id": "N-teorie-004",
+    "classes": [
+      "N"
+    ],
+    "question": "Kmitočet měříme v jednotkách:",
+    "correct": "Hz",
+    "distractors": [
+      "s",
+      "m"
+    ],
+    "explanation": "Kmitočet (frekvence, **f**) udává počet kmitů za sekundu; jednotkou je **hertz [Hz]** = 1/s.\n\n- **s** (sekunda) je jednotka času – v sekundách se měří *perioda* T = 1/f.\n- **m** (metr) je jednotka délky – v metrech se udává *vlnová délka* λ.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 4
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-004",
+    "syncHash": "41532b608044"
+  },
+  {
+    "id": "N-teorie-005",
+    "classes": [
+      "N"
+    ],
+    "question": "M (mega) je předpona vyjadřující násobitel základní jednotky:",
+    "correct": "1000000",
+    "distractors": [
+      "1000",
+      "1000000000"
+    ],
+    "explanation": "Předpony SI, které se v radiotechnice používají nejčastěji:\n\n- p (piko) = 10⁻¹², n (nano) = 10⁻⁹, µ (mikro) = 10⁻⁶, m (mili) = 10⁻³\n- k (kilo) = 10³, **M (mega) = 10⁶**, G (giga) = 10⁹\n\nPozor na velké a malé písmeno: **M** = mega (milion), **m** = mili (tisícina).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 5
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-teorie-006",
+    "classes": [
+      "N"
+    ],
+    "question": "Výkon P, proud I a napětí U spolu souvisí dle vztahu:",
+    "correct": "P = I · U",
+    "distractors": [
+      "P = U / I",
+      "P = I · R"
+    ],
+    "explanation": "Elektrický výkon je součin napětí a proudu: **P = U · I**.\n\nDalší tvary (dosazením Ohmova zákona U = R · I): **P = I² · R** a **P = U² / R**.\n\n- U / I je podle Ohmova zákona **odpor**, ne výkon.\n- I · R je **napětí**.\n\nPříklad: transceiver napájený 13,8 V odebírá při vysílání 20 A → příkon 13,8 · 20 = 276 W.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 6
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-teorie-007",
+    "classes": [
+      "N"
+    ],
+    "question": "Vlnová délka λ, kmitočet f a rychlost šíření světla c spolu souvisí dle vztahu:",
+    "correct": "c = f · λ",
+    "distractors": [
+      "λ = c · f",
+      "f = c · λ"
+    ],
+    "explanation": "Za jednu periodu urazí vlna vzdálenost jedné vlnové délky λ. Za sekundu proběhne f period, takže vlna urazí **f · λ** metrů – to je její rychlost **c**.\n\nV praxi: **λ [m] ≈ 300 / f [MHz]**. Např. 7 MHz → λ ≈ 43 m (pásmo „40 m“), 145 MHz → λ ≈ 2 m.\n\nKontrola chybných možností jednotkami: c · f by mělo jednotku m/s · 1/s = m/s², to není délka.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 7
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-007",
+    "syncHash": "c5d4821df464"
+  },
+  {
+    "id": "N-teorie-008",
+    "classes": [
+      "N"
+    ],
+    "question": "Na generátor signálu sinusového průběhu o amplitudě Umax = 10 V je připojen zatěžovací rezistor o velikosti 10 Ω. Výkon, absorbovaný rezistorem je:",
+    "correct": "5 W",
+    "distractors": [
+      "10 W",
+      "7,07 W"
+    ],
+    "explanation": "U střídavého napětí počítáme výkon z **efektivní** hodnoty, ne z amplitudy (špičky). Pro sinusový průběh:\n\n**U_ef = U_max / √2** = 10 / 1,414 ≈ **7,07 V**.\n\nVýkon na rezistoru: **P = U_ef² / R** = 7,07² / 10 = 50 / 10 = **5 W**.\n\n- 10 W vyjde, když se do vzorce dosadí amplituda (10² / 10) – typická chyba.\n- 7,07 W vznikne záměnou efektivního napětí za výkon.\n\nPozn.: v PDF ČTÚ je u odporu chybně uvedeno „10 W“, správně jde o 10 Ω.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 8
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-teorie-009",
+    "classes": [
+      "N"
+    ],
+    "question": "Nabitý akumulátor má kapacitu 4 Ah. Dodávat proud 400 mA vydrží:",
+    "correct": "10 hodin",
+    "distractors": [
+      "1 hodinu",
+      "100 hodin"
+    ],
+    "explanation": "Kapacita v ampérhodinách = proud × doba. Takže **doba = kapacita / proud**.\n\nNejdřív převést na stejné jednotky: 400 mA = 0,4 A.\n\n4 Ah / 0,4 A = **10 h**.\n\nTypická chyba je zapomenout převést mA na A – pak vyjde nesmysl (0,01 h).",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 9
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-009",
+    "syncHash": "bdf70d1a40b2"
+  },
+  {
+    "id": "N-teorie-010",
+    "classes": [
+      "N"
+    ],
+    "question": "Odporem protéká stejnosměrný proud 2 A a je na něm napětí 10 V. Velikost odporu je:",
+    "correct": "5 Ω",
+    "distractors": [
+      "20 Ω",
+      "0,2 Ω"
+    ],
+    "explanation": "Ohmův zákon: **R = U / I** = 10 V / 2 A = **5 Ω**.\n\n- 20 Ω vyjde, když se napětí a proud omylem vynásobí (to je výkon ve wattech: 10 · 2 = 20 W, ne odpor).\n- 0,2 Ω vyjde při obráceném dělení I / U.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 10
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-010",
+    "syncHash": "4678cc974291"
+  },
+  {
+    "id": "N-teorie-011",
+    "classes": [
+      "N"
+    ],
+    "question": "Odebírá-li zařízení z 12 V akumulátoru proud 12 A je jeho příkon:",
+    "correct": "144 W",
+    "distractors": [
+      "1 W",
+      "24 W"
+    ],
+    "explanation": "Příkon = napětí × proud: **P = U · I** = 12 V · 12 A = **144 W**.\n\n- 1 W vyjde dělením (12 / 12) – to by byl odpor 1 Ω, ne výkon.\n- 24 W vyjde sčítáním, které tu nedává smysl.\n\n*Příkon* je výkon odebíraný ze zdroje; *výkon* zařízení (např. vf výkon vysílače) je kvůli ztrátám vždy menší.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 11
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-011",
+    "syncHash": "78f25cda08f7"
+  },
+  {
+    "id": "N-teorie-012",
+    "classes": [
+      "N"
+    ],
+    "question": "Který typ modulace mění kmitočet vysokofrekvenčního signálu v závislosti na přiváděné informaci?",
+    "correct": "kmitočtová modulace",
+    "distractors": [
+      "amplitudová modulace",
+      "jednopásmová modulace (SSB)"
+    ],
+    "explanation": "U **kmitočtové modulace (FM)** se okamžitý kmitočet nosné odchyluje nahoru a dolů v rytmu modulačního napětí; amplituda zůstává stálá. Velikost odchylky je **zdvih** (deviace) – roste s hlasitostí modulace.\n\nProtože informace není v amplitudě, je FM odolnější proti rušení, které mění hlavně amplitudu (jiskření, atmosférické poruchy). Na VKV se proto pro fonii a převáděče používá FM.\n\nAM i SSB jsou amplitudové druhy modulace – kmitočet nosné nemění.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 12
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-016",
+    "syncHash": "03ec39c682a1"
+  },
+  {
+    "id": "N-teorie-013",
+    "classes": [
+      "N"
+    ],
+    "question": "Který typ modulace mění amplitudu vysokofrekvenčního signálu v závislosti na přiváděné informaci?",
+    "correct": "amplitudová modulace",
+    "distractors": [
+      "kmitočtová modulace",
+      "fázová modulace"
+    ],
+    "explanation": "Název modulace říká, který parametr nosné se mění podle modulačního signálu:\n\n- **amplitudová (AM)** – mění se **amplituda** (velikost) nosné,\n- **kmitočtová (FM)** – mění se kmitočet,\n- **fázová (PM)** – mění se fáze.\n\nU AM tedy kmitočet zůstává stejný a „kolísá“ jen síla signálu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 13
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-015",
+    "syncHash": "1d7020a96677"
+  },
+  {
+    "id": "N-teorie-014",
+    "classes": [
+      "N"
+    ],
+    "question": "Který fonický druh provozu vyžaduje nejmenší šíři pásma?",
+    "correct": "SSB",
+    "distractors": [
+      "FM",
+      "AM"
+    ],
+    "explanation": "Přibližné šíře pásma fonického provozu:\n\n- **SSB: asi 2,7 kHz** – vysílá se jen jedno postranní pásmo, bez nosné,\n- AM: asi 6 kHz – obě postranní pásma (2 × šíře audia),\n- FM: asi 12 kHz (úzkopásmová FM na převáděčích) – zdvih navíc rozšiřuje spektrum.\n\nProto se na KV, kde je v pásmech málo místa, používá pro fonii téměř výhradně SSB.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 14
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-017",
+    "syncHash": "11e56bc1c9f5"
+  },
+  {
+    "id": "N-teorie-015",
+    "classes": [
+      "N"
+    ],
+    "question": "U kterého typu modulace se okamžitá amplituda vysokofrekvenčního signálu mění v závislosti na přiváděném modulačním napětí?",
+    "correct": "u amplitudové modulace",
+    "distractors": [
+      "u kmitočtové modulace",
+      "u fázové modulace"
+    ],
+    "explanation": "Název modulace říká, který parametr nosné se mění podle modulačního signálu:\n\n- **amplitudová (AM)** – mění se **amplituda** (velikost) nosné,\n- **kmitočtová (FM)** – mění se kmitočet,\n- **fázová (PM)** – mění se fáze.\n\nU AM tedy kmitočet zůstává stejný a „kolísá“ jen síla signálu.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 15
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-015"
+  },
+  {
+    "id": "N-teorie-016",
+    "classes": [
+      "N"
+    ],
+    "question": "Síťové napětí v domovních rozvodech má kmitočet:",
+    "correct": "50 Hz",
+    "distractors": [
+      "60 Hz",
+      "400 Hz"
+    ],
+    "explanation": "V Evropě (a tedy i v ČR) má síťové napětí **230 V / 50 Hz**. Ve Spojených státech, Kanadě a části Japonska je 120 V / 60 Hz. Kmitočet 400 Hz se používá v palubních sítích letadel.\n\nSouvislost s radioamatérským provozem: síťový **brum** se ozývá na 50 Hz, po dvoucestném usměrnění na 100 Hz – podle výšky tónu lze poznat, kde je příčina.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 16
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-teorie-017",
+    "classes": [
+      "N"
+    ],
+    "question": "Pro hlasovou komunikaci je dostatečný přenos kmitočtů:",
+    "correct": "300 Hz až 3 kHz",
+    "distractors": [
+      "20 Hz až 20 kHz",
+      "3 kHz až 30 kHz"
+    ],
+    "explanation": "Pro **srozumitelnost řeči** stačí pásmo zhruba **300 Hz až 3 kHz** – tak ho přenáší i klasický telefon. Pásmo 20 Hz – 20 kHz je celý slyšitelný rozsah, potřebný pro hudbu ve vysoké kvalitě.\n\nOmezením pásma se šetří místo v éteru: SSB signál pak zabere jen asi 2,7 kHz. Proto mají vysílače i přijímače pro fonii filtry právě na toto pásmo.\n\n3 až 30 kHz je pásmo VLF – oblast velmi dlouhých rádiových vln, ne akustických kmitočtů.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 17
+    },
+    "status": "draft"
+  },
+  {
+    "id": "N-teorie-018",
+    "classes": [
+      "N"
+    ],
+    "question": "Mám-li zařízení s příkonem 24 W jehož napájecí napětí je 12 V, jaký je minimální požadovaný proud napájecího zdroje?",
+    "correct": "2 A",
+    "distractors": [
+      "0,5 A",
+      "288 A"
+    ],
+    "explanation": "Z příkonu a napětí určíme proud: **I = P / U** = 24 W / 12 V = **2 A**.\n\n- 0,5 A vyjde obráceným dělením (U / P),\n- 288 A vyjde vynásobením (P · U), což nedává fyzikální smysl.\n\nV praxi se volí zdroj s rezervou – na krátkodobé proudové špičky (např. vysílač při modulaci) by zdroj na přesně 2 A nestačil.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 18
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-020",
+    "syncHash": "44b1440b4d1a"
+  },
+  {
+    "id": "N-teorie-019",
+    "classes": [
+      "N"
+    ],
+    "question": "Ohmův zákon určuje vztah:",
+    "correct": "mezi napětím, proudem a odporem",
+    "distractors": [
+      "mezi napětím, proudem a kmitočtem",
+      "mezi výkonem, energií a časem"
+    ],
+    "explanation": "Ohmův zákon: **U = R · I** – napětí na vodiči je úměrné proudu, konstantou úměrnosti je odpor. Další tvary: **I = U / R**, **R = U / I**.\n\nPomůcka – trojúhelník: nahoře U, dole R a I. Zakryjete hledanou veličinu a zbytek ukáže vzorec (U = R·I, I = U/R, R = U/I).\n\nVztah výkonu, energie a času (E = P · t) Ohmův zákon nepopisuje.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 19
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-021"
+  },
+  {
+    "id": "N-teorie-020",
+    "classes": [
+      "N"
+    ],
+    "question": "Decibel (dB) je jednotka vyjadřující poměr mezi dvěma fyzikálními veličinami na:",
+    "correct": "logaritmické škále",
+    "distractors": [
+      "lineární škále",
+      "kvadratické škále"
+    ],
+    "explanation": "Decibel vyjadřuje poměr dvou veličin **logaritmicky**:\n\n- pro výkony: **dB = 10 · log (P₂ / P₁)**\n- pro napětí: **dB = 20 · log (U₂ / U₁)**\n\nVýhoda: obrovské rozsahy (zisk antén, útlum kabelů, citlivost přijímačů) se vyjádří malými čísly a zisky a útlumy v řetězci se jen **sčítají**. Např. vysílač + 10 dB zesilovač − 3 dB kabel = celkem +7 dB.\n\nZapamatovat: +3 dB ≈ 2× výkon, +10 dB = 10× výkon, −3 dB ≈ polovina.",
+    "hint": null,
+    "source": {
+      "doc": "ctu-2026-05",
+      "section": "N/teorie",
+      "number": 20
+    },
+    "status": "draft",
+    "sameAs": "A-teorie-022",
+    "syncHash": "5efca435573c"
+  }
+]

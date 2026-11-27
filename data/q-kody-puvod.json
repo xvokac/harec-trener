@@ -1,0 +1,38 @@
+{
+  "_info": "Pomůcky ke Q kódům, seskupené podle 2. písmene. Klíč = Q kód bez otazníku. Zdroj pro scripts/apply-hints.mjs a přehled Q-KODY.md.",
+  "title": "Q kódy – přehled podle druhého písmene",
+  "intro": "Q kódy jsou trojpísmenné zkratky začínající písmenem Q, které rozumí operátor jakékoli národnosti. Pro všechny radiokomunikační služby jsou vyhrazeny skupiny **QRA až QUZ** (Q kódy ITU). **Druhé písmeno** napovídá oblast: **QR…** se týká hlavně *rádia a signálu* (síla, rušení, výkon, rychlost, volání), **QS…** *spojení a přenosu* (příjem, potvrzení, kmitočet), **QT…** *polohy a času*.\n\nKaždý kód má dvě podoby: **s otazníkem je to otázka** (QRO? = Mám zvýšit výkon? / Můžete zvýšit výkon?), **bez otazníku odpověď nebo pokyn** (QRO = Zvyšte výkon). Pomůcky u třetího písmene jsou jen berličky k zapamatování, ne skutečný původ – Q kódy byly přidělovány abecedně bez vztahu k slovům.\n\nUžitečné je učit se je **v párech**: QRO ↔ QRP (víc / méně výkonu), QRM ↔ QRN (rušení od lidí / od přírody), QRQ ↔ QRS (rychleji / pomaleji).",
+  "groups": [
+    { "id": "QR", "name": "QR… – rádio a signál" },
+    { "id": "QS", "name": "QS… – spojení a přenos" },
+    { "id": "QT", "name": "QT… – poloha a čas" },
+    { "id": "QZ", "name": "Mimo rozsah Q kódů ITU" }
+  ],
+  "items": {
+    "QRG": ["QR", "**G** – pomůcka: *Go* na kmitočet / přesný kmitočet. „QRG?“ = Jaký je můj přesný kmitočet?"],
+    "QRJ": ["QR", "Signály jsou příliš slabé, nemohu přijímat. Dnes se používá málo – častěji se dá horší report RST."],
+    "QRK": ["QR", "**Čitelnost** – odpovídá písmenu **R** v reportu RST (1–5). Pomůcka: K jako *Klarity*."],
+    "QRL": ["QR", "Jsem zaměstnán / kmitočet je obsazen. **QRL?** se vysílá **před každou výzvou CQ**. Pomůcka: L jako *Line busy* (linka obsazena)."],
+    "QRM": ["QR", "Rušení od **jiných stanic a lidí**. Pomůcka: **M** = *Man-made* (způsobené člověkem). Pár s QRN."],
+    "QRN": ["QR", "Rušení **atmosférické** (bouřky, praskání). Pomůcka: **N** = *Natural* (přírodní). Pár s QRM."],
+    "QRO": ["QR", "**Zvyšte výkon**; „QRO stanice“ = stanice s velkým výkonem. Pár s QRP. Pomůcka: O jako **O**hromný výkon."],
+    "QRP": ["QR", "**Snižte výkon**; „QRP provoz“ = provoz s malým výkonem (do 5 W v CW). Pár s QRO. Pomůcka: P jako **P**idi výkon."],
+    "QRS": ["QR", "**Vysílejte pomaleji.** Pomůcka: **S** = *Slow*. Opak je QRQ (*Quick*) – rychleji."],
+    "QRT": ["QR", "**Přestaňte vysílat** / končím provoz. Pomůcka: **T** = *Terminate* (ukončit)."],
+    "QRU": ["QR", "Nemám pro vás nic (nového). Pomůcka: *nothing for yo**U***."],
+    "QRV": ["QR", "Jsem připraven. „QRV na 2 m“ = jsem k zastižení na 2 m. Pomůcka: V jako *Vigilant* (ve střehu)."],
+    "QRX": ["QR", "**Počkejte**, zavolám vás. Pomůcka: X jako křížek v kalendáři – „počkej na můj termín“."],
+    "QRZ": ["QR", "**Kdo mě volá?** / Volá vás… Pomůcka: Z jako poslední písmeno – „kdo je tam na konci?“. Často po výzvě, když volající nebyl zachycen."],
+    "QSB": ["QS", "**Únik** – síla signálu kolísá (fading). Pomůcka: B jako *Bouncing* (signál skáče)."],
+    "QSD": ["QS", "Vaše **klíčování je vadné**, nesrozumitelné. Pomůcka: **D** = *Defective*."],
+    "QSK": ["QS", "Slyším vás **mezi svými značkami** – plný break-in (příjem i během klíčování). Pomůcka: **K** = *Key* (poslech mezi klíčováním)."],
+    "QSL": ["QS", "**Potvrzuji příjem.** Odtud **QSL lístek** – písemné potvrzení spojení. Pomůcka: **L** = *lístek*."],
+    "QSO": ["QS", "Mohu pracovat s… = **spojení**. „Měl jsem QSO s…“ = navázal jsem spojení. Pomůcka: O jako *Obousměrné* spojení."],
+    "QSV": ["QS", "Vysílejte **řadu písmen V** (···−) – pro ladění nebo zkoušku. Pomůcka: **V** je přímo vysílané písmeno."],
+    "QSX": ["QS", "**Poslouchám na kmitočtu …** – typické u split provozu DX stanic. Pomůcka: X jako *Cross* (vysílám jinde, než poslouchám)."],
+    "QSY": ["QS", "**Přelaďte se** na jiný kmitočet. „QSY 3 UP“ = přejděte o 3 kHz výš. Pomůcka: Y jako vidlička – *rozcestí*, jinam."],
+    "QSZ": ["QS", "Vysílejte **každé slovo dvakrát**. Pomůcka: **Z** připomíná číslici **2**."],
+    "QTH": ["QT", "**Moje stanoviště** je… Pomůcka: **H** = *Home* (domov). „QTH lokátor“ = čtverec podle polohy."],
+    "QZF": ["QZ", "Pozor: **QZF není Q kód ITU** (ten má rozsah QRA–QUZ). Význam *zero beat* má v amatérských sítích ARRL kód **QNZ**. Viz ERRATA-CTU.md – u zkoušky ale platí odpověď ČTÚ."]
+  }
+}
