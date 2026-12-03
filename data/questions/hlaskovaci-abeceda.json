@@ -6,7 +6,12 @@
     ],
     "question": "Písmeno A se hláskuje (česky / mezinárodně):",
     "correct": "Adam / Alpha",
-    "distractors": [],
+    "distractors": [
+      "Antonín / Alpha",
+      "Adam / Able",
+      "Alena / Amsterdam",
+      "Albert / Apple"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -23,7 +28,12 @@
     ],
     "question": "Písmeno B se hláskuje (česky / mezinárodně):",
     "correct": "Božena / Bravo",
-    "distractors": [],
+    "distractors": [
+      "Bedřich / Bravo",
+      "Božena / Baker",
+      "Bohumil / Beta",
+      "Barbora / Botel"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -40,7 +50,12 @@
     ],
     "question": "Písmeno C se hláskuje (česky / mezinárodně):",
     "correct": "Cyril / Charlie",
-    "distractors": [],
+    "distractors": [
+      "Cecílie / Charlie",
+      "Cyril / Canada",
+      "Ctirad / Copper",
+      "Cyprián / Casablanca"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -57,7 +72,12 @@
     ],
     "question": "Písmeno D se hláskuje (česky / mezinárodně):",
     "correct": "David / Delta",
-    "distractors": [],
+    "distractors": [
+      "Daniel / Delta",
+      "David / Dog",
+      "Dana / Denmark",
+      "Dominik / Dakota"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -74,7 +94,12 @@
     ],
     "question": "Písmeno E se hláskuje (česky / mezinárodně):",
     "correct": "Emil / Echo",
-    "distractors": [],
+    "distractors": [
+      "Eduard / Echo",
+      "Emil / Easy",
+      "Eva / Edison",
+      "Evžen / Europe"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -91,7 +116,12 @@
     ],
     "question": "Písmeno F se hláskuje (česky / mezinárodně):",
     "correct": "František / Foxtrot",
-    "distractors": [],
+    "distractors": [
+      "Filip / Foxtrot",
+      "František / Fox",
+      "Felix / Florida",
+      "Ferdinand / Football"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -108,7 +138,12 @@
     ],
     "question": "Písmeno G se hláskuje (česky / mezinárodně):",
     "correct": "Gustav / Golf",
-    "distractors": [],
+    "distractors": [
+      "Gabriela / Golf",
+      "Gustav / George",
+      "Gerta / Gamma",
+      "Gregor / Guitar"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -125,7 +160,12 @@
     ],
     "question": "Písmeno H se hláskuje (česky / mezinárodně):",
     "correct": "Helena / Hotel",
-    "distractors": [],
+    "distractors": [
+      "Hana / Hotel",
+      "Helena / How",
+      "Hugo / Henry",
+      "Hubert / Harry"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -142,7 +182,12 @@
     ],
     "question": "Písmeno I se hláskuje (česky / mezinárodně):",
     "correct": "Ivan / India",
-    "distractors": [],
+    "distractors": [
+      "Irena / India",
+      "Ivan / Item",
+      "Igor / Italy",
+      "Ilona / Iceland"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -159,7 +204,12 @@
     ],
     "question": "Písmeno J se hláskuje (česky / mezinárodně):",
     "correct": "Josef / Juliett",
-    "distractors": [],
+    "distractors": [
+      "Jan / Juliett",
+      "Josef / Jig",
+      "Jana / Johnny",
+      "Jaroslav / Jupiter"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -176,7 +226,12 @@
     ],
     "question": "Písmeno K se hláskuje (česky / mezinárodně):",
     "correct": "Karel / Kilo",
-    "distractors": [],
+    "distractors": [
+      "Kamil / Kilo",
+      "Karel / King",
+      "Kateřina / Kappa",
+      "Kryštof / Kentucky"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -193,7 +248,12 @@
     ],
     "question": "Písmeno L se hláskuje (česky / mezinárodně):",
     "correct": "Ludvík / Lima",
-    "distractors": [],
+    "distractors": [
+      "Lukáš / Lima",
+      "Ludvík / Love",
+      "Lenka / London",
+      "Lubomír / Lambda"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -210,7 +270,12 @@
     ],
     "question": "Písmeno M se hláskuje (česky / mezinárodně):",
     "correct": "Marie / Mike",
-    "distractors": [],
+    "distractors": [
+      "Marek / Mike",
+      "Marie / Metro",
+      "Martin / Madrid",
+      "Miroslav / Mexico"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -227,7 +292,12 @@
     ],
     "question": "Písmeno N se hláskuje (česky / mezinárodně):",
     "correct": "Norbert / November",
-    "distractors": [],
+    "distractors": [
+      "Nikola / November",
+      "Norbert / Nan",
+      "Natálie / Nectar",
+      "Nora / Norway"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -244,7 +314,12 @@
     ],
     "question": "Písmeno O se hláskuje (česky / mezinárodně):",
     "correct": "Otakar / Oscar",
-    "distractors": [],
+    "distractors": [
+      "Ondřej / Oscar",
+      "Otakar / Oboe",
+      "Olga / Omega",
+      "Oldřich / Ontario"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -261,7 +336,12 @@
     ],
     "question": "Písmeno P se hláskuje (česky / mezinárodně):",
     "correct": "Petr / Papa",
-    "distractors": [],
+    "distractors": [
+      "Pavel / Papa",
+      "Petr / Peter",
+      "Pavla / Pacific",
+      "Přemysl / Paris"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -278,7 +358,12 @@
     ],
     "question": "Písmeno Q se hláskuje (česky / mezinárodně):",
     "correct": "Quido / Quebec",
-    "distractors": [],
+    "distractors": [
+      "Quirin / Quebec",
+      "Quido / Queen",
+      "Quentin / Quartz",
+      "Quintus / Quiz"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -295,7 +380,12 @@
     ],
     "question": "Písmeno R se hláskuje (česky / mezinárodně):",
     "correct": "Rudolf / Romeo",
-    "distractors": [],
+    "distractors": [
+      "Radek / Romeo",
+      "Rudolf / Roger",
+      "Renata / Rome",
+      "Robert / Radio"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -312,7 +402,12 @@
     ],
     "question": "Písmeno S se hláskuje (česky / mezinárodně):",
     "correct": "Svatopluk / Sierra",
-    "distractors": [],
+    "distractors": [
+      "Stanislav / Sierra",
+      "Svatopluk / Sugar",
+      "Simona / Santiago",
+      "Samuel / Sigma"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -329,7 +424,12 @@
     ],
     "question": "Písmeno T se hláskuje (česky / mezinárodně):",
     "correct": "Tomáš / Tango",
-    "distractors": [],
+    "distractors": [
+      "Tereza / Tango",
+      "Tomáš / Tare",
+      "Tadeáš / Texas",
+      "Teodor / Tokyo"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -346,7 +446,12 @@
     ],
     "question": "Písmeno U se hláskuje (česky / mezinárodně):",
     "correct": "Urban / Uniform",
-    "distractors": [],
+    "distractors": [
+      "Uršula / Uniform",
+      "Urban / Uncle",
+      "Ulrika / Utah",
+      "Ubald / Ultra"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -363,7 +468,12 @@
     ],
     "question": "Písmeno V se hláskuje (česky / mezinárodně):",
     "correct": "Václav / Victor",
-    "distractors": [],
+    "distractors": [
+      "Vladimír / Victor",
+      "Václav / Venus",
+      "Věra / Vienna",
+      "Viktor / Valencia"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -380,7 +490,12 @@
     ],
     "question": "Písmeno W se hláskuje (česky / mezinárodně):",
     "correct": "dvojité V / Whisky",
-    "distractors": [],
+    "distractors": [
+      "Walter / Whisky",
+      "dvojité V / William",
+      "Wanda / Washington",
+      "Wolfgang / Water"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -397,7 +512,12 @@
     ],
     "question": "Písmeno X se hláskuje (česky / mezinárodně):",
     "correct": "Xaver / X-ray",
-    "distractors": [],
+    "distractors": [
+      "Xenie / X-ray",
+      "Xaver / Xylophone",
+      "Xantipa / Xenon",
+      "Xerxes / Xmas"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -414,7 +534,12 @@
     ],
     "question": "Písmeno Y se hláskuje (česky / mezinárodně):",
     "correct": "Ypsilon / Yankee",
-    "distractors": [],
+    "distractors": [
+      "Yveta / Yankee",
+      "Ypsilon / Yoke",
+      "Yvona / Yellow",
+      "Yorick / Yukon"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -431,7 +556,12 @@
     ],
     "question": "Písmeno Z se hláskuje (česky / mezinárodně):",
     "correct": "Zuzana / Zulu",
-    "distractors": [],
+    "distractors": [
+      "Zdeněk / Zulu",
+      "Zuzana / Zebra",
+      "Zora / Zeta",
+      "Zbyněk / Zürich"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -448,7 +578,12 @@
     ],
     "question": "Písmeno A se hláskuje (česky / mezinárodně):",
     "correct": "Adam / Alpha",
-    "distractors": [],
+    "distractors": [
+      "Antonín / Alpha",
+      "Adam / Able",
+      "Alena / Amsterdam",
+      "Albert / Apple"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -465,7 +600,12 @@
     ],
     "question": "Písmeno B se hláskuje (česky / mezinárodně):",
     "correct": "Božena / Bravo",
-    "distractors": [],
+    "distractors": [
+      "Bedřich / Bravo",
+      "Božena / Baker",
+      "Bohumil / Beta",
+      "Barbora / Botel"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -482,7 +622,12 @@
     ],
     "question": "Písmeno C se hláskuje (česky / mezinárodně):",
     "correct": "Cyril / Charlie",
-    "distractors": [],
+    "distractors": [
+      "Cecílie / Charlie",
+      "Cyril / Canada",
+      "Ctirad / Copper",
+      "Cyprián / Casablanca"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -499,7 +644,12 @@
     ],
     "question": "Písmeno D se hláskuje (česky / mezinárodně):",
     "correct": "David / Delta",
-    "distractors": [],
+    "distractors": [
+      "Daniel / Delta",
+      "David / Dog",
+      "Dana / Denmark",
+      "Dominik / Dakota"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -516,7 +666,12 @@
     ],
     "question": "Písmeno E se hláskuje (česky / mezinárodně):",
     "correct": "Emil / Echo",
-    "distractors": [],
+    "distractors": [
+      "Eduard / Echo",
+      "Emil / Easy",
+      "Eva / Edison",
+      "Evžen / Europe"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -533,7 +688,12 @@
     ],
     "question": "Písmeno F se hláskuje (česky / mezinárodně):",
     "correct": "František / Foxtrot",
-    "distractors": [],
+    "distractors": [
+      "Filip / Foxtrot",
+      "František / Fox",
+      "Felix / Florida",
+      "Ferdinand / Football"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -550,7 +710,12 @@
     ],
     "question": "Písmeno G se hláskuje (česky / mezinárodně):",
     "correct": "Gustav / Golf",
-    "distractors": [],
+    "distractors": [
+      "Gabriela / Golf",
+      "Gustav / George",
+      "Gerta / Gamma",
+      "Gregor / Guitar"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -567,7 +732,12 @@
     ],
     "question": "Písmeno H se hláskuje (česky / mezinárodně):",
     "correct": "Helena / Hotel",
-    "distractors": [],
+    "distractors": [
+      "Hana / Hotel",
+      "Helena / How",
+      "Hugo / Henry",
+      "Hubert / Harry"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -584,7 +754,12 @@
     ],
     "question": "Písmeno I se hláskuje (česky / mezinárodně):",
     "correct": "Ivan / India",
-    "distractors": [],
+    "distractors": [
+      "Irena / India",
+      "Ivan / Item",
+      "Igor / Italy",
+      "Ilona / Iceland"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -601,7 +776,12 @@
     ],
     "question": "Písmeno J se hláskuje (česky / mezinárodně):",
     "correct": "Josef / Juliett",
-    "distractors": [],
+    "distractors": [
+      "Jan / Juliett",
+      "Josef / Jig",
+      "Jana / Johnny",
+      "Jaroslav / Jupiter"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -618,7 +798,12 @@
     ],
     "question": "Písmeno K se hláskuje (česky / mezinárodně):",
     "correct": "Karel / Kilo",
-    "distractors": [],
+    "distractors": [
+      "Kamil / Kilo",
+      "Karel / King",
+      "Kateřina / Kappa",
+      "Kryštof / Kentucky"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -635,7 +820,12 @@
     ],
     "question": "Písmeno L se hláskuje (česky / mezinárodně):",
     "correct": "Ludvík / Lima",
-    "distractors": [],
+    "distractors": [
+      "Lukáš / Lima",
+      "Ludvík / Love",
+      "Lenka / London",
+      "Lubomír / Lambda"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -652,7 +842,12 @@
     ],
     "question": "Písmeno M se hláskuje (česky / mezinárodně):",
     "correct": "Marie / Mike",
-    "distractors": [],
+    "distractors": [
+      "Marek / Mike",
+      "Marie / Metro",
+      "Martin / Madrid",
+      "Miroslav / Mexico"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -669,7 +864,12 @@
     ],
     "question": "Písmeno N se hláskuje (česky / mezinárodně):",
     "correct": "Norbert / November",
-    "distractors": [],
+    "distractors": [
+      "Nikola / November",
+      "Norbert / Nan",
+      "Natálie / Nectar",
+      "Nora / Norway"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -686,7 +886,12 @@
     ],
     "question": "Písmeno O se hláskuje (česky / mezinárodně):",
     "correct": "Otakar / Oscar",
-    "distractors": [],
+    "distractors": [
+      "Ondřej / Oscar",
+      "Otakar / Oboe",
+      "Olga / Omega",
+      "Oldřich / Ontario"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -703,7 +908,12 @@
     ],
     "question": "Písmeno P se hláskuje (česky / mezinárodně):",
     "correct": "Petr / Papa",
-    "distractors": [],
+    "distractors": [
+      "Pavel / Papa",
+      "Petr / Peter",
+      "Pavla / Pacific",
+      "Přemysl / Paris"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -720,7 +930,12 @@
     ],
     "question": "Písmeno Q se hláskuje (česky / mezinárodně):",
     "correct": "Quido / Quebec",
-    "distractors": [],
+    "distractors": [
+      "Quirin / Quebec",
+      "Quido / Queen",
+      "Quentin / Quartz",
+      "Quintus / Quiz"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -737,7 +952,12 @@
     ],
     "question": "Písmeno R se hláskuje (česky / mezinárodně):",
     "correct": "Rudolf / Romeo",
-    "distractors": [],
+    "distractors": [
+      "Radek / Romeo",
+      "Rudolf / Roger",
+      "Renata / Rome",
+      "Robert / Radio"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -754,7 +974,12 @@
     ],
     "question": "Písmeno S se hláskuje (česky / mezinárodně):",
     "correct": "Svatopluk / Sierra",
-    "distractors": [],
+    "distractors": [
+      "Stanislav / Sierra",
+      "Svatopluk / Sugar",
+      "Simona / Santiago",
+      "Samuel / Sigma"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -771,7 +996,12 @@
     ],
     "question": "Písmeno T se hláskuje (česky / mezinárodně):",
     "correct": "Tomáš / Tango",
-    "distractors": [],
+    "distractors": [
+      "Tereza / Tango",
+      "Tomáš / Tare",
+      "Tadeáš / Texas",
+      "Teodor / Tokyo"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -788,7 +1018,12 @@
     ],
     "question": "Písmeno U se hláskuje (česky / mezinárodně):",
     "correct": "Urban / Uniform",
-    "distractors": [],
+    "distractors": [
+      "Uršula / Uniform",
+      "Urban / Uncle",
+      "Ulrika / Utah",
+      "Ubald / Ultra"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -805,7 +1040,12 @@
     ],
     "question": "Písmeno V se hláskuje (česky / mezinárodně):",
     "correct": "Václav / Victor",
-    "distractors": [],
+    "distractors": [
+      "Vladimír / Victor",
+      "Václav / Venus",
+      "Věra / Vienna",
+      "Viktor / Valencia"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -822,7 +1062,12 @@
     ],
     "question": "Písmeno W se hláskuje (česky / mezinárodně):",
     "correct": "dvojité V / Whisky",
-    "distractors": [],
+    "distractors": [
+      "Walter / Whisky",
+      "dvojité V / William",
+      "Wanda / Washington",
+      "Wolfgang / Water"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -839,7 +1084,12 @@
     ],
     "question": "Písmeno X se hláskuje (česky / mezinárodně):",
     "correct": "Xaver / X-ray",
-    "distractors": [],
+    "distractors": [
+      "Xenie / X-ray",
+      "Xaver / Xylophone",
+      "Xantipa / Xenon",
+      "Xerxes / Xmas"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -856,7 +1106,12 @@
     ],
     "question": "Písmeno Y se hláskuje (česky / mezinárodně):",
     "correct": "Ypsilon / Yankee",
-    "distractors": [],
+    "distractors": [
+      "Yveta / Yankee",
+      "Ypsilon / Yoke",
+      "Yvona / Yellow",
+      "Yorick / Yukon"
+    ],
     "explanation": null,
     "hint": null,
     "source": {
@@ -873,7 +1128,12 @@
     ],
     "question": "Písmeno Z se hláskuje (česky / mezinárodně):",
     "correct": "Zuzana / Zulu",
-    "distractors": [],
+    "distractors": [
+      "Zdeněk / Zulu",
+      "Zuzana / Zebra",
+      "Zora / Zeta",
+      "Zbyněk / Zürich"
+    ],
     "explanation": null,
     "hint": null,
     "source": {

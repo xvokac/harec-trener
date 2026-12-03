@@ -63,7 +63,8 @@ function autoDistractors(q, pool) {
 
 // vrací { options, auto } nebo null (= kartičkový režim)
 async function optionsFor(q, { allowAuto = false } = {}) {
-  let ds = hasOptions(q) ? q.distractors.slice(0, 2) : null;
+  // víc než 2 chybné odpovědi = při každém zobrazení se náhodně vyberou dvě
+  let ds = hasOptions(q) ? shuffle(q.distractors).slice(0, 2) : null;
   let auto = false;
   if (!ds && (allowAuto || topicById(q.topic)?.explain === 'none')) {
     ds = autoDistractors(q, await loadTopic(q.topic));
