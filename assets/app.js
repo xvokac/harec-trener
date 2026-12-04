@@ -128,7 +128,23 @@ async function viewHome() {
           </article>`;
         }).join('')}
       </div>
-    </section>`).join('');
+    </section>`).join('') + await tablesHomeHTML();
+}
+
+async function tablesHomeHTML() {
+  const tables = await loadTables();
+  return tables.length ? `
+    <section>
+      <h2>Přehledové tabulky</h2>
+      <div class="grid">
+        ${tables.map((x) => `
+        <article class="card">
+          <h3>${esc(x.title)}</h3>
+          <p class="muted">zvýrazněno, co je v testu ČTÚ</p>
+          <div class="actions"><a class="btn" href="#/tabulka/${x.id}">Otevřít</a></div>
+        </article>`).join('')}
+      </div>
+    </section>` : '';
 }
 
 // Přehledy „k naučení“ (zkratky, Q kódy): tabulka po skupinách s pomůckou a vyhledáváním
@@ -181,13 +197,82 @@ async function viewOverview(t, qs) {
   };
 }
 
+// ---------- přehledové tabulky (pásma, nežádoucí vyzařování) ----------
+// Data v data/tabulky.json. Buňka = text | { t, q: [id otázek] } | pole takových částí.
+// Část s otázkou aktuální třídy se zvýrazní; klepnutím se ukáže znění otázky.
+let tablesP;
+const loadTables = () => (tablesP ||= getJSON('data/tabulky.json').then((d) => d.tables).catch(() => []));
+const cellParts = (cell) => (Array.isArray(cell) ? cell : [cell])
+  .filter((p) => p !== '' && p != null).map((p) => (typeof p === 'string' ? { t: p } : p));
+
+async function viewTable(id) {
+  const tb = (await loadTables()).find((x) => x.id === id);
+  if (!tb) { location.hash = '#/'; return; }
+  const byId = new Map((await loadAll()).map((q) => [q.id, q]));
+  const hits = (p) => (p.q || []).filter((i) => byId.has(i));
+  const used = new Set();
+  // nezalamovat uvnitř čísel a mezi číslem a jednotkou („1 810 kHz“)
+  // a celý rozsah „1 810–1 838 kHz“ držet na jednom řádku
+  const nb = (t) => esc(t).replace(/(\d) (?=\d)/g, '$1\u00a0').replace(/(\d) (?=(kHz|MHz|GHz|W|mW|µW|dB)\b)/g, '$1\u00a0')
+    .replace(/\d[\d\u00a0,]*–\d[\d\u00a0,]*(\u00a0[kMG]Hz)?/g, '<span class="nw">$&</span>');
+  const cellHTML = (cell) => cellParts(cell).map((p) => {
+    const h = hits(p);
+    h.forEach((i) => used.add(i));
+    return h.length ? `<button class="hit" data-q="${h.join(' ')}">${nb(p.t)}</button>` : `<span>${nb(p.t)}</span>`;
+  }).join('<br>') || '<span class="muted">–</span>';
+  // pro třídu N přesunout sloupec „Třída N“ hned za první sloupec (na mobilu je hned vidět)
+  const order = (sec) => {
+    const i = sec.cols.indexOf('Třída N');
+    const idx = sec.cols.map((_, k) => k);
+    if (state.cls === 'N' && i > 1) idx.splice(1, 0, ...idx.splice(i, 1));
+    return { ...sec, cols: idx.map((k) => sec.cols[k]), rows: sec.rows.map((r) => idx.map((k) => r[k])) };
+  };
+  const sections = tb.sections.map(order).map((sec) => `
+    <section class="tsec">
+      <h3>${esc(sec.name)}</h3>
+      <div class="tbl-wrap"><table class="bands ${sec.cols.length > 5 ? 'wide' : ''}">
+        <tr>${sec.cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr>
+        ${sec.rows.map((r) => { const cells = r.map(cellHTML); return `<tr class="${cells.some((c) => c.includes('class="hit"')) ? 'has-hit' : ''}">${cells.map((c) => `<td>${c}</td>`).join('')}</tr>`; }).join('')}
+      </table></div>
+      <div class="qbox" hidden></div>
+    </section>`).join('');
+  const notes = (tb.notes || []).map((n) => { const c = cellHTML(n); return `<li class="${c.includes('class="hit"') ? 'has-hit' : ''}">${c}</li>`; }).join('');
+  app.innerHTML = `
+    <h2>${esc(tb.title)}</h2>
+    <div class="intro">${md(tb.intro || '')}</div>
+    <p class="legend"><span class="hit">zvýrazněno</span> = je v testu ČTÚ pro třídu <strong>${state.cls}</strong>
+      (${used.size} otázek) – klepnutím zobrazíte otázku.
+      <label class="only"><input type="checkbox" id="onlyhit"> jen řádky z testu</label></p>
+    ${sections}
+    ${notes ? `<section class="tsec"><h3>Dále si pamatujte</h3><ul class="tnotes">${notes}</ul><div class="qbox" hidden></div></section>` : ''}
+    ${tb.sources ? `<p class="muted small">Zdroj: ${md(tb.sources).replace(/^<p>|<\/p>$/g, '')}</p>` : ''}
+    <p>${[...new Set(tb.topics || [])].filter(topicById).map((t) => `<a class="btn ghost" href="#/tema/${t}/procvic">Procvičovat: ${esc(topicById(t).name)}</a>`).join(' ')}</p>`;
+  app.querySelectorAll('button.hit').forEach((b) => b.onclick = () => {
+    const box = b.closest('.tsec').querySelector('.qbox');
+    const same = !box.hidden && box.dataset.q === b.dataset.q;
+    app.querySelectorAll('button.hit.on').forEach((x) => x.classList.remove('on'));
+    if (same) { box.hidden = true; return; }
+    b.classList.add('on');
+    box.dataset.q = b.dataset.q;
+    box.innerHTML = b.dataset.q.split(' ').map((i) => byId.get(i)).map((q) => `
+      <p class="q">${esc(q.question)}</p><p class="a">✔ ${esc(q.correct)}</p>`).join('');
+    box.hidden = false;
+  });
+  document.getElementById('onlyhit').onchange = (e) => {
+    app.querySelectorAll('table.bands tr:not(:first-child), ul.tnotes li').forEach((el) => {
+      el.hidden = e.target.checked && !el.classList.contains('has-hit');
+    });
+  };
+}
+
 async function viewStudy(topicId) {
   const t = topicById(topicId);
   const qs = await loadTopic(topicId);
   if (OVERVIEWS[topicId]) return viewOverview(t, qs);
   app.innerHTML = `
     <h2>${esc(t.name)} – výuka</h2>
-    <p><a class="btn" href="#/tema/${t.id}/procvic">Procvičovat toto téma</a></p>
+    <p><a class="btn" href="#/tema/${t.id}/procvic">Procvičovat toto téma</a>
+      ${(await loadTables()).filter((x) => x.topics?.includes(t.id)).map((x) => `<a class="btn ghost" href="#/tabulka/${x.id}">Tabulka: ${esc(x.title)}</a>`).join(' ')}</p>
     <ol class="study ${t.explain === 'none' ? 'compact' : ''}">
       ${qs.map((q) => `
         <li>
@@ -355,8 +440,10 @@ async function viewExam() {
 async function route() {
   const [, a, b, c] = location.hash.split('/');
   window.scrollTo(0, 0);
+  app.classList.toggle('wide', a === 'tabulka');
   try {
     if (a === 'tema' && topicById(b)) return await (c === 'procvic' ? viewPractice(b) : viewStudy(b));
+    if (a === 'tabulka') return await viewTable(b);
     if (a === 'zkouska') return await viewExam();
     if (a === 'chyby') return await viewMistakes();
     return await viewHome();

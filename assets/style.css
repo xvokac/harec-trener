@@ -1,11 +1,11 @@
 :root {
   --bg: #f7f6f2; --fg: #1d1f21; --muted: #6b6f74; --card: #fff; --line: #e2e0da;
-  --accent: #0b6e4f; --accent-fg: #fff; --ok: #1a7f37; --bad: #c0392b; --ok-bg: #e6f4ea; --bad-bg: #fdecea;
+  --accent: #0b6e4f; --accent-fg: #fff; --ok: #1a7f37; --bad: #c0392b; --ok-bg: #e6f4ea; --bad-bg: #fdecea; --hit: #fff1a8;
   --radius: 10px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #14171a; --fg: #e6e6e6; --muted: #9aa0a6; --card: #1d2125; --line: #2e3338;
-    --accent: #3fbf8f; --accent-fg: #0b1410; --ok: #5fd38a; --bad: #ff7b6b; --ok-bg: #16301f; --bad-bg: #3a1c19; }
+    --accent: #3fbf8f; --accent-fg: #0b1410; --ok: #5fd38a; --bad: #ff7b6b; --ok-bg: #16301f; --bad-bg: #3a1c19; --hit: #5b4b0a; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.5; }
@@ -79,3 +79,23 @@ table.abbr th:nth-child(2) { width: 30%; }
 table.abbr td { overflow-wrap: break-word; }
 @media (max-width: 600px) { table.abbr { font-size: .85rem; } table.abbr th:nth-child(1) { width: 7rem; } table.abbr td:first-child { white-space: normal; } }
 .intro { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .4rem 1rem; margin-bottom: .8rem; }
+/* přehledové tabulky (pásma, nežádoucí vyzařování) */
+.tsec h3 { margin: 1.4rem 0 .4rem; font-size: 1.05rem; }
+.tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+table.bands { margin: 0; font-size: .86rem; width: 100%; }
+table.bands.wide { min-width: 1000px; }
+main.wide { max-width: 1320px; }
+.nw { white-space: nowrap; }
+table.bands td, table.bands th { vertical-align: top; padding: .4rem .6rem; }
+table.bands th { background: var(--bg); white-space: nowrap; }
+table.bands td:first-child { font-weight: 600; white-space: nowrap; }
+table.bands td:first-child span + br + span, table.bands td:first-child .hit + br + span { font-weight: 400; color: var(--muted); }
+.hit { font: inherit; color: inherit; background: var(--hit); border: 0; border-radius: 4px; padding: 0 .3rem; cursor: pointer; text-align: left; line-height: 1.45; }
+.hit.on { outline: 2px solid var(--accent); }
+.legend { font-size: .9rem; }
+.legend .only { margin-left: .8rem; white-space: nowrap; cursor: pointer; }
+.qbox { background: var(--card); border: 1px solid var(--accent); border-radius: var(--radius); padding: .5rem 1rem; margin: .5rem 0; }
+.qbox .q { margin: .4rem 0 .1rem; }
+ul.tnotes { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .6rem 1rem .6rem 2rem; margin: 0; }
+ul.tnotes li { margin: .25rem 0; }
+@media (max-width: 600px) { table.bands { font-size: .8rem; } .legend .only { display: block; margin: .3rem 0 0; } }

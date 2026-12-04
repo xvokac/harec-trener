@@ -53,6 +53,19 @@ for (const file of readdirSync(join(ROOT, 'data/questions')).filter((f) => f.end
   report.push({ topic, total: list.length, withOpts, withExpl, explain: t?.explain });
 }
 
+// přehledové tabulky (data/tabulky.json): odkazované otázky musí existovat
+try {
+  const tb = JSON.parse(readFileSync(join(ROOT, 'data/tabulky.json'), 'utf8'));
+  const walk = (x, where) => {
+    if (Array.isArray(x)) x.forEach((v) => walk(v, where));
+    else if (x && typeof x === 'object') {
+      (x.q || []).forEach((i) => { if (!ids.has(i)) errors.push(`data/tabulky.json (${where}): neznámá otázka ${i}`); });
+      Object.values(x).forEach((v) => walk(v, where));
+    }
+  };
+  tb.tables.forEach((t) => walk(t, t.id));
+} catch (e) { errors.push(`data/tabulky.json: ${e.message}`); }
+
 if (process.argv.includes('--report')) {
   console.log('téma                   otázek  3 možnosti  výklad');
   for (const r of report) {

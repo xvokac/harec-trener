@@ -1,0 +1,1062 @@
+{
+ "tables": [
+  {
+   "id": "pasma",
+   "title": "Pásma, výkony a druhy provozu",
+   "topics": [
+    "rozvrh-kmitoctu",
+    "predpisy-cr"
+   ],
+   "intro": "Status a výkon určuje **vyhláška č. 156/2005 Sb.** (příloha 1), úseky pro jednotlivé druhy provozu **doporučení IARU Region 1** (§ 4 odst. 3). Výkonem se rozumí maximální výstupní (špičkový) výkon do napáječe.\n\n**P** = přednostní (primární) · **S** = podružné (sekundární) – nesmí rušit přednostní služby a nemůže žádat ochranu před nimi · **NIB** = na neinterferenční bázi – nesmí rušit přednostní služby, ale může žádat ochranu před jejich rušením · *bez označení* = vyhláška u pásma status neuvádí.",
+   "sections": [
+    {
+     "name": "Krátké vlny",
+     "cols": [
+      "Pásmo",
+      "Status",
+      "Výkon A",
+      "Třída N",
+      "Jen CW",
+      "Digitální provozy",
+      "FONE",
+      "Ostatní"
+     ],
+     "rows": [
+      [
+       [
+        "160 m",
+        "1 810–2 000 kHz"
+       ],
+       [
+        "1 810–1 850 kHz: P",
+        {
+         "t": "1 850–2 000 kHz: NIB (není přednostní)",
+         "q": [
+          "A-predpisy-cr-047"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "1 810–1 850 kHz: 750 W",
+         "q": [
+          "A-predpisy-cr-019"
+         ]
+        },
+        "1 850–1 890 kHz: 75 W",
+        {
+         "t": "1 890–2 000 kHz: 10 W",
+         "q": [
+          "A-predpisy-cr-020"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "1 830–2 000 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-002"
+         ]
+        },
+        {
+         "t": "10 W",
+         "q": [
+          "N-predpisy-cr-017",
+          "N-predpisy-cr-018"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "1 810–1 838 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-003",
+          "N-rozvrh-kmitoctu-004"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "1 838–1 843 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-004",
+          "N-rozvrh-kmitoctu-005"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "1 840–2 000 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-002",
+          "N-rozvrh-kmitoctu-003"
+         ]
+        },
+        {
+         "t": "SSB ne přímo na 1 840 kHz",
+         "q": [
+          "A-predpisy-cr-035",
+          "N-predpisy-cr-025"
+         ]
+        }
+       ],
+       ""
+      ],
+      [
+       [
+        "80 m",
+        "3 500–3 800 kHz"
+       ],
+       "P",
+       "750 W",
+       [
+        {
+         "t": "úsek 3 550–3 700 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-006"
+         ]
+        },
+        {
+         "t": "CW 3 550–3 580 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-009"
+         ]
+        },
+        {
+         "t": "FONE 3 600–3 700 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-007"
+         ]
+        },
+        {
+         "t": "CW DX: není určen",
+         "q": [
+          "N-rozvrh-kmitoctu-008"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "3 500–3 580 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-007"
+         ]
+        },
+        {
+         "t": "z toho CW DX 3 500–3 510 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-006"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "3 580–3 620 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-008",
+          "N-rozvrh-kmitoctu-010"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "3 600–3 800 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-005"
+         ]
+        }
+       ],
+       ""
+      ],
+      [
+       [
+        "40 m",
+        "7 000–7 200 kHz"
+       ],
+       "bez označení",
+       [
+        {
+         "t": "750 W (i v závodě na 7 105 kHz)",
+         "q": [
+          "A-predpisy-cr-016"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "nepovoleno",
+         "q": [
+          "N-predpisy-cr-016"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "7 000–7 040 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-010"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "7 040–7 060 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-011"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "7 050–7 200 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-009"
+         ]
+        }
+       ],
+       ""
+      ],
+      [
+       [
+        {
+         "t": "30 m (WARC)",
+         "q": [
+          "A-rozvrh-kmitoctu-041",
+          "N-rozvrh-kmitoctu-029"
+         ]
+        },
+        "10 100–10 150 kHz"
+       ],
+       "S",
+       "750 W",
+       "nepovoleno",
+       [
+        "10 100–10 140 kHz"
+       ],
+       [
+        {
+         "t": "10 140–10 150 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-013"
+         ]
+        },
+        {
+         "t": "jen úzkopásmové datové provozy",
+         "q": [
+          "A-predpisy-cr-036"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "FONE nepovolen",
+         "q": [
+          "A-rozvrh-kmitoctu-012"
+         ]
+        },
+        {
+         "t": "LSB tedy ne na 10,14 MHz",
+         "q": [
+          "A-predpisy-cr-025"
+         ]
+        }
+       ],
+       ""
+      ],
+      [
+       [
+        "20 m",
+        "14 000–14 350 kHz"
+       ],
+       "P",
+       "750 W",
+       "nepovoleno",
+       [
+        {
+         "t": "14 000–14 070 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-014"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "14 070–14 099 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-016"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "14 101–14 350 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-015"
+         ]
+        },
+        {
+         "t": "USB ne na 14,35 MHz (horní okraj)",
+         "q": [
+          "A-predpisy-cr-026"
+         ]
+        }
+       ],
+       [
+        "14 099–14 101 kHz majáky"
+       ]
+      ],
+      [
+       [
+        {
+         "t": "17 m (WARC)",
+         "q": [
+          "A-rozvrh-kmitoctu-041",
+          "N-rozvrh-kmitoctu-029"
+         ]
+        },
+        "18 068–18 168 kHz"
+       ],
+       "bez označení",
+       "750 W",
+       "nepovoleno",
+       [
+        {
+         "t": "18 068–18 095 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-017"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "18 095–18 109 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-019"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "18 111–18 168 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-018"
+         ]
+        }
+       ],
+       [
+        "18 109–18 111 kHz majáky"
+       ]
+      ],
+      [
+       [
+        "15 m",
+        "21 000–21 450 kHz"
+       ],
+       "bez označení",
+       "750 W",
+       [
+        {
+         "t": "úsek 21 050–21 200 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-011"
+         ]
+        },
+        {
+         "t": "CW 21 050–21 070 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-013"
+         ]
+        },
+        {
+         "t": "FONE 21 151–21 200 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-012"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "21 000–21 070 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-020"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "21 070–21 120 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-022",
+          "N-rozvrh-kmitoctu-014"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "21 151–21 450 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-021"
+         ]
+        }
+       ],
+       [
+        "21 149–21 151 kHz majáky"
+       ]
+      ],
+      [
+       [
+        {
+         "t": "12 m (WARC)",
+         "q": [
+          "A-rozvrh-kmitoctu-041",
+          "N-rozvrh-kmitoctu-029"
+         ]
+        },
+        "24 890–24 990 kHz"
+       ],
+       "bez označení",
+       [
+        {
+         "t": "750 W (např. na 24 950 kHz)",
+         "q": [
+          "A-predpisy-cr-017"
+         ]
+        }
+       ],
+       "nepovoleno",
+       [
+        {
+         "t": "24 890–24 915 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-024"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "24 915–24 929 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-025"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "24 931–24 990 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-023"
+         ]
+        }
+       ],
+       [
+        "24 929–24 931 kHz majáky"
+       ]
+      ],
+      [
+       [
+        "10 m",
+        "28 000–29 700 kHz"
+       ],
+       "bez označení",
+       "750 W",
+       [
+        {
+         "t": "úsek 28 050–28 400 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-015"
+         ]
+        },
+        {
+         "t": "CW 28 050–28 070 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-017"
+         ]
+        },
+        {
+         "t": "FONE 28 225–28 400 kHz",
+         "q": [
+          "N-rozvrh-kmitoctu-016"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "28 000–28 070 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-027"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "28 070–28 190 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-028",
+          "N-rozvrh-kmitoctu-018"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "28 225–29 300 kHz",
+         "q": [
+          "A-rozvrh-kmitoctu-026"
+         ]
+        }
+       ],
+       [
+        "28 190–28 225 kHz majáky",
+        {
+         "t": "29 300–29 510 kHz jen družice (down-link)",
+         "q": [
+          "A-rozvrh-kmitoctu-029"
+         ]
+        },
+        "29 510–29 700 kHz FM, převáděče"
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "VKV a UKV",
+     "cols": [
+      "Pásmo",
+      "Status",
+      "Výkon A",
+      "Třída N",
+      "CW",
+      "FONE / všechny druhy",
+      "Majáky",
+      "Ostatní"
+     ],
+     "rows": [
+      [
+       [
+        "6 m",
+        "50–52 MHz"
+       ],
+       [
+        {
+         "t": "NIB (na neinterferenční bázi)",
+         "q": [
+          "A-predpisy-cr-048"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "25 W (i v závodě)",
+         "q": [
+          "A-predpisy-cr-018"
+         ]
+        }
+       ],
+       "nepovoleno",
+       [
+        {
+         "t": "jen CW 50,0–50,1 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-032"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "všechny úzkopásmové 50,1–52 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-030"
+         ]
+        },
+        {
+         "t": "přímé FM FONE 51,41–51,59 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-031"
+         ]
+        }
+       ],
+       "",
+       ""
+      ],
+      [
+       [
+        "2 m",
+        "144–146 MHz"
+       ],
+       "P",
+       "750 W",
+       "celé pásmo, 10 W",
+       [
+        {
+         "t": "jen CW 144,000–144,110 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-033",
+          "N-rozvrh-kmitoctu-019"
+         ]
+        },
+        {
+         "t": "EME CW: úsek není určen",
+         "q": [
+          "A-rozvrh-kmitoctu-034",
+          "N-rozvrh-kmitoctu-020"
+         ]
+        }
+       ],
+       "",
+       [
+        {
+         "t": "144,400–144,490 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-036",
+          "N-rozvrh-kmitoctu-022"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "145,806–146,000 MHz jen družice",
+         "q": [
+          "A-rozvrh-kmitoctu-035",
+          "N-rozvrh-kmitoctu-021"
+         ]
+        }
+       ]
+      ],
+      [
+       [
+        "70 cm",
+        "430–440 MHz"
+       ],
+       "bez označení",
+       "750 W",
+       "celé pásmo, 10 W",
+       [
+        {
+         "t": "přednostně CW 432,025–432,100 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-039",
+          "N-rozvrh-kmitoctu-025"
+         ]
+        },
+        {
+         "t": "CW i SSB 432,100–432,400 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-040",
+          "N-rozvrh-kmitoctu-026"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "všechny druhy 432,500–432,975 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-038",
+          "N-rozvrh-kmitoctu-024"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "432,400–432,490 MHz",
+         "q": [
+          "A-rozvrh-kmitoctu-037",
+          "N-rozvrh-kmitoctu-023"
+         ]
+        }
+       ],
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "Dlouhé vlny a mikrovlny",
+     "cols": [
+      "Pásmo",
+      "Status",
+      "Výkon A",
+      "Třída N"
+     ],
+     "rows": [
+      [
+       [
+        "2 200 m",
+        "135,7–137,8 kHz"
+       ],
+       "S (jen A1A, F1A, G1A)",
+       "750 W",
+       "nepovoleno"
+      ],
+      [
+       [
+        "23 cm",
+        "1 240–1 300 MHz"
+       ],
+       "S",
+       "750 W",
+       [
+        {
+         "t": "celé pásmo 1 240–1 300 MHz, 10 W",
+         "q": [
+          "N-rozvrh-kmitoctu-027"
+         ]
+        }
+       ]
+      ],
+      [
+       [
+        "13 cm",
+        "2 300–2 450 MHz"
+       ],
+       "S",
+       "750 W",
+       [
+        {
+         "t": "celé pásmo 2 300–2 450 MHz, 10 W",
+         "q": [
+          "N-rozvrh-kmitoctu-028"
+         ]
+        }
+       ]
+      ],
+      [
+       [
+        "9 cm",
+        "3 400–3 410 MHz"
+       ],
+       "NIB",
+       "25 W",
+       "10 W"
+      ],
+      [
+       [
+        "6 cm",
+        "5 650–5 850 MHz"
+       ],
+       "S",
+       "750 W",
+       "10 W"
+      ],
+      [
+       [
+        "3 cm",
+        "10,0–10,5 GHz"
+       ],
+       "bez označení",
+       "750 W",
+       "10 W"
+      ],
+      [
+       [
+        "1,2 cm",
+        "24,00–24,25 GHz"
+       ],
+       "24,00–24,05 P; 24,05–24,25 S",
+       "750 W",
+       "10 W"
+      ],
+      [
+       [
+        "vyšší",
+        "47 GHz, 76–81 GHz, 122–141 GHz, 241–250 GHz"
+       ],
+       "P / S podle úseku",
+       "750 W",
+       "10 W"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    [
+     {
+      "t": "Rozvrh kmitočtů a druhů provozu se řídí doporučením IARU Region 1.",
+      "q": [
+       "A-rozvrh-kmitoctu-001",
+       "N-rozvrh-kmitoctu-001"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Třída A: 750 W. V mezinárodním závodě a při EME: 1 500 W v zastavěném území, 3 000 W mimo něj.",
+      "q": [
+       "A-predpisy-cr-012"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Třída N: 10 W ve všech svých pásmech, i v závodě.",
+      "q": [
+       "N-predpisy-cr-012"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Neobsluhovaná stanice: nejvýše 50 W.",
+      "q": [
+       "A-predpisy-cr-044"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Více koncových stupňů na stejném kmitočtu: limit platí pro součet jejich výkonů.",
+      "q": [
+       "A-predpisy-cr-027"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Pásma WARC (30 m, 17 m, 12 m) se nepoužívají pro závody.",
+      "q": [
+       "A-provozni-dovednosti-024",
+       "N-provozni-dovednosti-011"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Při ohrožení života, zdraví a majetku lze k tísňové komunikaci použít libovolné amatérské pásmo.",
+      "q": [
+       "A-predpisy-cr-040",
+       "N-predpisy-cr-028"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Podružná báze: vysílání nesmí škodlivě rušit stanice přednostních služeb.",
+      "q": [
+       "A-predpisy-itu-016",
+       "N-predpisy-itu-016"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Pomůcka k SSB: pod 10 MHz se používá LSB (signál leží pod udaným kmitočtem), nad 10 MHz USB (nad ním). Proto nelze SSB přesně na dolní hranici úseku FONE (1 840 kHz) ani USB na horní hranici pásma (14 350 kHz).",
+      "q": [
+       "A-predpisy-cr-035",
+       "N-predpisy-cr-025",
+       "A-predpisy-cr-026"
+      ]
+     }
+    ]
+   ],
+   "sources": "[Vyhláška č. 156/2005 Sb.](https://www.zakonyprolidi.cz/cs/2005-156) · [IARU Region 1 – band plany](https://www.iaru-r1.org/on-the-air/band-plans/) · úseky v tabulce jsou v podobě, v jaké je uvádí sada otázek ČTÚ 05/2026; aktuální band plan IARU se v detailech může lišit."
+  },
+  {
+   "id": "vyzarovani",
+   "title": "Nežádoucí vyzařování",
+   "topics": [
+    "predpisy-cr",
+    "ruseni"
+   ],
+   "intro": "**Vyhláška č. 156/2005 Sb., § 9 odst. 1:** výkon jednotlivých kmitočtových složek nežádoucího vyzařování nesmí překročit hodnoty v tabulce. Platí vždy **obě** podmínky – potlačení o daný počet dB vůči výkonu vysílače **a zároveň** absolutní strop (ten, který je přísnější).\n\nJak si to zapamatovat: **KV = 40 dB / 50 mW**. Nad 30 MHz rozhoduje výkon: do 25 W stačí 40 dB, ale strop je jen **25 µW**; nad 25 W je potřeba **60 dB** se stropem **1 mW** (do 235 MHz) nebo **20 mW** (do 960 MHz).",
+   "sections": [
+    {
+     "name": "Limity podle § 9 odst. 1",
+     "cols": [
+      "Kmitočty",
+      "Střední výkon vysílače",
+      "Potlačení nežádoucí složky",
+      "Ale nejvýše",
+      "Které pásmo"
+     ],
+     "rows": [
+      [
+       "9 kHz – 30 MHz",
+       "bez rozlišení",
+       [
+        {
+         "t": "−40 dB",
+         "q": [
+          "A-predpisy-cr-033"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "50 mW",
+         "q": [
+          "A-predpisy-cr-033"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "KV pásma 160–10 m (pod 29,7 MHz)",
+         "q": [
+          "A-predpisy-cr-033"
+         ]
+        }
+       ]
+      ],
+      [
+       "30 – 235 MHz",
+       "nad 25 W",
+       [
+        {
+         "t": "−60 dB",
+         "q": [
+          "A-predpisy-cr-032"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "1 mW",
+         "q": [
+          "A-predpisy-cr-032"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "2 m",
+         "q": [
+          "A-predpisy-cr-032"
+         ]
+        }
+       ]
+      ],
+      [
+       "30 – 235 MHz",
+       "do 25 W",
+       [
+        {
+         "t": "−40 dB",
+         "q": [
+          "A-predpisy-cr-031"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "25 µW",
+         "q": [
+          "A-predpisy-cr-031"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "6 m (tam je max. 25 W), slabší 2 m",
+         "q": [
+          "A-predpisy-cr-031"
+         ]
+        }
+       ]
+      ],
+      [
+       "235 – 960 MHz",
+       "nad 25 W",
+       [
+        {
+         "t": "−60 dB",
+         "q": [
+          "A-predpisy-cr-034"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "20 mW",
+         "q": [
+          "A-predpisy-cr-034"
+         ]
+        }
+       ],
+       [
+        {
+         "t": "70 cm",
+         "q": [
+          "A-predpisy-cr-034"
+         ]
+        }
+       ]
+      ],
+      [
+       "235 – 960 MHz",
+       "do 25 W",
+       "−40 dB",
+       "25 µW",
+       "slabší 70 cm"
+      ],
+      [
+       "960 MHz – 17,7 GHz",
+       "nad 10 W",
+       "−50 dB",
+       "100 mW",
+       "23 cm až 3 cm"
+      ],
+      [
+       "960 MHz – 17,7 GHz",
+       "do 10 W",
+       "–",
+       "100 µW",
+       "23 cm až 3 cm"
+      ],
+      [
+       "nad 17,7 GHz",
+       "–",
+       "co nejnižší podle současného stavu techniky (RR AP S3)",
+       "–",
+       "1,2 cm a výše"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    [
+     {
+      "t": "Během změny vysílacího kmitočtu nesmí být vyzařována žádná energie – s výjimkou provozu přes družice (§ 9 odst. 3).",
+      "q": [
+       "A-predpisy-cr-003",
+       "N-predpisy-cr-003"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Vysílač s výkonem nad 6 W musí mít nesymetrický výstup 50–100 Ω (§ 9 odst. 4).",
+      "q": [
+       "A-predpisy-cr-024",
+       "N-predpisy-cr-022"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Harmonické KV vysílače potlačí hornofrekvenční zádrž (dolní propust) mezi vysílačem a anténou.",
+      "q": [
+       "A-ruseni-001",
+       "N-ruseni-001"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Příčinou nežádoucího vyzařování může být špatné stínění vysílače.",
+      "q": [
+       "A-ruseni-006",
+       "N-ruseni-006"
+      ]
+     }
+    ],
+    [
+     {
+      "t": "Špatně přizpůsobená anténa → nežádoucí vyzařování z napáječe (souosého kabelu).",
+      "q": [
+       "A-ruseni-008",
+       "N-ruseni-008"
+      ]
+     }
+    ]
+   ],
+   "sources": "[Vyhláška č. 156/2005 Sb., § 9](https://www.zakonyprolidi.cz/cs/2005-156)"
+  }
+ ]
+}
