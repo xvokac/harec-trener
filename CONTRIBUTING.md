@@ -22,6 +22,8 @@ Pokud nechcete pracovat s Gitem, založte *Issue* s textem výkladu – zapracuj
 - Stejný formát a jednotky jako správná odpověď, podobná délka.
 - Nesmí být „také trochu správně“.
 
+U Q kódů, zkratek a prefixů se chybné odpovědi nepíší ručně: aplikace vybírá ze správných odpovědí jiných otázek téhož tématu ty **nejpodobnější** té správné (QRM → QRN?/QRX…, OK → OM/OE, EA8 → EA6/EA…). Odpovědi, které se navzájem nabízet nesmějí, protože znamenají skoro totéž (např. R a RCVD), patří do `similarMeaning` u tématu v `data/topics.json`.
+
 ## Výklad
 
 Podle typu tématu (`data/topics.json`):

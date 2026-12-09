@@ -1,4 +1,5 @@
 import { md, esc } from './md.js';
+import { autoDistractors } from './distractors.js';
 
 const REPO = 'https://github.com/xvokac/harec-trener';
 
@@ -49,25 +50,13 @@ function record(q, ok) {
 const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const hasOptions = (q) => Array.isArray(q.distractors) && q.distractors.length >= 2;
 
-// Chybné odpovědi vybrané ze správných odpovědí jiných otázek téhož tématu.
-// Pro Q kódy, zkratky, prefixy a abecedu je to plnohodnotné; jinde jen nouzové řešení.
-function autoDistractors(q, pool) {
-  const same = (s) => s.trim().toLowerCase();
-  const isQ = q.correct.trim().endsWith('?');
-  const cands = [...new Set(pool.filter((o) => o.id !== q.id).map((o) => o.correct))]
-    .filter((c) => same(c) !== same(q.correct));
-  const len = q.correct.length;
-  const score = (c) => (c.trim().endsWith('?') === isQ ? 0 : 10) + Math.abs(c.length - len) / Math.max(len, 1) + Math.random() * 1.5;
-  return cands.sort((a, b) => score(a) - score(b)).slice(0, 2);
-}
-
 // vrací { options, auto } nebo null (= kartičkový režim)
 async function optionsFor(q, { allowAuto = false } = {}) {
   // víc než 2 chybné odpovědi = při každém zobrazení se náhodně vyberou dvě
   let ds = hasOptions(q) ? shuffle(q.distractors).slice(0, 2) : null;
   let auto = false;
   if (!ds && (allowAuto || topicById(q.topic)?.explain === 'none')) {
-    ds = autoDistractors(q, await loadTopic(q.topic));
+    ds = autoDistractors(q, await loadTopic(q.topic), { similarMeaning: topicById(q.topic)?.similarMeaning });
     auto = topicById(q.topic)?.explain !== 'none';
     if (ds.length < 2) ds = null;
   }
